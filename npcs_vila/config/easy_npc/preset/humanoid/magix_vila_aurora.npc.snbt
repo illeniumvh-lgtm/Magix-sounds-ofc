@@ -3,9 +3,9 @@
     author:"MAGIX",
     access:"RESTRICTED",
     category:"MAGIX Vila",
-    description:"Lupi Sirius",
+    description:"Srta. Aurora Ravencrest",
     entityTypeId:"easy_npc:humanoid",
-    name:"Lupi Sirius",
+    name:"Srta. Aurora Ravencrest",
     version:"1.0.0"
   },
   data:{
@@ -29,7 +29,7 @@
                   Value:13000
                 }]
             },
-            Cmd:"/playsound magix:vila.lupi.02 voice @initiator ~ ~ ~ 1 1",
+            Cmd:"/playsound magix:vila.aurora.02 voice @initiator ~ ~ ~ 1 1",
             Type:"COMMAND"
           },{
             ConditionDataSet:{
@@ -49,7 +49,7 @@
                   Value:13000
                 }]
             },
-            Cmd:"/playsound magix:vila.lupi.01 voice @initiator ~ ~ ~ 1 1",
+            Cmd:"/playsound magix:vila.aurora.01 voice @initiator ~ ~ ~ 1 1",
             Type:"COMMAND"
           },{
             Type:"OPEN_DEFAULT_DIALOG"
@@ -60,7 +60,7 @@
         Base:0.5d,
         Name:"minecraft:generic.movement_speed"
       }],
-    CustomName:'{"color": "#D4A017", "text": "Lupi Sirius"}',
+    CustomName:'{"color": "#F2A7C3", "text": "Srta. Aurora Ravencrest"}',
     DialogData:{
       DialogDataSet:[{
           Buttons:[{
@@ -68,55 +68,46 @@
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.lupi.03 voice @initiator ~ ~ ~ 1 1",
-                  Type:"COMMAND"
-                },{
-                  Type:"CLOSE_DIALOG"
-                },{
-                  Msg:{
-                    T:4b,
-                    Texts:["<#D4A017>Lupi:</#D4A017> Tá aí. Sem fiado."]
-                  },
-                  Type:"MESSAGE"
-                },{
-                  ExecAsUser:1b,
-                  PermLevel:0,
-                  Type:"OPEN_TRADING_SCREEN"
-                }],
-              Label:"loja",
-              Name:"Quero ver as bebidas."
-            },{
-              Actions:[{
-                  Cmd:"/stopsound @initiator voice",
-                  Type:"COMMAND"
-                },{
-                  Cmd:"/playsound magix:vila.lupi.04 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.aurora.03 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Cmd:"conversa_1",
                   Type:"OPEN_NAMED_DIALOG"
                 }],
               Label:"b_conversa_1",
-              Name:"Você acha que tem algo errado em Ravenhollow?"
+              Name:"Preciso de ajuda com a escola."
             },{
               Actions:[{
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.lupi.05 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.aurora.04 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Cmd:"conversa_2",
                   Type:"OPEN_NAMED_DIALOG"
                 }],
               Label:"b_conversa_2",
-              Name:"O que o povo comenta aqui?"
+              Name:"Posso ver os registros dos alunos?"
             },{
               Actions:[{
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.lupi.06 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.aurora.07 voice @initiator ~ ~ ~ 1 1",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"conversa_3",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_conversa_3",
+              Name:"O que aconteceu com a Chama dos Fundadores?"
+            },{
+              Actions:[{
+                  Cmd:"/stopsound @initiator voice",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"/playsound magix:vila.aurora.08 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Cmd:"pista_1",
@@ -129,14 +120,14 @@
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.lupi.09 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.aurora.11 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Type:"CLOSE_DIALOG"
                 },{
                   Msg:{
                     T:4b,
-                    Texts:["<#D4A017>Lupi:</#D4A017> Volta antes de escurecer. Não sirvo defunto."]
+                    Texts:["<#F2A7C3>Aurora:</#F2A7C3> Boa aula! E por favor, não conta para ninguém que eu te mostrei aquilo."]
                   },
                   Type:"MESSAGE"
                 }],
@@ -152,7 +143,7 @@
           Name:"Saudação (noite)",
           Priority:30,
           Texts:[{
-              Text:"Senta. Fala o que quer. Rápido, que a névoa já está subindo."
+              Text:"Secretaria de Ravenhollow, em que posso... ai, derrubei tudo de novo."
             }]
         },{
           Buttons:[{
@@ -160,55 +151,46 @@
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.lupi.03 voice @initiator ~ ~ ~ 1 1",
-                  Type:"COMMAND"
-                },{
-                  Type:"CLOSE_DIALOG"
-                },{
-                  Msg:{
-                    T:4b,
-                    Texts:["<#D4A017>Lupi:</#D4A017> Tá aí. Sem fiado."]
-                  },
-                  Type:"MESSAGE"
-                },{
-                  ExecAsUser:1b,
-                  PermLevel:0,
-                  Type:"OPEN_TRADING_SCREEN"
-                }],
-              Label:"loja",
-              Name:"Quero ver as bebidas."
-            },{
-              Actions:[{
-                  Cmd:"/stopsound @initiator voice",
-                  Type:"COMMAND"
-                },{
-                  Cmd:"/playsound magix:vila.lupi.04 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.aurora.03 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Cmd:"conversa_1",
                   Type:"OPEN_NAMED_DIALOG"
                 }],
               Label:"b_conversa_1",
-              Name:"Você acha que tem algo errado em Ravenhollow?"
+              Name:"Preciso de ajuda com a escola."
             },{
               Actions:[{
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.lupi.05 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.aurora.04 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Cmd:"conversa_2",
                   Type:"OPEN_NAMED_DIALOG"
                 }],
               Label:"b_conversa_2",
-              Name:"O que o povo comenta aqui?"
+              Name:"Posso ver os registros dos alunos?"
             },{
               Actions:[{
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.lupi.06 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.aurora.07 voice @initiator ~ ~ ~ 1 1",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"conversa_3",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_conversa_3",
+              Name:"O que aconteceu com a Chama dos Fundadores?"
+            },{
+              Actions:[{
+                  Cmd:"/stopsound @initiator voice",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"/playsound magix:vila.aurora.08 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Cmd:"pista_1",
@@ -221,14 +203,14 @@
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.lupi.09 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.aurora.11 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Type:"CLOSE_DIALOG"
                 },{
                   Msg:{
                     T:4b,
-                    Texts:["<#D4A017>Lupi:</#D4A017> Volta antes de escurecer. Não sirvo defunto."]
+                    Texts:["<#F2A7C3>Aurora:</#F2A7C3> Boa aula! E por favor, não conta para ninguém que eu te mostrei aquilo."]
                   },
                   Type:"MESSAGE"
                 }],
@@ -242,7 +224,7 @@
           Name:"Saudação",
           Priority:10,
           Texts:[{
-              Text:"Vai beber ou vai ficar olhando? Os dois custam, mas só um esquenta."
+              Text:"Bom dia! Ou boa noite? Desculpa, com essa névoa eu nunca sei."
             }]
         },{
           Buttons:[{
@@ -250,55 +232,46 @@
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.lupi.03 voice @initiator ~ ~ ~ 1 1",
-                  Type:"COMMAND"
-                },{
-                  Type:"CLOSE_DIALOG"
-                },{
-                  Msg:{
-                    T:4b,
-                    Texts:["<#D4A017>Lupi:</#D4A017> Tá aí. Sem fiado."]
-                  },
-                  Type:"MESSAGE"
-                },{
-                  ExecAsUser:1b,
-                  PermLevel:0,
-                  Type:"OPEN_TRADING_SCREEN"
-                }],
-              Label:"loja",
-              Name:"Quero ver as bebidas."
-            },{
-              Actions:[{
-                  Cmd:"/stopsound @initiator voice",
-                  Type:"COMMAND"
-                },{
-                  Cmd:"/playsound magix:vila.lupi.04 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.aurora.03 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Cmd:"conversa_1",
                   Type:"OPEN_NAMED_DIALOG"
                 }],
               Label:"b_conversa_1",
-              Name:"Você acha que tem algo errado em Ravenhollow?"
+              Name:"Preciso de ajuda com a escola."
             },{
               Actions:[{
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.lupi.05 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.aurora.04 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Cmd:"conversa_2",
                   Type:"OPEN_NAMED_DIALOG"
                 }],
               Label:"b_conversa_2",
-              Name:"O que o povo comenta aqui?"
+              Name:"Posso ver os registros dos alunos?"
             },{
               Actions:[{
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.lupi.06 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.aurora.07 voice @initiator ~ ~ ~ 1 1",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"conversa_3",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_conversa_3",
+              Name:"O que aconteceu com a Chama dos Fundadores?"
+            },{
+              Actions:[{
+                  Cmd:"/stopsound @initiator voice",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"/playsound magix:vila.aurora.08 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Cmd:"pista_1",
@@ -311,14 +284,14 @@
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.lupi.09 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.aurora.11 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Type:"CLOSE_DIALOG"
                 },{
                   Msg:{
                     T:4b,
-                    Texts:["<#D4A017>Lupi:</#D4A017> Volta antes de escurecer. Não sirvo defunto."]
+                    Texts:["<#F2A7C3>Aurora:</#F2A7C3> Boa aula! E por favor, não conta para ninguém que eu te mostrei aquilo."]
                   },
                   Type:"MESSAGE"
                 }],
@@ -340,9 +313,9 @@
               Name:"Voltar"
             }],
           Label:"conversa_1",
-          Name:"Você acha que tem algo errado ",
+          Name:"Preciso de ajuda com a escola.",
           Texts:[{
-              Text:"Acho. Tem coisa que anda por aquele castelo e não é aluno. Mas o castelo é do diretor. Não é meu."
+              Text:"As aulas começam com o sino da manhã. Os portões fecham no pôr do sol. Isso eu sei de cor!"
             }]
         },{
           Buttons:[{
@@ -353,10 +326,10 @@
               Label:"b_voltar",
               Name:"Voltar"
             }],
-          Label:"conversa_2",
-          Name:"O que o povo comenta aqui?",
+          Label:"conversa_2_mais_mais",
+          Name:"Olhar os registros",
           Texts:[{
-              Text:"Que os cemitérios não seguram mais os mortos. Quem bebe aqui de madrugada viu um levantar."
+              Text:"Que estranho. Tem nomes riscados aqui. Com tinta bem antiga."
             }]
         },{
           Buttons:[{
@@ -364,7 +337,75 @@
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.lupi.07 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.aurora.06 voice @initiator ~ ~ ~ 1 1",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"conversa_2_mais_mais",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_conversa_2_mais_mais",
+              Name:"Olhar os registros"
+            },{
+              Actions:[{
+                  Cmd:"menu",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_voltar",
+              Name:"Voltar"
+            }],
+          Label:"conversa_2_mais",
+          Name:"Só uma olhadinha, por favor.",
+          Texts:[{
+              Text:"Tá bom, só uma olhadinha. Mas você não viu nada, combinado?"
+            }]
+        },{
+          Buttons:[{
+              Actions:[{
+                  Cmd:"/stopsound @initiator voice",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"/playsound magix:vila.aurora.05 voice @initiator ~ ~ ~ 1 1",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"conversa_2_mais",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_conversa_2_mais",
+              Name:"Só uma olhadinha, por favor."
+            },{
+              Actions:[{
+                  Cmd:"menu",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_voltar",
+              Name:"Voltar"
+            }],
+          Label:"conversa_2",
+          Name:"Posso ver os registros dos alu",
+          Texts:[{
+              Text:"Não, não, isso é só para o diretor. Eu nem deveria ter a chave."
+            }]
+        },{
+          Buttons:[{
+              Actions:[{
+                  Cmd:"menu",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_voltar",
+              Name:"Voltar"
+            }],
+          Label:"conversa_3",
+          Name:"O que aconteceu com a Chama do",
+          Texts:[{
+              Text:"A versão oficial é que foi o vento. Só que o Salão não tem janela."
+            }]
+        },{
+          Buttons:[{
+              Actions:[{
+                  Cmd:"/stopsound @initiator voice",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"/playsound magix:vila.aurora.09 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Cmd:"pista_2",
@@ -383,7 +424,7 @@
           Label:"pista_1",
           Name:"Boato 1",
           Texts:[{
-              Text:"Quando o sino do pôr do sol toca, eu fecho a porta. Quem ficou na rua fica com a névoa."
+              Text:"Os quadros dos diretores mudam de posição. Eu juro que mudam. Ninguém acredita em mim."
             }]
         },{
           Buttons:[{
@@ -391,7 +432,7 @@
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.lupi.08 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.aurora.10 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Cmd:"pista_3",
@@ -410,7 +451,7 @@
           Label:"pista_2",
           Name:"Boato 2",
           Texts:[{
-              Text:"Um guarda de Zalthor pagou rodada pra todo mundo. Disse que matou a serpente. No dia seguinte ela voltou."
+              Text:"O diretor pediu a planta antiga das criptas. Pediu duas vezes esta semana."
             }]
         },{
           Buttons:[{
@@ -424,7 +465,7 @@
           Label:"pista_3",
           Name:"Boato 3",
           Texts:[{
-              Text:"Lá fora a peste mata cidade inteira. Aqui dentro a névoa protege. Ou prende. Depende do dia."
+              Text:"No arquivo tem uma ficha de 1124 escrita só 'Inverno Cinzento'. O resto foi arrancado."
             }]
         }],
       Type:"CUSTOM"
@@ -447,146 +488,10 @@
     PersistenceRequired:1b,
     SkinData:{
       Type:"CUSTOM",
-      UUID:[I;1063478375,-2047853820,-1171466278,-630487444]
+      UUID:[I;-567820144,515453371,-1206982983,1331729050]
     },
-    Tags:["magix_vila","magix_vila_lupi"],
-    Offers:{
-      Inventory:{
-
-      },
-      Recipes:{
-        Recipes:[{
-            buy:{
-              Count:3b,
-              id:"lightmanscurrency:coin_copper"
-            },
-            buyB:{
-              Count:-1b,
-              id:"minecraft:air"
-            },
-            demand:0,
-            maxUses:99999,
-            priceMultiplier:0.0f,
-            rewardExp:0b,
-            sell:{
-              Count:1b,
-              id:"brewery:beer_wheat"
-            },
-            specialPrice:0,
-            uses:0,
-            xp:0
-          },{
-            buy:{
-              Count:4b,
-              id:"lightmanscurrency:coin_copper"
-            },
-            buyB:{
-              Count:-1b,
-              id:"minecraft:air"
-            },
-            demand:0,
-            maxUses:99999,
-            priceMultiplier:0.0f,
-            rewardExp:0b,
-            sell:{
-              Count:1b,
-              id:"brewery:beer_barley"
-            },
-            specialPrice:0,
-            uses:0,
-            xp:0
-          },{
-            buy:{
-              Count:6b,
-              id:"lightmanscurrency:coin_copper"
-            },
-            buyB:{
-              Count:-1b,
-              id:"minecraft:air"
-            },
-            demand:0,
-            maxUses:99999,
-            priceMultiplier:0.0f,
-            rewardExp:0b,
-            sell:{
-              Count:1b,
-              id:"brewery:beer_haley"
-            },
-            specialPrice:0,
-            uses:0,
-            xp:0
-          },{
-            buy:{
-              Count:2b,
-              id:"lightmanscurrency:coin_iron"
-            },
-            buyB:{
-              Count:-1b,
-              id:"minecraft:air"
-            },
-            demand:0,
-            maxUses:99999,
-            priceMultiplier:0.0f,
-            rewardExp:0b,
-            sell:{
-              Count:1b,
-              id:"brewery:whiskey_jojannik"
-            },
-            specialPrice:0,
-            uses:0,
-            xp:0
-          },{
-            buy:{
-              Count:1b,
-              id:"lightmanscurrency:coin_iron"
-            },
-            buyB:{
-              Count:-1b,
-              id:"minecraft:air"
-            },
-            demand:0,
-            maxUses:99999,
-            priceMultiplier:0.0f,
-            rewardExp:0b,
-            sell:{
-              Count:1b,
-              id:"minecraft:milk_bucket"
-            },
-            specialPrice:0,
-            uses:0,
-            xp:0
-          },{
-            buy:{
-              Count:1b,
-              id:"lightmanscurrency:coin_copper"
-            },
-            buyB:{
-              Count:-1b,
-              id:"minecraft:air"
-            },
-            demand:0,
-            maxUses:99999,
-            priceMultiplier:0.0f,
-            rewardExp:0b,
-            sell:{
-              Count:3b,
-              id:"minecraft:potion",
-              tag:{
-                Potion:"minecraft:water"
-              }
-            },
-            specialPrice:0,
-            uses:0,
-            xp:0
-          }]
-      }
-    },
-    TradingData:{
-      TradingDataSet:{
-        LastReset:0L,
-        Type:"BASIC"
-      }
-    },
+    Tags:["mx_npc","mx_vila","mx_vila_aurora"],
+    CustomNameVisible:1b,
     id:"easy_npc:humanoid"
   }
 }

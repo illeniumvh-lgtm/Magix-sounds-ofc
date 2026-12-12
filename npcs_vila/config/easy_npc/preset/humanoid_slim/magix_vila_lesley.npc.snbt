@@ -3,9 +3,9 @@
     author:"MAGIX",
     access:"RESTRICTED",
     category:"MAGIX Vila",
-    description:"Leona Jack",
-    entityTypeId:"easy_npc:humanoid",
-    name:"Leona Jack",
+    description:"Lesley",
+    entityTypeId:"easy_npc:humanoid_slim",
+    name:"Lesley",
     version:"1.0.0"
   },
   data:{
@@ -29,7 +29,7 @@
                   Value:13000
                 }]
             },
-            Cmd:"/playsound magix:vila.leona.02 voice @initiator ~ ~ ~ 1 1",
+            Cmd:"/playsound magix:vila.lesley.02 voice @initiator ~ ~ ~ 1 1",
             Type:"COMMAND"
           },{
             ConditionDataSet:{
@@ -49,7 +49,7 @@
                   Value:13000
                 }]
             },
-            Cmd:"/playsound magix:vila.leona.01 voice @initiator ~ ~ ~ 1 1",
+            Cmd:"/playsound magix:vila.lesley.01 voice @initiator ~ ~ ~ 1 1",
             Type:"COMMAND"
           },{
             Type:"OPEN_DEFAULT_DIALOG"
@@ -60,7 +60,7 @@
         Base:0.5d,
         Name:"minecraft:generic.movement_speed"
       }],
-    CustomName:'{"color": "#B03A2E", "text": "Leona Jack"}',
+    CustomName:'{"color": "#58A55C", "text": "Lesley"}',
     DialogData:{
       DialogDataSet:[{
           Buttons:[{
@@ -68,14 +68,14 @@
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.leona.03 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.lesley.03 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Type:"CLOSE_DIALOG"
                 },{
                   Msg:{
                     T:4b,
-                    Texts:["<#B03A2E>Leona:</#B03A2E> Escolhe com calma. Espada boa é a que volta com você."]
+                    Texts:["<#58A55C>Lesley:</#58A55C> Escolha a que olhar para você. Flor boa escolhe o dono."]
                   },
                   Type:"MESSAGE"
                 },{
@@ -84,39 +84,39 @@
                   Type:"OPEN_TRADING_SCREEN"
                 }],
               Label:"loja",
-              Name:"Quero ver suas armas."
+              Name:"Quero ver suas plantas."
             },{
               Actions:[{
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.leona.04 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.lesley.04 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Cmd:"conversa_1",
                   Type:"OPEN_NAMED_DIALOG"
                 }],
               Label:"b_conversa_1",
-              Name:"Qual é a melhor casa?"
+              Name:"Você é um elfo?"
             },{
               Actions:[{
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.leona.05 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.lesley.05 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Cmd:"conversa_2",
                   Type:"OPEN_NAMED_DIALOG"
                 }],
               Label:"b_conversa_2",
-              Name:"Você terminou as Provas de Zalthor?"
+              Name:"Para que servem as flores místicas?"
             },{
               Actions:[{
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.leona.06 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.lesley.06 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Cmd:"pista_1",
@@ -129,14 +129,14 @@
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.leona.09 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.lesley.09 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Type:"CLOSE_DIALOG"
                 },{
                   Msg:{
                     T:4b,
-                    Texts:["<#B03A2E>Leona:</#B03A2E> Volta inteiro, hein? Cliente morto não compra de novo."]
+                    Texts:["<#58A55C>Lesley:</#58A55C> Vá com a luz. E regue o que plantar."]
                   },
                   Type:"MESSAGE"
                 }],
@@ -152,7 +152,7 @@
           Name:"Saudação (noite)",
           Priority:30,
           Texts:[{
-              Text:"Vai sair na névoa? Então você precisa de mim. Pode confiar."
+              Text:"Ah, um aluno. As flores me avisaram que você vinha."
             }]
         },{
           Buttons:[{
@@ -160,14 +160,14 @@
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.leona.03 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.lesley.03 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Type:"CLOSE_DIALOG"
                 },{
                   Msg:{
                     T:4b,
-                    Texts:["<#B03A2E>Leona:</#B03A2E> Escolhe com calma. Espada boa é a que volta com você."]
+                    Texts:["<#58A55C>Lesley:</#58A55C> Escolha a que olhar para você. Flor boa escolhe o dono."]
                   },
                   Type:"MESSAGE"
                 },{
@@ -176,39 +176,39 @@
                   Type:"OPEN_TRADING_SCREEN"
                 }],
               Label:"loja",
-              Name:"Quero ver suas armas."
+              Name:"Quero ver suas plantas."
             },{
               Actions:[{
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.leona.04 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.lesley.04 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Cmd:"conversa_1",
                   Type:"OPEN_NAMED_DIALOG"
                 }],
               Label:"b_conversa_1",
-              Name:"Qual é a melhor casa?"
+              Name:"Você é um elfo?"
             },{
               Actions:[{
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.leona.05 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.lesley.05 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Cmd:"conversa_2",
                   Type:"OPEN_NAMED_DIALOG"
                 }],
               Label:"b_conversa_2",
-              Name:"Você terminou as Provas de Zalthor?"
+              Name:"Para que servem as flores místicas?"
             },{
               Actions:[{
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.leona.06 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.lesley.06 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Cmd:"pista_1",
@@ -221,14 +221,14 @@
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.leona.09 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.lesley.09 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Type:"CLOSE_DIALOG"
                 },{
                   Msg:{
                     T:4b,
-                    Texts:["<#B03A2E>Leona:</#B03A2E> Volta inteiro, hein? Cliente morto não compra de novo."]
+                    Texts:["<#58A55C>Lesley:</#58A55C> Vá com a luz. E regue o que plantar."]
                   },
                   Type:"MESSAGE"
                 }],
@@ -242,7 +242,7 @@
           Name:"Saudação",
           Priority:10,
           Texts:[{
-              Text:"Bem-vindo à forja da Leona! Aço de Zalthor, temperado do jeito que Lionel ensinou."
+              Text:"Bem-vindo. Fale baixo, as mudas acabaram de dormir."
             }]
         },{
           Buttons:[{
@@ -250,14 +250,14 @@
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.leona.03 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.lesley.03 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Type:"CLOSE_DIALOG"
                 },{
                   Msg:{
                     T:4b,
-                    Texts:["<#B03A2E>Leona:</#B03A2E> Escolhe com calma. Espada boa é a que volta com você."]
+                    Texts:["<#58A55C>Lesley:</#58A55C> Escolha a que olhar para você. Flor boa escolhe o dono."]
                   },
                   Type:"MESSAGE"
                 },{
@@ -266,39 +266,39 @@
                   Type:"OPEN_TRADING_SCREEN"
                 }],
               Label:"loja",
-              Name:"Quero ver suas armas."
+              Name:"Quero ver suas plantas."
             },{
               Actions:[{
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.leona.04 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.lesley.04 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Cmd:"conversa_1",
                   Type:"OPEN_NAMED_DIALOG"
                 }],
               Label:"b_conversa_1",
-              Name:"Qual é a melhor casa?"
+              Name:"Você é um elfo?"
             },{
               Actions:[{
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.leona.05 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.lesley.05 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Cmd:"conversa_2",
                   Type:"OPEN_NAMED_DIALOG"
                 }],
               Label:"b_conversa_2",
-              Name:"Você terminou as Provas de Zalthor?"
+              Name:"Para que servem as flores místicas?"
             },{
               Actions:[{
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.leona.06 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.lesley.06 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Cmd:"pista_1",
@@ -311,14 +311,14 @@
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.leona.09 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.lesley.09 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Type:"CLOSE_DIALOG"
                 },{
                   Msg:{
                     T:4b,
-                    Texts:["<#B03A2E>Leona:</#B03A2E> Volta inteiro, hein? Cliente morto não compra de novo."]
+                    Texts:["<#58A55C>Lesley:</#58A55C> Vá com a luz. E regue o que plantar."]
                   },
                   Type:"MESSAGE"
                 }],
@@ -340,9 +340,9 @@
               Name:"Voltar"
             }],
           Label:"conversa_1",
-          Name:"Qual é a melhor casa?",
+          Name:"Você é um elfo?",
           Texts:[{
-              Text:"Zalthor, óbvio. Faelória tem asas, Velmora tem feitiço. Zalthor tem quem fica de pé quando os dois acabam."
+              Text:"Sou. Tawan também era. Os elfos de Faelória ainda deixam flores no túmulo dele."
             }]
         },{
           Buttons:[{
@@ -354,9 +354,9 @@
               Name:"Voltar"
             }],
           Label:"conversa_2",
-          Name:"Você terminou as Provas de Zal",
+          Name:"Para que servem as flores míst",
           Texts:[{
-              Text:"As primeiras. Um dia eu vou ser Juramentada. A primeira desde Lionel."
+              Text:"Elas guardam magia da terra. Com paciência, viram muito mais que enfeite."
             }]
         },{
           Buttons:[{
@@ -364,7 +364,7 @@
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.leona.07 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.lesley.07 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Cmd:"pista_2",
@@ -383,7 +383,7 @@
           Label:"pista_1",
           Name:"Boato 1",
           Texts:[{
-              Text:"Contra a serpente que volta, não adianta matar uma vez. Leva armadura para aguentar até o dia seguinte."
+              Text:"Nada cresce perto da Floresta dos Enforcados. Nem musgo. A terra lá está com medo."
             }]
         },{
           Buttons:[{
@@ -391,7 +391,7 @@
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.leona.08 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.lesley.08 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Cmd:"pista_3",
@@ -410,7 +410,7 @@
           Label:"pista_2",
           Name:"Boato 2",
           Texts:[{
-              Text:"Os mineiros me pedem armas para descer. Dizem que lá embaixo tem uma prisão de rocha negra que respira."
+              Text:"As flores perto das criptas murcham numa noite só. Alguma coisa lá embaixo bebe a vida delas."
             }]
         },{
           Buttons:[{
@@ -424,7 +424,7 @@
           Label:"pista_3",
           Name:"Boato 3",
           Texts:[{
-              Text:"Na minha formatura, uma fada de Faelória me contou que as bruxas trouxeram o Devorador. Velmora conta outra história. Zalthor só fica quieta."
+              Text:"Íris plantava lírios onde caía uma criança. Dizem que onde eles nascem sozinhos, ela ainda protege."
             }]
         }],
       Type:"CUSTOM"
@@ -447,9 +447,10 @@
     PersistenceRequired:1b,
     SkinData:{
       Type:"CUSTOM",
-      UUID:[I;886808630,-1267384753,-1529272856,-1019333836]
+      UUID:[I;393278720,-67225740,-1888915169,-156586924]
     },
-    Tags:["magix_vila","magix_vila_leona"],
+    Tags:["mx_npc","mx_vila","mx_vila_lesley"],
+    CustomNameVisible:1b,
     Offers:{
       Inventory:{
 
@@ -457,7 +458,407 @@
       Recipes:{
         Recipes:[{
             buy:{
+              Count:3b,
+              id:"lightmanscurrency:coin_copper"
+            },
+            buyB:{
+              Count:-1b,
+              id:"minecraft:air"
+            },
+            demand:0,
+            maxUses:99999,
+            priceMultiplier:0.0f,
+            rewardExp:0b,
+            sell:{
               Count:2b,
+              id:"botania:white_mystical_flower"
+            },
+            specialPrice:0,
+            uses:0,
+            xp:0
+          },{
+            buy:{
+              Count:3b,
+              id:"lightmanscurrency:coin_copper"
+            },
+            buyB:{
+              Count:-1b,
+              id:"minecraft:air"
+            },
+            demand:0,
+            maxUses:99999,
+            priceMultiplier:0.0f,
+            rewardExp:0b,
+            sell:{
+              Count:2b,
+              id:"botania:orange_mystical_flower"
+            },
+            specialPrice:0,
+            uses:0,
+            xp:0
+          },{
+            buy:{
+              Count:3b,
+              id:"lightmanscurrency:coin_copper"
+            },
+            buyB:{
+              Count:-1b,
+              id:"minecraft:air"
+            },
+            demand:0,
+            maxUses:99999,
+            priceMultiplier:0.0f,
+            rewardExp:0b,
+            sell:{
+              Count:2b,
+              id:"botania:magenta_mystical_flower"
+            },
+            specialPrice:0,
+            uses:0,
+            xp:0
+          },{
+            buy:{
+              Count:3b,
+              id:"lightmanscurrency:coin_copper"
+            },
+            buyB:{
+              Count:-1b,
+              id:"minecraft:air"
+            },
+            demand:0,
+            maxUses:99999,
+            priceMultiplier:0.0f,
+            rewardExp:0b,
+            sell:{
+              Count:2b,
+              id:"botania:light_blue_mystical_flower"
+            },
+            specialPrice:0,
+            uses:0,
+            xp:0
+          },{
+            buy:{
+              Count:3b,
+              id:"lightmanscurrency:coin_copper"
+            },
+            buyB:{
+              Count:-1b,
+              id:"minecraft:air"
+            },
+            demand:0,
+            maxUses:99999,
+            priceMultiplier:0.0f,
+            rewardExp:0b,
+            sell:{
+              Count:2b,
+              id:"botania:yellow_mystical_flower"
+            },
+            specialPrice:0,
+            uses:0,
+            xp:0
+          },{
+            buy:{
+              Count:3b,
+              id:"lightmanscurrency:coin_copper"
+            },
+            buyB:{
+              Count:-1b,
+              id:"minecraft:air"
+            },
+            demand:0,
+            maxUses:99999,
+            priceMultiplier:0.0f,
+            rewardExp:0b,
+            sell:{
+              Count:2b,
+              id:"botania:lime_mystical_flower"
+            },
+            specialPrice:0,
+            uses:0,
+            xp:0
+          },{
+            buy:{
+              Count:3b,
+              id:"lightmanscurrency:coin_copper"
+            },
+            buyB:{
+              Count:-1b,
+              id:"minecraft:air"
+            },
+            demand:0,
+            maxUses:99999,
+            priceMultiplier:0.0f,
+            rewardExp:0b,
+            sell:{
+              Count:2b,
+              id:"botania:pink_mystical_flower"
+            },
+            specialPrice:0,
+            uses:0,
+            xp:0
+          },{
+            buy:{
+              Count:3b,
+              id:"lightmanscurrency:coin_copper"
+            },
+            buyB:{
+              Count:-1b,
+              id:"minecraft:air"
+            },
+            demand:0,
+            maxUses:99999,
+            priceMultiplier:0.0f,
+            rewardExp:0b,
+            sell:{
+              Count:2b,
+              id:"botania:gray_mystical_flower"
+            },
+            specialPrice:0,
+            uses:0,
+            xp:0
+          },{
+            buy:{
+              Count:3b,
+              id:"lightmanscurrency:coin_copper"
+            },
+            buyB:{
+              Count:-1b,
+              id:"minecraft:air"
+            },
+            demand:0,
+            maxUses:99999,
+            priceMultiplier:0.0f,
+            rewardExp:0b,
+            sell:{
+              Count:2b,
+              id:"botania:light_gray_mystical_flower"
+            },
+            specialPrice:0,
+            uses:0,
+            xp:0
+          },{
+            buy:{
+              Count:3b,
+              id:"lightmanscurrency:coin_copper"
+            },
+            buyB:{
+              Count:-1b,
+              id:"minecraft:air"
+            },
+            demand:0,
+            maxUses:99999,
+            priceMultiplier:0.0f,
+            rewardExp:0b,
+            sell:{
+              Count:2b,
+              id:"botania:cyan_mystical_flower"
+            },
+            specialPrice:0,
+            uses:0,
+            xp:0
+          },{
+            buy:{
+              Count:3b,
+              id:"lightmanscurrency:coin_copper"
+            },
+            buyB:{
+              Count:-1b,
+              id:"minecraft:air"
+            },
+            demand:0,
+            maxUses:99999,
+            priceMultiplier:0.0f,
+            rewardExp:0b,
+            sell:{
+              Count:2b,
+              id:"botania:purple_mystical_flower"
+            },
+            specialPrice:0,
+            uses:0,
+            xp:0
+          },{
+            buy:{
+              Count:3b,
+              id:"lightmanscurrency:coin_copper"
+            },
+            buyB:{
+              Count:-1b,
+              id:"minecraft:air"
+            },
+            demand:0,
+            maxUses:99999,
+            priceMultiplier:0.0f,
+            rewardExp:0b,
+            sell:{
+              Count:2b,
+              id:"botania:blue_mystical_flower"
+            },
+            specialPrice:0,
+            uses:0,
+            xp:0
+          },{
+            buy:{
+              Count:3b,
+              id:"lightmanscurrency:coin_copper"
+            },
+            buyB:{
+              Count:-1b,
+              id:"minecraft:air"
+            },
+            demand:0,
+            maxUses:99999,
+            priceMultiplier:0.0f,
+            rewardExp:0b,
+            sell:{
+              Count:2b,
+              id:"botania:brown_mystical_flower"
+            },
+            specialPrice:0,
+            uses:0,
+            xp:0
+          },{
+            buy:{
+              Count:3b,
+              id:"lightmanscurrency:coin_copper"
+            },
+            buyB:{
+              Count:-1b,
+              id:"minecraft:air"
+            },
+            demand:0,
+            maxUses:99999,
+            priceMultiplier:0.0f,
+            rewardExp:0b,
+            sell:{
+              Count:2b,
+              id:"botania:green_mystical_flower"
+            },
+            specialPrice:0,
+            uses:0,
+            xp:0
+          },{
+            buy:{
+              Count:3b,
+              id:"lightmanscurrency:coin_copper"
+            },
+            buyB:{
+              Count:-1b,
+              id:"minecraft:air"
+            },
+            demand:0,
+            maxUses:99999,
+            priceMultiplier:0.0f,
+            rewardExp:0b,
+            sell:{
+              Count:2b,
+              id:"botania:red_mystical_flower"
+            },
+            specialPrice:0,
+            uses:0,
+            xp:0
+          },{
+            buy:{
+              Count:3b,
+              id:"lightmanscurrency:coin_copper"
+            },
+            buyB:{
+              Count:-1b,
+              id:"minecraft:air"
+            },
+            demand:0,
+            maxUses:99999,
+            priceMultiplier:0.0f,
+            rewardExp:0b,
+            sell:{
+              Count:2b,
+              id:"botania:black_mystical_flower"
+            },
+            specialPrice:0,
+            uses:0,
+            xp:0
+          },{
+            buy:{
+              Count:2b,
+              id:"lightmanscurrency:coin_copper"
+            },
+            buyB:{
+              Count:-1b,
+              id:"minecraft:air"
+            },
+            demand:0,
+            maxUses:99999,
+            priceMultiplier:0.0f,
+            rewardExp:0b,
+            sell:{
+              Count:8b,
+              id:"minecraft:bone_meal"
+            },
+            specialPrice:0,
+            uses:0,
+            xp:0
+          },{
+            buy:{
+              Count:2b,
+              id:"lightmanscurrency:coin_copper"
+            },
+            buyB:{
+              Count:-1b,
+              id:"minecraft:air"
+            },
+            demand:0,
+            maxUses:99999,
+            priceMultiplier:0.0f,
+            rewardExp:0b,
+            sell:{
+              Count:2b,
+              id:"minecraft:oak_sapling"
+            },
+            specialPrice:0,
+            uses:0,
+            xp:0
+          },{
+            buy:{
+              Count:2b,
+              id:"lightmanscurrency:coin_copper"
+            },
+            buyB:{
+              Count:-1b,
+              id:"minecraft:air"
+            },
+            demand:0,
+            maxUses:99999,
+            priceMultiplier:0.0f,
+            rewardExp:0b,
+            sell:{
+              Count:2b,
+              id:"minecraft:birch_sapling"
+            },
+            specialPrice:0,
+            uses:0,
+            xp:0
+          },{
+            buy:{
+              Count:2b,
+              id:"lightmanscurrency:coin_copper"
+            },
+            buyB:{
+              Count:-1b,
+              id:"minecraft:air"
+            },
+            demand:0,
+            maxUses:99999,
+            priceMultiplier:0.0f,
+            rewardExp:0b,
+            sell:{
+              Count:2b,
+              id:"minecraft:spruce_sapling"
+            },
+            specialPrice:0,
+            uses:0,
+            xp:0
+          },{
+            buy:{
+              Count:1b,
               id:"lightmanscurrency:coin_copper"
             },
             buyB:{
@@ -470,14 +871,14 @@
             rewardExp:0b,
             sell:{
               Count:16b,
-              id:"minecraft:torch"
+              id:"minecraft:wheat_seeds"
             },
             specialPrice:0,
             uses:0,
             xp:0
           },{
             buy:{
-              Count:5b,
+              Count:2b,
               id:"lightmanscurrency:coin_copper"
             },
             buyB:{
@@ -490,7 +891,7 @@
             rewardExp:0b,
             sell:{
               Count:2b,
-              id:"minecraft:lantern"
+              id:"minecraft:flower_pot"
             },
             specialPrice:0,
             uses:0,
@@ -509,288 +910,68 @@
             priceMultiplier:0.0f,
             rewardExp:0b,
             sell:{
+              Count:1b,
+              id:"minecraft:composter"
+            },
+            specialPrice:0,
+            uses:0,
+            xp:0
+          },{
+            buy:{
+              Count:1b,
+              id:"lightmanscurrency:coin_iron"
+            },
+            buyB:{
+              Count:-1b,
+              id:"minecraft:air"
+            },
+            demand:0,
+            maxUses:99999,
+            priceMultiplier:0.0f,
+            rewardExp:0b,
+            sell:{
+              Count:1b,
+              id:"minecraft:iron_hoe"
+            },
+            specialPrice:0,
+            uses:0,
+            xp:0
+          },{
+            buy:{
+              Count:6b,
+              id:"lightmanscurrency:coin_copper"
+            },
+            buyB:{
+              Count:-1b,
+              id:"minecraft:air"
+            },
+            demand:0,
+            maxUses:99999,
+            priceMultiplier:0.0f,
+            rewardExp:0b,
+            sell:{
+              Count:1b,
+              id:"minecraft:shears"
+            },
+            specialPrice:0,
+            uses:0,
+            xp:0
+          },{
+            buy:{
+              Count:2b,
+              id:"lightmanscurrency:coin_copper"
+            },
+            buyB:{
+              Count:-1b,
+              id:"minecraft:air"
+            },
+            demand:0,
+            maxUses:99999,
+            priceMultiplier:0.0f,
+            rewardExp:0b,
+            sell:{
               Count:16b,
-              id:"minecraft:arrow"
-            },
-            specialPrice:0,
-            uses:0,
-            xp:0
-          },{
-            buy:{
-              Count:1b,
-              id:"lightmanscurrency:coin_iron"
-            },
-            buyB:{
-              Count:-1b,
-              id:"minecraft:air"
-            },
-            demand:0,
-            maxUses:99999,
-            priceMultiplier:0.0f,
-            rewardExp:0b,
-            sell:{
-              Count:1b,
-              id:"minecraft:shield"
-            },
-            specialPrice:0,
-            uses:0,
-            xp:0
-          },{
-            buy:{
-              Count:1b,
-              id:"lightmanscurrency:coin_iron"
-            },
-            buyB:{
-              Count:-1b,
-              id:"minecraft:air"
-            },
-            demand:0,
-            maxUses:99999,
-            priceMultiplier:0.0f,
-            rewardExp:0b,
-            sell:{
-              Count:1b,
-              id:"minecraft:bow"
-            },
-            specialPrice:0,
-            uses:0,
-            xp:0
-          },{
-            buy:{
-              Count:2b,
-              id:"lightmanscurrency:coin_iron"
-            },
-            buyB:{
-              Count:-1b,
-              id:"minecraft:air"
-            },
-            demand:0,
-            maxUses:99999,
-            priceMultiplier:0.0f,
-            rewardExp:0b,
-            sell:{
-              Count:1b,
-              id:"minecraft:crossbow"
-            },
-            specialPrice:0,
-            uses:0,
-            xp:0
-          },{
-            buy:{
-              Count:2b,
-              id:"lightmanscurrency:coin_iron"
-            },
-            buyB:{
-              Count:-1b,
-              id:"minecraft:air"
-            },
-            demand:0,
-            maxUses:99999,
-            priceMultiplier:0.0f,
-            rewardExp:0b,
-            sell:{
-              Count:1b,
-              id:"minecraft:iron_sword"
-            },
-            specialPrice:0,
-            uses:0,
-            xp:0
-          },{
-            buy:{
-              Count:2b,
-              id:"lightmanscurrency:coin_iron"
-            },
-            buyB:{
-              Count:-1b,
-              id:"minecraft:air"
-            },
-            demand:0,
-            maxUses:99999,
-            priceMultiplier:0.0f,
-            rewardExp:0b,
-            sell:{
-              Count:1b,
-              id:"minecraft:iron_axe"
-            },
-            specialPrice:0,
-            uses:0,
-            xp:0
-          },{
-            buy:{
-              Count:3b,
-              id:"lightmanscurrency:coin_iron"
-            },
-            buyB:{
-              Count:-1b,
-              id:"minecraft:air"
-            },
-            demand:0,
-            maxUses:99999,
-            priceMultiplier:0.0f,
-            rewardExp:0b,
-            sell:{
-              Count:1b,
-              id:"minecraft:iron_helmet"
-            },
-            specialPrice:0,
-            uses:0,
-            xp:0
-          },{
-            buy:{
-              Count:3b,
-              id:"lightmanscurrency:coin_iron"
-            },
-            buyB:{
-              Count:-1b,
-              id:"minecraft:air"
-            },
-            demand:0,
-            maxUses:99999,
-            priceMultiplier:0.0f,
-            rewardExp:0b,
-            sell:{
-              Count:1b,
-              id:"minecraft:iron_boots"
-            },
-            specialPrice:0,
-            uses:0,
-            xp:0
-          },{
-            buy:{
-              Count:5b,
-              id:"lightmanscurrency:coin_iron"
-            },
-            buyB:{
-              Count:-1b,
-              id:"minecraft:air"
-            },
-            demand:0,
-            maxUses:99999,
-            priceMultiplier:0.0f,
-            rewardExp:0b,
-            sell:{
-              Count:1b,
-              id:"minecraft:iron_leggings"
-            },
-            specialPrice:0,
-            uses:0,
-            xp:0
-          },{
-            buy:{
-              Count:6b,
-              id:"lightmanscurrency:coin_iron"
-            },
-            buyB:{
-              Count:-1b,
-              id:"minecraft:air"
-            },
-            demand:0,
-            maxUses:99999,
-            priceMultiplier:0.0f,
-            rewardExp:0b,
-            sell:{
-              Count:1b,
-              id:"minecraft:iron_chestplate"
-            },
-            specialPrice:0,
-            uses:0,
-            xp:0
-          },{
-            buy:{
-              Count:2b,
-              id:"lightmanscurrency:coin_gold"
-            },
-            buyB:{
-              Count:-1b,
-              id:"minecraft:air"
-            },
-            demand:0,
-            maxUses:99999,
-            priceMultiplier:0.0f,
-            rewardExp:0b,
-            sell:{
-              Count:1b,
-              id:"minecraft:diamond_sword"
-            },
-            specialPrice:0,
-            uses:0,
-            xp:0
-          },{
-            buy:{
-              Count:3b,
-              id:"lightmanscurrency:coin_gold"
-            },
-            buyB:{
-              Count:-1b,
-              id:"minecraft:air"
-            },
-            demand:0,
-            maxUses:99999,
-            priceMultiplier:0.0f,
-            rewardExp:0b,
-            sell:{
-              Count:1b,
-              id:"minecraft:diamond_helmet"
-            },
-            specialPrice:0,
-            uses:0,
-            xp:0
-          },{
-            buy:{
-              Count:3b,
-              id:"lightmanscurrency:coin_gold"
-            },
-            buyB:{
-              Count:-1b,
-              id:"minecraft:air"
-            },
-            demand:0,
-            maxUses:99999,
-            priceMultiplier:0.0f,
-            rewardExp:0b,
-            sell:{
-              Count:1b,
-              id:"minecraft:diamond_boots"
-            },
-            specialPrice:0,
-            uses:0,
-            xp:0
-          },{
-            buy:{
-              Count:5b,
-              id:"lightmanscurrency:coin_gold"
-            },
-            buyB:{
-              Count:-1b,
-              id:"minecraft:air"
-            },
-            demand:0,
-            maxUses:99999,
-            priceMultiplier:0.0f,
-            rewardExp:0b,
-            sell:{
-              Count:1b,
-              id:"minecraft:diamond_leggings"
-            },
-            specialPrice:0,
-            uses:0,
-            xp:0
-          },{
-            buy:{
-              Count:6b,
-              id:"lightmanscurrency:coin_gold"
-            },
-            buyB:{
-              Count:-1b,
-              id:"minecraft:air"
-            },
-            demand:0,
-            maxUses:99999,
-            priceMultiplier:0.0f,
-            rewardExp:0b,
-            sell:{
-              Count:1b,
-              id:"minecraft:diamond_chestplate"
+              id:"minecraft:dirt"
             },
             specialPrice:0,
             uses:0,
@@ -804,6 +985,6 @@
         Type:"BASIC"
       }
     },
-    id:"easy_npc:humanoid"
+    id:"easy_npc:humanoid_slim"
   }
 }

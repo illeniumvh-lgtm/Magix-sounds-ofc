@@ -3,9 +3,9 @@
     author:"MAGIX",
     access:"RESTRICTED",
     category:"MAGIX Vila",
-    description:"Srta. Aurora Ravencrest",
+    description:"Sophie Becker",
     entityTypeId:"easy_npc:humanoid",
-    name:"Srta. Aurora Ravencrest",
+    name:"Sophie Becker",
     version:"1.0.0"
   },
   data:{
@@ -29,7 +29,7 @@
                   Value:13000
                 }]
             },
-            Cmd:"/playsound magix:vila.aurora.02 voice @initiator ~ ~ ~ 1 1",
+            Cmd:"/playsound magix:vila.sophie.02 voice @initiator ~ ~ ~ 1 1",
             Type:"COMMAND"
           },{
             ConditionDataSet:{
@@ -49,7 +49,7 @@
                   Value:13000
                 }]
             },
-            Cmd:"/playsound magix:vila.aurora.01 voice @initiator ~ ~ ~ 1 1",
+            Cmd:"/playsound magix:vila.sophie.01 voice @initiator ~ ~ ~ 1 1",
             Type:"COMMAND"
           },{
             Type:"OPEN_DEFAULT_DIALOG"
@@ -60,7 +60,7 @@
         Base:0.5d,
         Name:"minecraft:generic.movement_speed"
       }],
-    CustomName:'{"color": "#F2A7C3", "text": "Srta. Aurora Ravencrest"}',
+    CustomName:'{"color": "#E07B39", "text": "Sophie Becker"}',
     DialogData:{
       DialogDataSet:[{
           Buttons:[{
@@ -68,46 +68,46 @@
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.aurora.03 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.sophie.03 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Cmd:"conversa_1",
                   Type:"OPEN_NAMED_DIALOG"
                 }],
               Label:"b_conversa_1",
-              Name:"Preciso de ajuda com a escola."
+              Name:"O que você está inventando?"
             },{
               Actions:[{
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.aurora.04 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.sophie.04 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Cmd:"conversa_2",
                   Type:"OPEN_NAMED_DIALOG"
                 }],
               Label:"b_conversa_2",
-              Name:"Posso ver os registros dos alunos?"
+              Name:"Você trabalha na taverna?"
             },{
               Actions:[{
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.aurora.07 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.sophie.05 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Cmd:"conversa_3",
                   Type:"OPEN_NAMED_DIALOG"
                 }],
               Label:"b_conversa_3",
-              Name:"O que aconteceu com a Chama dos Fundadores?"
+              Name:"Magia não é melhor que máquina?"
             },{
               Actions:[{
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.aurora.08 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.sophie.06 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Cmd:"pista_1",
@@ -120,14 +120,14 @@
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.aurora.11 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.sophie.09 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Type:"CLOSE_DIALOG"
                 },{
                   Msg:{
                     T:4b,
-                    Texts:["<#F2A7C3>Aurora:</#F2A7C3> Boa aula! E por favor, não conta para ninguém que eu te mostrei aquilo."]
+                    Texts:["<#E07B39>Sophie:</#E07B39> Vai lá. E se explodir alguma coisa, não fui eu."]
                   },
                   Type:"MESSAGE"
                 }],
@@ -143,7 +143,7 @@
           Name:"Saudação (noite)",
           Priority:30,
           Texts:[{
-              Text:"Secretaria de Ravenhollow, em que posso... ai, derrubei tudo de novo."
+              Text:"Ah, é você. Senta aí, pode mexer em tudo, menos no que está fumaçando."
             }]
         },{
           Buttons:[{
@@ -151,46 +151,46 @@
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.aurora.03 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.sophie.03 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Cmd:"conversa_1",
                   Type:"OPEN_NAMED_DIALOG"
                 }],
               Label:"b_conversa_1",
-              Name:"Preciso de ajuda com a escola."
+              Name:"O que você está inventando?"
             },{
               Actions:[{
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.aurora.04 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.sophie.04 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Cmd:"conversa_2",
                   Type:"OPEN_NAMED_DIALOG"
                 }],
               Label:"b_conversa_2",
-              Name:"Posso ver os registros dos alunos?"
+              Name:"Você trabalha na taverna?"
             },{
               Actions:[{
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.aurora.07 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.sophie.05 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Cmd:"conversa_3",
                   Type:"OPEN_NAMED_DIALOG"
                 }],
               Label:"b_conversa_3",
-              Name:"O que aconteceu com a Chama dos Fundadores?"
+              Name:"Magia não é melhor que máquina?"
             },{
               Actions:[{
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.aurora.08 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.sophie.06 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Cmd:"pista_1",
@@ -203,14 +203,14 @@
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.aurora.11 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.sophie.09 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Type:"CLOSE_DIALOG"
                 },{
                   Msg:{
                     T:4b,
-                    Texts:["<#F2A7C3>Aurora:</#F2A7C3> Boa aula! E por favor, não conta para ninguém que eu te mostrei aquilo."]
+                    Texts:["<#E07B39>Sophie:</#E07B39> Vai lá. E se explodir alguma coisa, não fui eu."]
                   },
                   Type:"MESSAGE"
                 }],
@@ -224,7 +224,7 @@
           Name:"Saudação",
           Priority:10,
           Texts:[{
-              Text:"Bom dia! Ou boa noite? Desculpa, com essa névoa eu nunca sei."
+              Text:"Se for pedir para eu consertar sua varinha, a fila é ali. E a fila sou eu me ignorando."
             }]
         },{
           Buttons:[{
@@ -232,46 +232,46 @@
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.aurora.03 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.sophie.03 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Cmd:"conversa_1",
                   Type:"OPEN_NAMED_DIALOG"
                 }],
               Label:"b_conversa_1",
-              Name:"Preciso de ajuda com a escola."
+              Name:"O que você está inventando?"
             },{
               Actions:[{
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.aurora.04 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.sophie.04 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Cmd:"conversa_2",
                   Type:"OPEN_NAMED_DIALOG"
                 }],
               Label:"b_conversa_2",
-              Name:"Posso ver os registros dos alunos?"
+              Name:"Você trabalha na taverna?"
             },{
               Actions:[{
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.aurora.07 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.sophie.05 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Cmd:"conversa_3",
                   Type:"OPEN_NAMED_DIALOG"
                 }],
               Label:"b_conversa_3",
-              Name:"O que aconteceu com a Chama dos Fundadores?"
+              Name:"Magia não é melhor que máquina?"
             },{
               Actions:[{
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.aurora.08 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.sophie.06 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Cmd:"pista_1",
@@ -284,14 +284,14 @@
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.aurora.11 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.sophie.09 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Type:"CLOSE_DIALOG"
                 },{
                   Msg:{
                     T:4b,
-                    Texts:["<#F2A7C3>Aurora:</#F2A7C3> Boa aula! E por favor, não conta para ninguém que eu te mostrei aquilo."]
+                    Texts:["<#E07B39>Sophie:</#E07B39> Vai lá. E se explodir alguma coisa, não fui eu."]
                   },
                   Type:"MESSAGE"
                 }],
@@ -313,66 +313,12 @@
               Name:"Voltar"
             }],
           Label:"conversa_1",
-          Name:"Preciso de ajuda com a escola.",
+          Name:"O que você está inventando?",
           Texts:[{
-              Text:"As aulas começam com o sino da manhã. Os portões fecham no pôr do sol. Isso eu sei de cor!"
+              Text:"Uma lanterna que corta a névoa. Cristal e fogo, igual os ferreiros de Zalthor faziam."
             }]
         },{
           Buttons:[{
-              Actions:[{
-                  Cmd:"menu",
-                  Type:"OPEN_NAMED_DIALOG"
-                }],
-              Label:"b_voltar",
-              Name:"Voltar"
-            }],
-          Label:"conversa_2_mais_mais",
-          Name:"Olhar os registros",
-          Texts:[{
-              Text:"Que estranho. Tem nomes riscados aqui. Com tinta bem antiga."
-            }]
-        },{
-          Buttons:[{
-              Actions:[{
-                  Cmd:"/stopsound @initiator voice",
-                  Type:"COMMAND"
-                },{
-                  Cmd:"/playsound magix:vila.aurora.06 voice @initiator ~ ~ ~ 1 1",
-                  Type:"COMMAND"
-                },{
-                  Cmd:"conversa_2_mais_mais",
-                  Type:"OPEN_NAMED_DIALOG"
-                }],
-              Label:"b_conversa_2_mais_mais",
-              Name:"Olhar os registros"
-            },{
-              Actions:[{
-                  Cmd:"menu",
-                  Type:"OPEN_NAMED_DIALOG"
-                }],
-              Label:"b_voltar",
-              Name:"Voltar"
-            }],
-          Label:"conversa_2_mais",
-          Name:"Só uma olhadinha, por favor.",
-          Texts:[{
-              Text:"Tá bom, só uma olhadinha. Mas você não viu nada, combinado?"
-            }]
-        },{
-          Buttons:[{
-              Actions:[{
-                  Cmd:"/stopsound @initiator voice",
-                  Type:"COMMAND"
-                },{
-                  Cmd:"/playsound magix:vila.aurora.05 voice @initiator ~ ~ ~ 1 1",
-                  Type:"COMMAND"
-                },{
-                  Cmd:"conversa_2_mais",
-                  Type:"OPEN_NAMED_DIALOG"
-                }],
-              Label:"b_conversa_2_mais",
-              Name:"Só uma olhadinha, por favor."
-            },{
               Actions:[{
                   Cmd:"menu",
                   Type:"OPEN_NAMED_DIALOG"
@@ -381,9 +327,9 @@
               Name:"Voltar"
             }],
           Label:"conversa_2",
-          Name:"Posso ver os registros dos alu",
+          Name:"Você trabalha na taverna?",
           Texts:[{
-              Text:"Não, não, isso é só para o diretor. Eu nem deveria ter a chave."
+              Text:"Quando meu pai precisa. Ou seja, sempre. O Lupi serve, eu limpo a bagunça dos bêbados."
             }]
         },{
           Buttons:[{
@@ -395,9 +341,9 @@
               Name:"Voltar"
             }],
           Label:"conversa_3",
-          Name:"O que aconteceu com a Chama do",
+          Name:"Magia não é melhor que máquina",
           Texts:[{
-              Text:"A versão oficial é que foi o vento. Só que o Salão não tem janela."
+              Text:"Magia precisa de quem nasceu com ela. Máquina precisa de quem pensa. Escolha a sua."
             }]
         },{
           Buttons:[{
@@ -405,7 +351,7 @@
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.aurora.09 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.sophie.07 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Cmd:"pista_2",
@@ -424,7 +370,7 @@
           Label:"pista_1",
           Name:"Boato 1",
           Texts:[{
-              Text:"Os quadros dos diretores mudam de posição. Eu juro que mudam. Ninguém acredita em mim."
+              Text:"Os mineiros juram que ouvem passos de ferro debaixo da terra. Um colosso andando. Eu queria ver as engrenagens dele."
             }]
         },{
           Buttons:[{
@@ -432,7 +378,7 @@
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.aurora.10 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.sophie.08 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Cmd:"pista_3",
@@ -451,7 +397,7 @@
           Label:"pista_2",
           Name:"Boato 2",
           Texts:[{
-              Text:"O diretor pediu a planta antiga das criptas. Pediu duas vezes esta semana."
+              Text:"Meu medidor de cristal enlouquece perto das criptas. Tem alguma coisa lá embaixo puxando energia."
             }]
         },{
           Buttons:[{
@@ -465,7 +411,7 @@
           Label:"pista_3",
           Name:"Boato 3",
           Texts:[{
-              Text:"No arquivo tem uma ficha de 1124 escrita só 'Inverno Cinzento'. O resto foi arrancado."
+              Text:"Na taverna, de madrugada, o povo fala de um cavaleiro com cabeça de abóbora. Bebida ou verdade, sei lá."
             }]
         }],
       Type:"CUSTOM"
@@ -488,9 +434,10 @@
     PersistenceRequired:1b,
     SkinData:{
       Type:"CUSTOM",
-      UUID:[I;1619706780,260911371,-1487236961,-2140719112]
+      UUID:[I;1655615377,1226586657,-1352923440,1277141675]
     },
-    Tags:["magix_vila","magix_vila_aurora"],
+    Tags:["mx_npc","mx_vila","mx_vila_sophie"],
+    CustomNameVisible:1b,
     id:"easy_npc:humanoid"
   }
 }

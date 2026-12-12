@@ -434,9 +434,10 @@
     PersistenceRequired:1b,
     SkinData:{
       Type:"CUSTOM",
-      UUID:[I;-1511839078,918633575,-1191093857,-1462187546]
+      UUID:[I;1767601426,951400429,-1152473222,-1392221639]
     },
-    Tags:["magix_vila","magix_vila_peach"],
+    Tags:["mx_npc","mx_vila","mx_vila_peach"],
+    CustomNameVisible:1b,
     id:"easy_npc:humanoid"
   }
 }

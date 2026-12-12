@@ -3,9 +3,9 @@
     author:"MAGIX",
     access:"RESTRICTED",
     category:"MAGIX Vila",
-    description:"Sophie Becker",
+    description:"Jessie Lovegod",
     entityTypeId:"easy_npc:humanoid",
-    name:"Sophie Becker",
+    name:"Jessie Lovegod",
     version:"1.0.0"
   },
   data:{
@@ -29,7 +29,7 @@
                   Value:13000
                 }]
             },
-            Cmd:"/playsound magix:vila.sophie.02 voice @initiator ~ ~ ~ 1 1",
+            Cmd:"/playsound magix:vila.jessie.02 voice @initiator ~ ~ ~ 1 1",
             Type:"COMMAND"
           },{
             ConditionDataSet:{
@@ -49,7 +49,7 @@
                   Value:13000
                 }]
             },
-            Cmd:"/playsound magix:vila.sophie.01 voice @initiator ~ ~ ~ 1 1",
+            Cmd:"/playsound magix:vila.jessie.01 voice @initiator ~ ~ ~ 1 1",
             Type:"COMMAND"
           },{
             Type:"OPEN_DEFAULT_DIALOG"
@@ -60,7 +60,7 @@
         Base:0.5d,
         Name:"minecraft:generic.movement_speed"
       }],
-    CustomName:'{"color": "#E07B39", "text": "Sophie Becker"}',
+    CustomName:'{"color": "#B9A3E3", "text": "Jessie Lovegod"}',
     DialogData:{
       DialogDataSet:[{
           Buttons:[{
@@ -68,46 +68,46 @@
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.sophie.03 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.jessie.03 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Cmd:"conversa_1",
                   Type:"OPEN_NAMED_DIALOG"
                 }],
               Label:"b_conversa_1",
-              Name:"O que você está inventando?"
+              Name:"Por que temos que dormir tão cedo?"
             },{
               Actions:[{
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.sophie.04 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.jessie.04 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Cmd:"conversa_2",
                   Type:"OPEN_NAMED_DIALOG"
                 }],
               Label:"b_conversa_2",
-              Name:"Você trabalha na taverna?"
+              Name:"O que ensinam em Faelória sobre o passado?"
             },{
               Actions:[{
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.sophie.05 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.jessie.05 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Cmd:"conversa_3",
                   Type:"OPEN_NAMED_DIALOG"
                 }],
               Label:"b_conversa_3",
-              Name:"Magia não é melhor que máquina?"
+              Name:"A Kali vive passando por aqui, né?"
             },{
               Actions:[{
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.sophie.06 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.jessie.06 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Cmd:"pista_1",
@@ -120,14 +120,14 @@
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.sophie.09 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.jessie.09 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Type:"CLOSE_DIALOG"
                 },{
                   Msg:{
                     T:4b,
-                    Texts:["<#E07B39>Sophie:</#E07B39> Vai lá. E se explodir alguma coisa, não fui eu."]
+                    Texts:["<#B9A3E3>Jessie:</#B9A3E3> Leva um pedaço para o caminho. E volta antes do sino!"]
                   },
                   Type:"MESSAGE"
                 }],
@@ -143,7 +143,7 @@
           Name:"Saudação (noite)",
           Priority:30,
           Texts:[{
-              Text:"Ah, é você. Senta aí, pode mexer em tudo, menos no que está fumaçando."
+              Text:"Já passou da hora, meu bem. Cama. Agora."
             }]
         },{
           Buttons:[{
@@ -151,46 +151,46 @@
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.sophie.03 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.jessie.03 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Cmd:"conversa_1",
                   Type:"OPEN_NAMED_DIALOG"
                 }],
               Label:"b_conversa_1",
-              Name:"O que você está inventando?"
+              Name:"Por que temos que dormir tão cedo?"
             },{
               Actions:[{
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.sophie.04 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.jessie.04 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Cmd:"conversa_2",
                   Type:"OPEN_NAMED_DIALOG"
                 }],
               Label:"b_conversa_2",
-              Name:"Você trabalha na taverna?"
+              Name:"O que ensinam em Faelória sobre o passado?"
             },{
               Actions:[{
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.sophie.05 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.jessie.05 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Cmd:"conversa_3",
                   Type:"OPEN_NAMED_DIALOG"
                 }],
               Label:"b_conversa_3",
-              Name:"Magia não é melhor que máquina?"
+              Name:"A Kali vive passando por aqui, né?"
             },{
               Actions:[{
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.sophie.06 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.jessie.06 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Cmd:"pista_1",
@@ -203,14 +203,14 @@
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.sophie.09 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.jessie.09 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Type:"CLOSE_DIALOG"
                 },{
                   Msg:{
                     T:4b,
-                    Texts:["<#E07B39>Sophie:</#E07B39> Vai lá. E se explodir alguma coisa, não fui eu."]
+                    Texts:["<#B9A3E3>Jessie:</#B9A3E3> Leva um pedaço para o caminho. E volta antes do sino!"]
                   },
                   Type:"MESSAGE"
                 }],
@@ -224,7 +224,7 @@
           Name:"Saudação",
           Priority:10,
           Texts:[{
-              Text:"Se for pedir para eu consertar sua varinha, a fila é ali. E a fila sou eu me ignorando."
+              Text:"Oi, meu bem! Tem bolo de maçã na cozinha. Mas só depois de lavar as mãos."
             }]
         },{
           Buttons:[{
@@ -232,46 +232,46 @@
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.sophie.03 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.jessie.03 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Cmd:"conversa_1",
                   Type:"OPEN_NAMED_DIALOG"
                 }],
               Label:"b_conversa_1",
-              Name:"O que você está inventando?"
+              Name:"Por que temos que dormir tão cedo?"
             },{
               Actions:[{
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.sophie.04 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.jessie.04 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Cmd:"conversa_2",
                   Type:"OPEN_NAMED_DIALOG"
                 }],
               Label:"b_conversa_2",
-              Name:"Você trabalha na taverna?"
+              Name:"O que ensinam em Faelória sobre o passado?"
             },{
               Actions:[{
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.sophie.05 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.jessie.05 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Cmd:"conversa_3",
                   Type:"OPEN_NAMED_DIALOG"
                 }],
               Label:"b_conversa_3",
-              Name:"Magia não é melhor que máquina?"
+              Name:"A Kali vive passando por aqui, né?"
             },{
               Actions:[{
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.sophie.06 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.jessie.06 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Cmd:"pista_1",
@@ -284,14 +284,14 @@
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.sophie.09 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.jessie.09 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Type:"CLOSE_DIALOG"
                 },{
                   Msg:{
                     T:4b,
-                    Texts:["<#E07B39>Sophie:</#E07B39> Vai lá. E se explodir alguma coisa, não fui eu."]
+                    Texts:["<#B9A3E3>Jessie:</#B9A3E3> Leva um pedaço para o caminho. E volta antes do sino!"]
                   },
                   Type:"MESSAGE"
                 }],
@@ -313,9 +313,9 @@
               Name:"Voltar"
             }],
           Label:"conversa_1",
-          Name:"O que você está inventando?",
+          Name:"Por que temos que dormir tão c",
           Texts:[{
-              Text:"Uma lanterna que corta a névoa. Cristal e fogo, igual os ferreiros de Zalthor faziam."
+              Text:"Há muito tempo, uma aluna de Faelória dormiu e não acordou. Sem nenhuma ferida. Aqui a gente cuida uns dos outros."
             }]
         },{
           Buttons:[{
@@ -327,9 +327,9 @@
               Name:"Voltar"
             }],
           Label:"conversa_2",
-          Name:"Você trabalha na taverna?",
+          Name:"O que ensinam em Faelória sobr",
           Texts:[{
-              Text:"Quando meu pai precisa. Ou seja, sempre. O Lupi serve, eu limpo a bagunça dos bêbados."
+              Text:"Que as bruxas trouxeram o Devorador. E que Íris se jogou na frente de uma criança. A luz dela ainda protege a gente."
             }]
         },{
           Buttons:[{
@@ -341,9 +341,9 @@
               Name:"Voltar"
             }],
           Label:"conversa_3",
-          Name:"Magia não é melhor que máquina",
+          Name:"A Kali vive passando por aqui,",
           Texts:[{
-              Text:"Magia precisa de quem nasceu com ela. Máquina precisa de quem pensa. Escolha a sua."
+              Text:"A Kali? Ela vem pegar bolo. Sempre pega dois. Não sei por quê."
             }]
         },{
           Buttons:[{
@@ -351,7 +351,7 @@
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.sophie.07 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.jessie.07 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Cmd:"pista_2",
@@ -370,7 +370,7 @@
           Label:"pista_1",
           Name:"Boato 1",
           Texts:[{
-              Text:"Os mineiros juram que ouvem passos de ferro debaixo da terra. Um colosso andando. Eu queria ver as engrenagens dele."
+              Text:"Às vezes, de madrugada, uma cama aparece vazia e ainda quente. Eu conto as crianças três vezes por noite."
             }]
         },{
           Buttons:[{
@@ -378,7 +378,7 @@
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.sophie.08 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.jessie.08 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Cmd:"pista_3",
@@ -397,7 +397,7 @@
           Label:"pista_2",
           Name:"Boato 2",
           Texts:[{
-              Text:"Meu medidor de cristal enlouquece perto das criptas. Tem alguma coisa lá embaixo puxando energia."
+              Text:"Ouvi três vozes rindo no fundo do castelo na noite da Chama. Desde então durmo com a vela acesa."
             }]
         },{
           Buttons:[{
@@ -411,7 +411,7 @@
           Label:"pista_3",
           Name:"Boato 3",
           Texts:[{
-              Text:"Na taverna, de madrugada, o povo fala de um cavaleiro com cabeça de abóbora. Bebida ou verdade, sei lá."
+              Text:"O Enchantix só nasce de quem salva alguém. Lembra disso quando estiver com medo."
             }]
         }],
       Type:"CUSTOM"
@@ -434,9 +434,10 @@
     PersistenceRequired:1b,
     SkinData:{
       Type:"CUSTOM",
-      UUID:[I;-2024748880,896546383,-1573740537,-2137791757]
+      UUID:[I;2102986997,540163357,-1306221961,-1572110227]
     },
-    Tags:["magix_vila","magix_vila_sophie"],
+    Tags:["mx_npc","mx_vila","mx_vila_jessie"],
+    CustomNameVisible:1b,
     id:"easy_npc:humanoid"
   }
 }

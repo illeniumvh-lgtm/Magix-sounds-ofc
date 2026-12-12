@@ -3,9 +3,9 @@
     author:"MAGIX",
     access:"RESTRICTED",
     category:"MAGIX Vila",
-    description:"Ryan Belzin",
+    description:"Kali Boldin",
     entityTypeId:"easy_npc:humanoid",
-    name:"Ryan Belzin",
+    name:"Kali Boldin",
     version:"1.0.0"
   },
   data:{
@@ -29,7 +29,7 @@
                   Value:13000
                 }]
             },
-            Cmd:"/playsound magix:vila.ryan.02 voice @initiator ~ ~ ~ 1 1",
+            Cmd:"/playsound magix:vila.kali.02 voice @initiator ~ ~ ~ 1 1",
             Type:"COMMAND"
           },{
             ConditionDataSet:{
@@ -49,7 +49,7 @@
                   Value:13000
                 }]
             },
-            Cmd:"/playsound magix:vila.ryan.01 voice @initiator ~ ~ ~ 1 1",
+            Cmd:"/playsound magix:vila.kali.01 voice @initiator ~ ~ ~ 1 1",
             Type:"COMMAND"
           },{
             Type:"OPEN_DEFAULT_DIALOG"
@@ -60,7 +60,7 @@
         Base:0.5d,
         Name:"minecraft:generic.movement_speed"
       }],
-    CustomName:'{"color": "#7A2E3A", "text": "Ryan Belzin"}',
+    CustomName:'{"color": "#C0392B", "text": "Kali Boldin"}',
     DialogData:{
       DialogDataSet:[{
           Buttons:[{
@@ -68,46 +68,46 @@
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.ryan.03 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.kali.03 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Cmd:"conversa_1",
                   Type:"OPEN_NAMED_DIALOG"
                 }],
               Label:"b_conversa_1",
-              Name:"Quantos anos você tem?"
+              Name:"Kali? Igual a bruxa?"
             },{
               Actions:[{
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.ryan.04 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.kali.04 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Cmd:"conversa_2",
                   Type:"OPEN_NAMED_DIALOG"
                 }],
               Label:"b_conversa_2",
-              Name:"O que ensinam em Velmora sobre o passado?"
+              Name:"O que são as Provas de Zalthor?"
             },{
               Actions:[{
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.ryan.05 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.kali.05 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Cmd:"conversa_3",
                   Type:"OPEN_NAMED_DIALOG"
                 }],
               Label:"b_conversa_3",
-              Name:"Vampiros existem mesmo?"
+              Name:"A Jessie mandou um oi."
             },{
               Actions:[{
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.ryan.07 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.kali.06 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Cmd:"pista_1",
@@ -120,14 +120,14 @@
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.ryan.10 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.kali.09 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Type:"CLOSE_DIALOG"
                 },{
                   Msg:{
                     T:4b,
-                    Texts:["<#7A2E3A>Ryan:</#7A2E3A> Vai. E fecha a porta."]
+                    Texts:["<#C0392B>Kali:</#C0392B> Dispensado. E se eu te pegar fora depois do sino, você limpa o estábulo por um mês."]
                   },
                   Type:"MESSAGE"
                 }],
@@ -143,7 +143,7 @@
           Name:"Saudação (noite)",
           Priority:30,
           Texts:[{
-              Text:"Fala logo. Eu tenho ronda."
+              Text:"Postura! Aluno de Zalthor não anda curvado. Nem os outros, enquanto eu estiver aqui."
             }]
         },{
           Buttons:[{
@@ -151,46 +151,46 @@
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.ryan.03 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.kali.03 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Cmd:"conversa_1",
                   Type:"OPEN_NAMED_DIALOG"
                 }],
               Label:"b_conversa_1",
-              Name:"Quantos anos você tem?"
+              Name:"Kali? Igual a bruxa?"
             },{
               Actions:[{
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.ryan.04 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.kali.04 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Cmd:"conversa_2",
                   Type:"OPEN_NAMED_DIALOG"
                 }],
               Label:"b_conversa_2",
-              Name:"O que ensinam em Velmora sobre o passado?"
+              Name:"O que são as Provas de Zalthor?"
             },{
               Actions:[{
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.ryan.05 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.kali.05 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Cmd:"conversa_3",
                   Type:"OPEN_NAMED_DIALOG"
                 }],
               Label:"b_conversa_3",
-              Name:"Vampiros existem mesmo?"
+              Name:"A Jessie mandou um oi."
             },{
               Actions:[{
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.ryan.07 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.kali.06 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Cmd:"pista_1",
@@ -203,14 +203,14 @@
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.ryan.10 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.kali.09 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Type:"CLOSE_DIALOG"
                 },{
                   Msg:{
                     T:4b,
-                    Texts:["<#7A2E3A>Ryan:</#7A2E3A> Vai. E fecha a porta."]
+                    Texts:["<#C0392B>Kali:</#C0392B> Dispensado. E se eu te pegar fora depois do sino, você limpa o estábulo por um mês."]
                   },
                   Type:"MESSAGE"
                 }],
@@ -224,7 +224,7 @@
           Name:"Saudação",
           Priority:10,
           Texts:[{
-              Text:"Hm."
+              Text:"Tá olhando o quê? Ou fala, ou some da minha frente."
             }]
         },{
           Buttons:[{
@@ -232,46 +232,46 @@
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.ryan.03 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.kali.03 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Cmd:"conversa_1",
                   Type:"OPEN_NAMED_DIALOG"
                 }],
               Label:"b_conversa_1",
-              Name:"Quantos anos você tem?"
+              Name:"Kali? Igual a bruxa?"
             },{
               Actions:[{
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.ryan.04 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.kali.04 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Cmd:"conversa_2",
                   Type:"OPEN_NAMED_DIALOG"
                 }],
               Label:"b_conversa_2",
-              Name:"O que ensinam em Velmora sobre o passado?"
+              Name:"O que são as Provas de Zalthor?"
             },{
               Actions:[{
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.ryan.05 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.kali.05 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Cmd:"conversa_3",
                   Type:"OPEN_NAMED_DIALOG"
                 }],
               Label:"b_conversa_3",
-              Name:"Vampiros existem mesmo?"
+              Name:"A Jessie mandou um oi."
             },{
               Actions:[{
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.ryan.07 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.kali.06 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Cmd:"pista_1",
@@ -284,14 +284,14 @@
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.ryan.10 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.kali.09 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Type:"CLOSE_DIALOG"
                 },{
                   Msg:{
                     T:4b,
-                    Texts:["<#7A2E3A>Ryan:</#7A2E3A> Vai. E fecha a porta."]
+                    Texts:["<#C0392B>Kali:</#C0392B> Dispensado. E se eu te pegar fora depois do sino, você limpa o estábulo por um mês."]
                   },
                   Type:"MESSAGE"
                 }],
@@ -313,9 +313,9 @@
               Name:"Voltar"
             }],
           Label:"conversa_1",
-          Name:"Quantos anos você tem?",
+          Name:"Kali? Igual a bruxa?",
           Texts:[{
-              Text:"Próxima pergunta."
+              Text:"Com I. Repete essa comparação e você vai dormir na enfermaria."
             }]
         },{
           Buttons:[{
@@ -327,39 +327,12 @@
               Name:"Voltar"
             }],
           Label:"conversa_2",
-          Name:"O que ensinam em Velmora sobre",
+          Name:"O que são as Provas de Zalthor",
           Texts:[{
-              Text:"Que foi um mago quem salvou o mundo. E que foi uma fada quem mostrou o Livro às três bruxas."
+              Text:"Lionel jurou que ninguém sobe de posto sem enfrentar, com a própria espada, o que matou os homens dele. Ninguém chegou a Juramentado desde então."
             }]
         },{
           Buttons:[{
-              Actions:[{
-                  Cmd:"menu",
-                  Type:"OPEN_NAMED_DIALOG"
-                }],
-              Label:"b_voltar",
-              Name:"Voltar"
-            }],
-          Label:"conversa_3_mais",
-          Name:"Isso pode ser qualquer coisa.",
-          Texts:[{
-              Text:"E a Lua Sangrenta voltou. Acha que é coincidência?"
-            }]
-        },{
-          Buttons:[{
-              Actions:[{
-                  Cmd:"/stopsound @initiator voice",
-                  Type:"COMMAND"
-                },{
-                  Cmd:"/playsound magix:vila.ryan.06 voice @initiator ~ ~ ~ 1 1",
-                  Type:"COMMAND"
-                },{
-                  Cmd:"conversa_3_mais",
-                  Type:"OPEN_NAMED_DIALOG"
-                }],
-              Label:"b_conversa_3_mais",
-              Name:"Isso pode ser qualquer coisa."
-            },{
               Actions:[{
                   Cmd:"menu",
                   Type:"OPEN_NAMED_DIALOG"
@@ -368,9 +341,9 @@
               Name:"Voltar"
             }],
           Label:"conversa_3",
-          Name:"Vampiros existem mesmo?",
+          Name:"A Jessie mandou um oi.",
           Texts:[{
-              Text:"Camas vazias. Ainda quentes. Nenhuma ferida. Me diz você o que bebe a vida de alguém assim."
+              Text:"Ela... mandou? Quer dizer, tanto faz. Ela falou mais alguma coisa?"
             }]
         },{
           Buttons:[{
@@ -378,7 +351,7 @@
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.ryan.08 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.kali.07 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Cmd:"pista_2",
@@ -397,7 +370,7 @@
           Label:"pista_1",
           Name:"Boato 1",
           Texts:[{
-              Text:"Os sussurros nos corredores de Velmora estão mais fracos. Faz séculos que eles nunca paravam."
+              Text:"Zalthor nunca contou a sua versão da história. A gente só guarda. E guarda bem."
             }]
         },{
           Buttons:[{
@@ -405,7 +378,7 @@
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.ryan.09 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.kali.08 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Cmd:"pista_3",
@@ -424,7 +397,7 @@
           Label:"pista_2",
           Name:"Boato 2",
           Texts:[{
-              Text:"Alho na janela. Prata no bolso. E nunca convide ninguém para entrar depois do sino."
+              Text:"Tawan perdeu um olho protegendo alunos. Se ele aguentou, você aguenta uma ronda noturna."
             }]
         },{
           Buttons:[{
@@ -438,7 +411,7 @@
           Label:"pista_3",
           Name:"Boato 3",
           Texts:[{
-              Text:"Tem um quarto em Velmora que ninguém usa desde 1124. Eu não deixo abrir."
+              Text:"Os guardas viram rastros perto do muro. Alguma coisa que morre e volta. Fica dentro do castelo à noite."
             }]
         }],
       Type:"CUSTOM"
@@ -461,9 +434,10 @@
     PersistenceRequired:1b,
     SkinData:{
       Type:"CUSTOM",
-      UUID:[I;-1052768606,866071223,-1537492941,-571055460]
+      UUID:[I;427482395,-378128500,-1136226158,-1440572909]
     },
-    Tags:["magix_vila","magix_vila_ryan"],
+    Tags:["mx_npc","mx_vila","mx_vila_kali"],
+    CustomNameVisible:1b,
     id:"easy_npc:humanoid"
   }
 }

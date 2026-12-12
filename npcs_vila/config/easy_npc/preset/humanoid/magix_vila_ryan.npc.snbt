@@ -3,9 +3,9 @@
     author:"MAGIX",
     access:"RESTRICTED",
     category:"MAGIX Vila",
-    description:"Jessie Lovegod",
+    description:"Ryan Belzin",
     entityTypeId:"easy_npc:humanoid",
-    name:"Jessie Lovegod",
+    name:"Ryan Belzin",
     version:"1.0.0"
   },
   data:{
@@ -29,7 +29,7 @@
                   Value:13000
                 }]
             },
-            Cmd:"/playsound magix:vila.jessie.02 voice @initiator ~ ~ ~ 1 1",
+            Cmd:"/playsound magix:vila.ryan.02 voice @initiator ~ ~ ~ 1 1",
             Type:"COMMAND"
           },{
             ConditionDataSet:{
@@ -49,7 +49,7 @@
                   Value:13000
                 }]
             },
-            Cmd:"/playsound magix:vila.jessie.01 voice @initiator ~ ~ ~ 1 1",
+            Cmd:"/playsound magix:vila.ryan.01 voice @initiator ~ ~ ~ 1 1",
             Type:"COMMAND"
           },{
             Type:"OPEN_DEFAULT_DIALOG"
@@ -60,7 +60,7 @@
         Base:0.5d,
         Name:"minecraft:generic.movement_speed"
       }],
-    CustomName:'{"color": "#B9A3E3", "text": "Jessie Lovegod"}',
+    CustomName:'{"color": "#7A2E3A", "text": "Ryan Belzin"}',
     DialogData:{
       DialogDataSet:[{
           Buttons:[{
@@ -68,46 +68,46 @@
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.jessie.03 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.ryan.03 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Cmd:"conversa_1",
                   Type:"OPEN_NAMED_DIALOG"
                 }],
               Label:"b_conversa_1",
-              Name:"Por que temos que dormir tão cedo?"
+              Name:"Quantos anos você tem?"
             },{
               Actions:[{
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.jessie.04 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.ryan.04 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Cmd:"conversa_2",
                   Type:"OPEN_NAMED_DIALOG"
                 }],
               Label:"b_conversa_2",
-              Name:"O que ensinam em Faelória sobre o passado?"
+              Name:"O que ensinam em Velmora sobre o passado?"
             },{
               Actions:[{
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.jessie.05 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.ryan.05 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Cmd:"conversa_3",
                   Type:"OPEN_NAMED_DIALOG"
                 }],
               Label:"b_conversa_3",
-              Name:"A Kali vive passando por aqui, né?"
+              Name:"Vampiros existem mesmo?"
             },{
               Actions:[{
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.jessie.06 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.ryan.07 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Cmd:"pista_1",
@@ -120,14 +120,14 @@
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.jessie.09 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.ryan.10 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Type:"CLOSE_DIALOG"
                 },{
                   Msg:{
                     T:4b,
-                    Texts:["<#B9A3E3>Jessie:</#B9A3E3> Leva um pedaço para o caminho. E volta antes do sino!"]
+                    Texts:["<#7A2E3A>Ryan:</#7A2E3A> Vai. E fecha a porta."]
                   },
                   Type:"MESSAGE"
                 }],
@@ -143,7 +143,7 @@
           Name:"Saudação (noite)",
           Priority:30,
           Texts:[{
-              Text:"Já passou da hora, meu bem. Cama. Agora."
+              Text:"Fala logo. Eu tenho ronda."
             }]
         },{
           Buttons:[{
@@ -151,46 +151,46 @@
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.jessie.03 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.ryan.03 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Cmd:"conversa_1",
                   Type:"OPEN_NAMED_DIALOG"
                 }],
               Label:"b_conversa_1",
-              Name:"Por que temos que dormir tão cedo?"
+              Name:"Quantos anos você tem?"
             },{
               Actions:[{
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.jessie.04 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.ryan.04 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Cmd:"conversa_2",
                   Type:"OPEN_NAMED_DIALOG"
                 }],
               Label:"b_conversa_2",
-              Name:"O que ensinam em Faelória sobre o passado?"
+              Name:"O que ensinam em Velmora sobre o passado?"
             },{
               Actions:[{
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.jessie.05 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.ryan.05 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Cmd:"conversa_3",
                   Type:"OPEN_NAMED_DIALOG"
                 }],
               Label:"b_conversa_3",
-              Name:"A Kali vive passando por aqui, né?"
+              Name:"Vampiros existem mesmo?"
             },{
               Actions:[{
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.jessie.06 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.ryan.07 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Cmd:"pista_1",
@@ -203,14 +203,14 @@
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.jessie.09 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.ryan.10 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Type:"CLOSE_DIALOG"
                 },{
                   Msg:{
                     T:4b,
-                    Texts:["<#B9A3E3>Jessie:</#B9A3E3> Leva um pedaço para o caminho. E volta antes do sino!"]
+                    Texts:["<#7A2E3A>Ryan:</#7A2E3A> Vai. E fecha a porta."]
                   },
                   Type:"MESSAGE"
                 }],
@@ -224,7 +224,7 @@
           Name:"Saudação",
           Priority:10,
           Texts:[{
-              Text:"Oi, meu bem! Tem bolo de maçã na cozinha. Mas só depois de lavar as mãos."
+              Text:"Hm."
             }]
         },{
           Buttons:[{
@@ -232,46 +232,46 @@
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.jessie.03 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.ryan.03 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Cmd:"conversa_1",
                   Type:"OPEN_NAMED_DIALOG"
                 }],
               Label:"b_conversa_1",
-              Name:"Por que temos que dormir tão cedo?"
+              Name:"Quantos anos você tem?"
             },{
               Actions:[{
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.jessie.04 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.ryan.04 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Cmd:"conversa_2",
                   Type:"OPEN_NAMED_DIALOG"
                 }],
               Label:"b_conversa_2",
-              Name:"O que ensinam em Faelória sobre o passado?"
+              Name:"O que ensinam em Velmora sobre o passado?"
             },{
               Actions:[{
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.jessie.05 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.ryan.05 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Cmd:"conversa_3",
                   Type:"OPEN_NAMED_DIALOG"
                 }],
               Label:"b_conversa_3",
-              Name:"A Kali vive passando por aqui, né?"
+              Name:"Vampiros existem mesmo?"
             },{
               Actions:[{
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.jessie.06 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.ryan.07 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Cmd:"pista_1",
@@ -284,14 +284,14 @@
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.jessie.09 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.ryan.10 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Type:"CLOSE_DIALOG"
                 },{
                   Msg:{
                     T:4b,
-                    Texts:["<#B9A3E3>Jessie:</#B9A3E3> Leva um pedaço para o caminho. E volta antes do sino!"]
+                    Texts:["<#7A2E3A>Ryan:</#7A2E3A> Vai. E fecha a porta."]
                   },
                   Type:"MESSAGE"
                 }],
@@ -313,9 +313,9 @@
               Name:"Voltar"
             }],
           Label:"conversa_1",
-          Name:"Por que temos que dormir tão c",
+          Name:"Quantos anos você tem?",
           Texts:[{
-              Text:"Há muito tempo, uma aluna de Faelória dormiu e não acordou. Sem nenhuma ferida. Aqui a gente cuida uns dos outros."
+              Text:"Próxima pergunta."
             }]
         },{
           Buttons:[{
@@ -327,9 +327,9 @@
               Name:"Voltar"
             }],
           Label:"conversa_2",
-          Name:"O que ensinam em Faelória sobr",
+          Name:"O que ensinam em Velmora sobre",
           Texts:[{
-              Text:"Que as bruxas trouxeram o Devorador. E que Íris se jogou na frente de uma criança. A luz dela ainda protege a gente."
+              Text:"Que foi um mago quem salvou o mundo. E que foi uma fada quem mostrou o Livro às três bruxas."
             }]
         },{
           Buttons:[{
@@ -340,10 +340,10 @@
               Label:"b_voltar",
               Name:"Voltar"
             }],
-          Label:"conversa_3",
-          Name:"A Kali vive passando por aqui,",
+          Label:"conversa_3_mais",
+          Name:"Isso pode ser qualquer coisa.",
           Texts:[{
-              Text:"A Kali? Ela vem pegar bolo. Sempre pega dois. Não sei por quê."
+              Text:"E a Lua Sangrenta voltou. Acha que é coincidência?"
             }]
         },{
           Buttons:[{
@@ -351,7 +351,34 @@
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.jessie.07 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.ryan.06 voice @initiator ~ ~ ~ 1 1",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"conversa_3_mais",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_conversa_3_mais",
+              Name:"Isso pode ser qualquer coisa."
+            },{
+              Actions:[{
+                  Cmd:"menu",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_voltar",
+              Name:"Voltar"
+            }],
+          Label:"conversa_3",
+          Name:"Vampiros existem mesmo?",
+          Texts:[{
+              Text:"Camas vazias. Ainda quentes. Nenhuma ferida. Me diz você o que bebe a vida de alguém assim."
+            }]
+        },{
+          Buttons:[{
+              Actions:[{
+                  Cmd:"/stopsound @initiator voice",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"/playsound magix:vila.ryan.08 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Cmd:"pista_2",
@@ -370,7 +397,7 @@
           Label:"pista_1",
           Name:"Boato 1",
           Texts:[{
-              Text:"Às vezes, de madrugada, uma cama aparece vazia e ainda quente. Eu conto as crianças três vezes por noite."
+              Text:"Os sussurros nos corredores de Velmora estão mais fracos. Faz séculos que eles nunca paravam."
             }]
         },{
           Buttons:[{
@@ -378,7 +405,7 @@
                   Cmd:"/stopsound @initiator voice",
                   Type:"COMMAND"
                 },{
-                  Cmd:"/playsound magix:vila.jessie.08 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/playsound magix:vila.ryan.09 voice @initiator ~ ~ ~ 1 1",
                   Type:"COMMAND"
                 },{
                   Cmd:"pista_3",
@@ -397,7 +424,7 @@
           Label:"pista_2",
           Name:"Boato 2",
           Texts:[{
-              Text:"Ouvi três vozes rindo no fundo do castelo na noite da Chama. Desde então durmo com a vela acesa."
+              Text:"Alho na janela. Prata no bolso. E nunca convide ninguém para entrar depois do sino."
             }]
         },{
           Buttons:[{
@@ -411,7 +438,7 @@
           Label:"pista_3",
           Name:"Boato 3",
           Texts:[{
-              Text:"O Enchantix só nasce de quem salva alguém. Lembra disso quando estiver com medo."
+              Text:"Tem um quarto em Velmora que ninguém usa desde 1124. Eu não deixo abrir."
             }]
         }],
       Type:"CUSTOM"
@@ -434,9 +461,10 @@
     PersistenceRequired:1b,
     SkinData:{
       Type:"CUSTOM",
-      UUID:[I;2111509689,-1969735993,-1470899308,-1194110259]
+      UUID:[I;511188941,-216778133,-2079223137,1108656293]
     },
-    Tags:["magix_vila","magix_vila_jessie"],
+    Tags:["mx_npc","mx_vila","mx_vila_ryan"],
+    CustomNameVisible:1b,
     id:"easy_npc:humanoid"
   }
 }
