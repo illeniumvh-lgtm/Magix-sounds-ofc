@@ -19,17 +19,9 @@
                   Value:13000
                 }]
             },
-            Cmd:"/stopsound @initiator voice",
-            Type:"COMMAND"
-          },{
-            ConditionDataSet:{
-              ConditionDataSet:[{
-                  Operation:"GREATER_THAN_OR_EQUALS",
-                  Type:"TIME_OF_DAY",
-                  Value:13000
-                }]
-            },
-            Cmd:"/playsound magix:vila.peach.02 voice @initiator ~ ~ ~ 1 1",
+            Cmd:"/mxvila peach 02",
+            ExecAsUser:1b,
+            PermLevel:0,
             Type:"COMMAND"
           },{
             ConditionDataSet:{
@@ -39,17 +31,9 @@
                   Value:13000
                 }]
             },
-            Cmd:"/stopsound @initiator voice",
-            Type:"COMMAND"
-          },{
-            ConditionDataSet:{
-              ConditionDataSet:[{
-                  Operation:"LESS_THAN",
-                  Type:"TIME_OF_DAY",
-                  Value:13000
-                }]
-            },
-            Cmd:"/playsound magix:vila.peach.01 voice @initiator ~ ~ ~ 1 1",
+            Cmd:"/mxvila peach 01",
+            ExecAsUser:1b,
+            PermLevel:0,
             Type:"COMMAND"
           },{
             Type:"OPEN_DEFAULT_DIALOG"
@@ -65,10 +49,9 @@
       DialogDataSet:[{
           Buttons:[{
               Actions:[{
-                  Cmd:"/stopsound @initiator voice",
-                  Type:"COMMAND"
-                },{
-                  Cmd:"/playsound magix:vila.peach.03 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/mxvila peach 03",
+                  ExecAsUser:1b,
+                  PermLevel:0,
                   Type:"COMMAND"
                 },{
                   Cmd:"conversa_1",
@@ -78,10 +61,9 @@
               Name:"Você conhece o castelo todo?"
             },{
               Actions:[{
-                  Cmd:"/stopsound @initiator voice",
-                  Type:"COMMAND"
-                },{
-                  Cmd:"/playsound magix:vila.peach.04 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/mxvila peach 04",
+                  ExecAsUser:1b,
+                  PermLevel:0,
                   Type:"COMMAND"
                 },{
                   Cmd:"conversa_2",
@@ -91,10 +73,9 @@
               Name:"Os fantasmas dão trabalho?"
             },{
               Actions:[{
-                  Cmd:"/stopsound @initiator voice",
-                  Type:"COMMAND"
-                },{
-                  Cmd:"/playsound magix:vila.peach.05 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/mxvila peach 05",
+                  ExecAsUser:1b,
+                  PermLevel:0,
                   Type:"COMMAND"
                 },{
                   Cmd:"conversa_3",
@@ -104,10 +85,9 @@
               Name:"Você é muito bonito, Sr. Peach."
             },{
               Actions:[{
-                  Cmd:"/stopsound @initiator voice",
-                  Type:"COMMAND"
-                },{
-                  Cmd:"/playsound magix:vila.peach.06 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/mxvila peach 06",
+                  ExecAsUser:1b,
+                  PermLevel:0,
                   Type:"COMMAND"
                 },{
                   Cmd:"pista_1",
@@ -117,10 +97,9 @@
               Name:"Ouviu algum boato por aí?"
             },{
               Actions:[{
-                  Cmd:"/stopsound @initiator voice",
-                  Type:"COMMAND"
-                },{
-                  Cmd:"/playsound magix:vila.peach.09 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/mxvila peach 09",
+                  ExecAsUser:1b,
+                  PermLevel:0,
                   Type:"COMMAND"
                 },{
                   Type:"CLOSE_DIALOG"
@@ -148,10 +127,9 @@
         },{
           Buttons:[{
               Actions:[{
-                  Cmd:"/stopsound @initiator voice",
-                  Type:"COMMAND"
-                },{
-                  Cmd:"/playsound magix:vila.peach.03 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/mxvila peach 03",
+                  ExecAsUser:1b,
+                  PermLevel:0,
                   Type:"COMMAND"
                 },{
                   Cmd:"conversa_1",
@@ -161,10 +139,9 @@
               Name:"Você conhece o castelo todo?"
             },{
               Actions:[{
-                  Cmd:"/stopsound @initiator voice",
-                  Type:"COMMAND"
-                },{
-                  Cmd:"/playsound magix:vila.peach.04 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/mxvila peach 04",
+                  ExecAsUser:1b,
+                  PermLevel:0,
                   Type:"COMMAND"
                 },{
                   Cmd:"conversa_2",
@@ -174,10 +151,9 @@
               Name:"Os fantasmas dão trabalho?"
             },{
               Actions:[{
-                  Cmd:"/stopsound @initiator voice",
-                  Type:"COMMAND"
-                },{
-                  Cmd:"/playsound magix:vila.peach.05 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/mxvila peach 05",
+                  ExecAsUser:1b,
+                  PermLevel:0,
                   Type:"COMMAND"
                 },{
                   Cmd:"conversa_3",
@@ -187,10 +163,9 @@
               Name:"Você é muito bonito, Sr. Peach."
             },{
               Actions:[{
-                  Cmd:"/stopsound @initiator voice",
-                  Type:"COMMAND"
-                },{
-                  Cmd:"/playsound magix:vila.peach.06 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/mxvila peach 06",
+                  ExecAsUser:1b,
+                  PermLevel:0,
                   Type:"COMMAND"
                 },{
                   Cmd:"pista_1",
@@ -200,10 +175,9 @@
               Name:"Ouviu algum boato por aí?"
             },{
               Actions:[{
-                  Cmd:"/stopsound @initiator voice",
-                  Type:"COMMAND"
-                },{
-                  Cmd:"/playsound magix:vila.peach.09 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/mxvila peach 09",
+                  ExecAsUser:1b,
+                  PermLevel:0,
                   Type:"COMMAND"
                 },{
                   Type:"CLOSE_DIALOG"
@@ -229,10 +203,9 @@
         },{
           Buttons:[{
               Actions:[{
-                  Cmd:"/stopsound @initiator voice",
-                  Type:"COMMAND"
-                },{
-                  Cmd:"/playsound magix:vila.peach.03 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/mxvila peach 03",
+                  ExecAsUser:1b,
+                  PermLevel:0,
                   Type:"COMMAND"
                 },{
                   Cmd:"conversa_1",
@@ -242,10 +215,9 @@
               Name:"Você conhece o castelo todo?"
             },{
               Actions:[{
-                  Cmd:"/stopsound @initiator voice",
-                  Type:"COMMAND"
-                },{
-                  Cmd:"/playsound magix:vila.peach.04 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/mxvila peach 04",
+                  ExecAsUser:1b,
+                  PermLevel:0,
                   Type:"COMMAND"
                 },{
                   Cmd:"conversa_2",
@@ -255,10 +227,9 @@
               Name:"Os fantasmas dão trabalho?"
             },{
               Actions:[{
-                  Cmd:"/stopsound @initiator voice",
-                  Type:"COMMAND"
-                },{
-                  Cmd:"/playsound magix:vila.peach.05 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/mxvila peach 05",
+                  ExecAsUser:1b,
+                  PermLevel:0,
                   Type:"COMMAND"
                 },{
                   Cmd:"conversa_3",
@@ -268,10 +239,9 @@
               Name:"Você é muito bonito, Sr. Peach."
             },{
               Actions:[{
-                  Cmd:"/stopsound @initiator voice",
-                  Type:"COMMAND"
-                },{
-                  Cmd:"/playsound magix:vila.peach.06 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/mxvila peach 06",
+                  ExecAsUser:1b,
+                  PermLevel:0,
                   Type:"COMMAND"
                 },{
                   Cmd:"pista_1",
@@ -281,10 +251,9 @@
               Name:"Ouviu algum boato por aí?"
             },{
               Actions:[{
-                  Cmd:"/stopsound @initiator voice",
-                  Type:"COMMAND"
-                },{
-                  Cmd:"/playsound magix:vila.peach.09 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/mxvila peach 09",
+                  ExecAsUser:1b,
+                  PermLevel:0,
                   Type:"COMMAND"
                 },{
                   Type:"CLOSE_DIALOG"
@@ -348,10 +317,9 @@
         },{
           Buttons:[{
               Actions:[{
-                  Cmd:"/stopsound @initiator voice",
-                  Type:"COMMAND"
-                },{
-                  Cmd:"/playsound magix:vila.peach.07 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/mxvila peach 07",
+                  ExecAsUser:1b,
+                  PermLevel:0,
                   Type:"COMMAND"
                 },{
                   Cmd:"pista_2",
@@ -375,10 +343,9 @@
         },{
           Buttons:[{
               Actions:[{
-                  Cmd:"/stopsound @initiator voice",
-                  Type:"COMMAND"
-                },{
-                  Cmd:"/playsound magix:vila.peach.08 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/mxvila peach 08",
+                  ExecAsUser:1b,
+                  PermLevel:0,
                   Type:"COMMAND"
                 },{
                   Cmd:"pista_3",

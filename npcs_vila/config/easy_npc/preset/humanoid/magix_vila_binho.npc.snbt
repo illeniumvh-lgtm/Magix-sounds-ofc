@@ -19,17 +19,9 @@
                   Value:13000
                 }]
             },
-            Cmd:"/stopsound @initiator voice",
-            Type:"COMMAND"
-          },{
-            ConditionDataSet:{
-              ConditionDataSet:[{
-                  Operation:"GREATER_THAN_OR_EQUALS",
-                  Type:"TIME_OF_DAY",
-                  Value:13000
-                }]
-            },
-            Cmd:"/playsound magix:vila.binho.02 voice @initiator ~ ~ ~ 1 1",
+            Cmd:"/mxvila binho 02",
+            ExecAsUser:1b,
+            PermLevel:0,
             Type:"COMMAND"
           },{
             ConditionDataSet:{
@@ -39,17 +31,9 @@
                   Value:13000
                 }]
             },
-            Cmd:"/stopsound @initiator voice",
-            Type:"COMMAND"
-          },{
-            ConditionDataSet:{
-              ConditionDataSet:[{
-                  Operation:"LESS_THAN",
-                  Type:"TIME_OF_DAY",
-                  Value:13000
-                }]
-            },
-            Cmd:"/playsound magix:vila.binho.01 voice @initiator ~ ~ ~ 1 1",
+            Cmd:"/mxvila binho 01",
+            ExecAsUser:1b,
+            PermLevel:0,
             Type:"COMMAND"
           },{
             Type:"OPEN_DEFAULT_DIALOG"
@@ -65,10 +49,9 @@
       DialogDataSet:[{
           Buttons:[{
               Actions:[{
-                  Cmd:"/stopsound @initiator voice",
-                  Type:"COMMAND"
-                },{
-                  Cmd:"/playsound magix:vila.binho.03 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/mxvila binho 03",
+                  ExecAsUser:1b,
+                  PermLevel:0,
                   Type:"COMMAND"
                 },{
                   Type:"CLOSE_DIALOG"
@@ -87,10 +70,9 @@
               Name:"Quero ver as poções."
             },{
               Actions:[{
-                  Cmd:"/stopsound @initiator voice",
-                  Type:"COMMAND"
-                },{
-                  Cmd:"/playsound magix:vila.binho.04 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/mxvila binho 04",
+                  ExecAsUser:1b,
+                  PermLevel:0,
                   Type:"COMMAND"
                 },{
                   Cmd:"fofoca",
@@ -100,10 +82,9 @@
               Name:"Qual a fofoca de hoje?"
             },{
               Actions:[{
-                  Cmd:"/stopsound @initiator voice",
-                  Type:"COMMAND"
-                },{
-                  Cmd:"/playsound magix:vila.binho.05 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/mxvila binho 05",
+                  ExecAsUser:1b,
+                  PermLevel:0,
                   Type:"COMMAND"
                 },{
                   Cmd:"conversa_1",
@@ -113,10 +94,9 @@
               Name:"Você não tem medo de falar demais?"
             },{
               Actions:[{
-                  Cmd:"/stopsound @initiator voice",
-                  Type:"COMMAND"
-                },{
-                  Cmd:"/playsound magix:vila.binho.12 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/mxvila binho 12",
+                  ExecAsUser:1b,
+                  PermLevel:0,
                   Type:"COMMAND"
                 },{
                   Type:"CLOSE_DIALOG"
@@ -144,10 +124,9 @@
         },{
           Buttons:[{
               Actions:[{
-                  Cmd:"/stopsound @initiator voice",
-                  Type:"COMMAND"
-                },{
-                  Cmd:"/playsound magix:vila.binho.03 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/mxvila binho 03",
+                  ExecAsUser:1b,
+                  PermLevel:0,
                   Type:"COMMAND"
                 },{
                   Type:"CLOSE_DIALOG"
@@ -166,10 +145,9 @@
               Name:"Quero ver as poções."
             },{
               Actions:[{
-                  Cmd:"/stopsound @initiator voice",
-                  Type:"COMMAND"
-                },{
-                  Cmd:"/playsound magix:vila.binho.04 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/mxvila binho 04",
+                  ExecAsUser:1b,
+                  PermLevel:0,
                   Type:"COMMAND"
                 },{
                   Cmd:"fofoca",
@@ -179,10 +157,9 @@
               Name:"Qual a fofoca de hoje?"
             },{
               Actions:[{
-                  Cmd:"/stopsound @initiator voice",
-                  Type:"COMMAND"
-                },{
-                  Cmd:"/playsound magix:vila.binho.05 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/mxvila binho 05",
+                  ExecAsUser:1b,
+                  PermLevel:0,
                   Type:"COMMAND"
                 },{
                   Cmd:"conversa_1",
@@ -192,10 +169,9 @@
               Name:"Você não tem medo de falar demais?"
             },{
               Actions:[{
-                  Cmd:"/stopsound @initiator voice",
-                  Type:"COMMAND"
-                },{
-                  Cmd:"/playsound magix:vila.binho.12 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/mxvila binho 12",
+                  ExecAsUser:1b,
+                  PermLevel:0,
                   Type:"COMMAND"
                 },{
                   Type:"CLOSE_DIALOG"
@@ -221,10 +197,9 @@
         },{
           Buttons:[{
               Actions:[{
-                  Cmd:"/stopsound @initiator voice",
-                  Type:"COMMAND"
-                },{
-                  Cmd:"/playsound magix:vila.binho.03 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/mxvila binho 03",
+                  ExecAsUser:1b,
+                  PermLevel:0,
                   Type:"COMMAND"
                 },{
                   Type:"CLOSE_DIALOG"
@@ -243,10 +218,9 @@
               Name:"Quero ver as poções."
             },{
               Actions:[{
-                  Cmd:"/stopsound @initiator voice",
-                  Type:"COMMAND"
-                },{
-                  Cmd:"/playsound magix:vila.binho.04 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/mxvila binho 04",
+                  ExecAsUser:1b,
+                  PermLevel:0,
                   Type:"COMMAND"
                 },{
                   Cmd:"fofoca",
@@ -256,10 +230,9 @@
               Name:"Qual a fofoca de hoje?"
             },{
               Actions:[{
-                  Cmd:"/stopsound @initiator voice",
-                  Type:"COMMAND"
-                },{
-                  Cmd:"/playsound magix:vila.binho.05 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/mxvila binho 05",
+                  ExecAsUser:1b,
+                  PermLevel:0,
                   Type:"COMMAND"
                 },{
                   Cmd:"conversa_1",
@@ -269,10 +242,9 @@
               Name:"Você não tem medo de falar demais?"
             },{
               Actions:[{
-                  Cmd:"/stopsound @initiator voice",
-                  Type:"COMMAND"
-                },{
-                  Cmd:"/playsound magix:vila.binho.12 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/mxvila binho 12",
+                  ExecAsUser:1b,
+                  PermLevel:0,
                   Type:"COMMAND"
                 },{
                   Type:"CLOSE_DIALOG"
@@ -308,10 +280,9 @@
         },{
           Buttons:[{
               Actions:[{
-                  Cmd:"/stopsound @initiator voice",
-                  Type:"COMMAND"
-                },{
-                  Cmd:"/playsound magix:vila.binho.06 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/mxvila binho 06",
+                  ExecAsUser:1b,
+                  PermLevel:0,
                   Type:"COMMAND"
                 },{
                   Cmd:"pista_1",
@@ -335,10 +306,9 @@
         },{
           Buttons:[{
               Actions:[{
-                  Cmd:"/stopsound @initiator voice",
-                  Type:"COMMAND"
-                },{
-                  Cmd:"/playsound magix:vila.binho.07 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/mxvila binho 07",
+                  ExecAsUser:1b,
+                  PermLevel:0,
                   Type:"COMMAND"
                 },{
                   Cmd:"pista_2",
@@ -362,10 +332,9 @@
         },{
           Buttons:[{
               Actions:[{
-                  Cmd:"/stopsound @initiator voice",
-                  Type:"COMMAND"
-                },{
-                  Cmd:"/playsound magix:vila.binho.08 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/mxvila binho 08",
+                  ExecAsUser:1b,
+                  PermLevel:0,
                   Type:"COMMAND"
                 },{
                   Cmd:"pista_3",
@@ -389,10 +358,9 @@
         },{
           Buttons:[{
               Actions:[{
-                  Cmd:"/stopsound @initiator voice",
-                  Type:"COMMAND"
-                },{
-                  Cmd:"/playsound magix:vila.binho.09 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/mxvila binho 09",
+                  ExecAsUser:1b,
+                  PermLevel:0,
                   Type:"COMMAND"
                 },{
                   Cmd:"pista_4",
@@ -416,10 +384,9 @@
         },{
           Buttons:[{
               Actions:[{
-                  Cmd:"/stopsound @initiator voice",
-                  Type:"COMMAND"
-                },{
-                  Cmd:"/playsound magix:vila.binho.10 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/mxvila binho 10",
+                  ExecAsUser:1b,
+                  PermLevel:0,
                   Type:"COMMAND"
                 },{
                   Cmd:"pista_5",
@@ -443,10 +410,9 @@
         },{
           Buttons:[{
               Actions:[{
-                  Cmd:"/stopsound @initiator voice",
-                  Type:"COMMAND"
-                },{
-                  Cmd:"/playsound magix:vila.binho.11 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/mxvila binho 11",
+                  ExecAsUser:1b,
+                  PermLevel:0,
                   Type:"COMMAND"
                 },{
                   Cmd:"pista_6",

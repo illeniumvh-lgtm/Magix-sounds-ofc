@@ -19,17 +19,9 @@
                   Value:13000
                 }]
             },
-            Cmd:"/stopsound @initiator voice",
-            Type:"COMMAND"
-          },{
-            ConditionDataSet:{
-              ConditionDataSet:[{
-                  Operation:"GREATER_THAN_OR_EQUALS",
-                  Type:"TIME_OF_DAY",
-                  Value:13000
-                }]
-            },
-            Cmd:"/playsound magix:vila.aurora.02 voice @initiator ~ ~ ~ 1 1",
+            Cmd:"/mxvila aurora 02",
+            ExecAsUser:1b,
+            PermLevel:0,
             Type:"COMMAND"
           },{
             ConditionDataSet:{
@@ -39,17 +31,9 @@
                   Value:13000
                 }]
             },
-            Cmd:"/stopsound @initiator voice",
-            Type:"COMMAND"
-          },{
-            ConditionDataSet:{
-              ConditionDataSet:[{
-                  Operation:"LESS_THAN",
-                  Type:"TIME_OF_DAY",
-                  Value:13000
-                }]
-            },
-            Cmd:"/playsound magix:vila.aurora.01 voice @initiator ~ ~ ~ 1 1",
+            Cmd:"/mxvila aurora 01",
+            ExecAsUser:1b,
+            PermLevel:0,
             Type:"COMMAND"
           },{
             Type:"OPEN_DEFAULT_DIALOG"
@@ -65,10 +49,9 @@
       DialogDataSet:[{
           Buttons:[{
               Actions:[{
-                  Cmd:"/stopsound @initiator voice",
-                  Type:"COMMAND"
-                },{
-                  Cmd:"/playsound magix:vila.aurora.03 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/mxvila aurora 03",
+                  ExecAsUser:1b,
+                  PermLevel:0,
                   Type:"COMMAND"
                 },{
                   Cmd:"conversa_1",
@@ -78,10 +61,9 @@
               Name:"Preciso de ajuda com a escola."
             },{
               Actions:[{
-                  Cmd:"/stopsound @initiator voice",
-                  Type:"COMMAND"
-                },{
-                  Cmd:"/playsound magix:vila.aurora.04 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/mxvila aurora 04",
+                  ExecAsUser:1b,
+                  PermLevel:0,
                   Type:"COMMAND"
                 },{
                   Cmd:"conversa_2",
@@ -91,10 +73,9 @@
               Name:"Posso ver os registros dos alunos?"
             },{
               Actions:[{
-                  Cmd:"/stopsound @initiator voice",
-                  Type:"COMMAND"
-                },{
-                  Cmd:"/playsound magix:vila.aurora.07 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/mxvila aurora 07",
+                  ExecAsUser:1b,
+                  PermLevel:0,
                   Type:"COMMAND"
                 },{
                   Cmd:"conversa_3",
@@ -104,10 +85,9 @@
               Name:"O que aconteceu com a Chama dos Fundadores?"
             },{
               Actions:[{
-                  Cmd:"/stopsound @initiator voice",
-                  Type:"COMMAND"
-                },{
-                  Cmd:"/playsound magix:vila.aurora.08 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/mxvila aurora 08",
+                  ExecAsUser:1b,
+                  PermLevel:0,
                   Type:"COMMAND"
                 },{
                   Cmd:"pista_1",
@@ -117,10 +97,9 @@
               Name:"Ouviu algum boato por aí?"
             },{
               Actions:[{
-                  Cmd:"/stopsound @initiator voice",
-                  Type:"COMMAND"
-                },{
-                  Cmd:"/playsound magix:vila.aurora.11 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/mxvila aurora 11",
+                  ExecAsUser:1b,
+                  PermLevel:0,
                   Type:"COMMAND"
                 },{
                   Type:"CLOSE_DIALOG"
@@ -148,10 +127,9 @@
         },{
           Buttons:[{
               Actions:[{
-                  Cmd:"/stopsound @initiator voice",
-                  Type:"COMMAND"
-                },{
-                  Cmd:"/playsound magix:vila.aurora.03 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/mxvila aurora 03",
+                  ExecAsUser:1b,
+                  PermLevel:0,
                   Type:"COMMAND"
                 },{
                   Cmd:"conversa_1",
@@ -161,10 +139,9 @@
               Name:"Preciso de ajuda com a escola."
             },{
               Actions:[{
-                  Cmd:"/stopsound @initiator voice",
-                  Type:"COMMAND"
-                },{
-                  Cmd:"/playsound magix:vila.aurora.04 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/mxvila aurora 04",
+                  ExecAsUser:1b,
+                  PermLevel:0,
                   Type:"COMMAND"
                 },{
                   Cmd:"conversa_2",
@@ -174,10 +151,9 @@
               Name:"Posso ver os registros dos alunos?"
             },{
               Actions:[{
-                  Cmd:"/stopsound @initiator voice",
-                  Type:"COMMAND"
-                },{
-                  Cmd:"/playsound magix:vila.aurora.07 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/mxvila aurora 07",
+                  ExecAsUser:1b,
+                  PermLevel:0,
                   Type:"COMMAND"
                 },{
                   Cmd:"conversa_3",
@@ -187,10 +163,9 @@
               Name:"O que aconteceu com a Chama dos Fundadores?"
             },{
               Actions:[{
-                  Cmd:"/stopsound @initiator voice",
-                  Type:"COMMAND"
-                },{
-                  Cmd:"/playsound magix:vila.aurora.08 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/mxvila aurora 08",
+                  ExecAsUser:1b,
+                  PermLevel:0,
                   Type:"COMMAND"
                 },{
                   Cmd:"pista_1",
@@ -200,10 +175,9 @@
               Name:"Ouviu algum boato por aí?"
             },{
               Actions:[{
-                  Cmd:"/stopsound @initiator voice",
-                  Type:"COMMAND"
-                },{
-                  Cmd:"/playsound magix:vila.aurora.11 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/mxvila aurora 11",
+                  ExecAsUser:1b,
+                  PermLevel:0,
                   Type:"COMMAND"
                 },{
                   Type:"CLOSE_DIALOG"
@@ -229,10 +203,9 @@
         },{
           Buttons:[{
               Actions:[{
-                  Cmd:"/stopsound @initiator voice",
-                  Type:"COMMAND"
-                },{
-                  Cmd:"/playsound magix:vila.aurora.03 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/mxvila aurora 03",
+                  ExecAsUser:1b,
+                  PermLevel:0,
                   Type:"COMMAND"
                 },{
                   Cmd:"conversa_1",
@@ -242,10 +215,9 @@
               Name:"Preciso de ajuda com a escola."
             },{
               Actions:[{
-                  Cmd:"/stopsound @initiator voice",
-                  Type:"COMMAND"
-                },{
-                  Cmd:"/playsound magix:vila.aurora.04 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/mxvila aurora 04",
+                  ExecAsUser:1b,
+                  PermLevel:0,
                   Type:"COMMAND"
                 },{
                   Cmd:"conversa_2",
@@ -255,10 +227,9 @@
               Name:"Posso ver os registros dos alunos?"
             },{
               Actions:[{
-                  Cmd:"/stopsound @initiator voice",
-                  Type:"COMMAND"
-                },{
-                  Cmd:"/playsound magix:vila.aurora.07 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/mxvila aurora 07",
+                  ExecAsUser:1b,
+                  PermLevel:0,
                   Type:"COMMAND"
                 },{
                   Cmd:"conversa_3",
@@ -268,10 +239,9 @@
               Name:"O que aconteceu com a Chama dos Fundadores?"
             },{
               Actions:[{
-                  Cmd:"/stopsound @initiator voice",
-                  Type:"COMMAND"
-                },{
-                  Cmd:"/playsound magix:vila.aurora.08 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/mxvila aurora 08",
+                  ExecAsUser:1b,
+                  PermLevel:0,
                   Type:"COMMAND"
                 },{
                   Cmd:"pista_1",
@@ -281,10 +251,9 @@
               Name:"Ouviu algum boato por aí?"
             },{
               Actions:[{
-                  Cmd:"/stopsound @initiator voice",
-                  Type:"COMMAND"
-                },{
-                  Cmd:"/playsound magix:vila.aurora.11 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/mxvila aurora 11",
+                  ExecAsUser:1b,
+                  PermLevel:0,
                   Type:"COMMAND"
                 },{
                   Type:"CLOSE_DIALOG"
@@ -334,10 +303,9 @@
         },{
           Buttons:[{
               Actions:[{
-                  Cmd:"/stopsound @initiator voice",
-                  Type:"COMMAND"
-                },{
-                  Cmd:"/playsound magix:vila.aurora.06 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/mxvila aurora 06",
+                  ExecAsUser:1b,
+                  PermLevel:0,
                   Type:"COMMAND"
                 },{
                   Cmd:"conversa_2_mais_mais",
@@ -361,10 +329,9 @@
         },{
           Buttons:[{
               Actions:[{
-                  Cmd:"/stopsound @initiator voice",
-                  Type:"COMMAND"
-                },{
-                  Cmd:"/playsound magix:vila.aurora.05 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/mxvila aurora 05",
+                  ExecAsUser:1b,
+                  PermLevel:0,
                   Type:"COMMAND"
                 },{
                   Cmd:"conversa_2_mais",
@@ -402,10 +369,9 @@
         },{
           Buttons:[{
               Actions:[{
-                  Cmd:"/stopsound @initiator voice",
-                  Type:"COMMAND"
-                },{
-                  Cmd:"/playsound magix:vila.aurora.09 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/mxvila aurora 09",
+                  ExecAsUser:1b,
+                  PermLevel:0,
                   Type:"COMMAND"
                 },{
                   Cmd:"pista_2",
@@ -429,10 +395,9 @@
         },{
           Buttons:[{
               Actions:[{
-                  Cmd:"/stopsound @initiator voice",
-                  Type:"COMMAND"
-                },{
-                  Cmd:"/playsound magix:vila.aurora.10 voice @initiator ~ ~ ~ 1 1",
+                  Cmd:"/mxvila aurora 10",
+                  ExecAsUser:1b,
+                  PermLevel:0,
                   Type:"COMMAND"
                 },{
                   Cmd:"pista_3",
