@@ -1,0 +1,442 @@
+{
+  PresetMetadata:{
+    author:"MAGIX",
+    access:"RESTRICTED",
+    category:"MAGIX Vila",
+    description:"Sophie Becker",
+    entityTypeId:"easy_npc:humanoid",
+    name:"Sophie Becker",
+    version:"1.0.0"
+  },
+  data:{
+    ActionData:{
+      ActionEventSet:{
+        ON_INTERACTION:[{
+            ConditionDataSet:{
+              ConditionDataSet:[{
+                  Operation:"GREATER_THAN_OR_EQUALS",
+                  Type:"TIME_OF_DAY",
+                  Value:13000
+                }]
+            },
+            Cmd:"/stopsound @initiator voice",
+            Type:"COMMAND"
+          },{
+            ConditionDataSet:{
+              ConditionDataSet:[{
+                  Operation:"GREATER_THAN_OR_EQUALS",
+                  Type:"TIME_OF_DAY",
+                  Value:13000
+                }]
+            },
+            Cmd:"/playsound magix:vila.sophie.02 voice @initiator ~ ~ ~ 1 1",
+            Type:"COMMAND"
+          },{
+            ConditionDataSet:{
+              ConditionDataSet:[{
+                  Operation:"LESS_THAN",
+                  Type:"TIME_OF_DAY",
+                  Value:13000
+                }]
+            },
+            Cmd:"/stopsound @initiator voice",
+            Type:"COMMAND"
+          },{
+            ConditionDataSet:{
+              ConditionDataSet:[{
+                  Operation:"LESS_THAN",
+                  Type:"TIME_OF_DAY",
+                  Value:13000
+                }]
+            },
+            Cmd:"/playsound magix:vila.sophie.01 voice @initiator ~ ~ ~ 1 1",
+            Type:"COMMAND"
+          },{
+            Type:"OPEN_DEFAULT_DIALOG"
+          }]
+      }
+    },
+    Attributes:[{
+        Base:0.5d,
+        Name:"minecraft:generic.movement_speed"
+      }],
+    CustomName:'{"color": "#E07B39", "text": "Sophie Becker"}',
+    DialogData:{
+      DialogDataSet:[{
+          Buttons:[{
+              Actions:[{
+                  Cmd:"/stopsound @initiator voice",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"/playsound magix:vila.sophie.03 voice @initiator ~ ~ ~ 1 1",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"conversa_1",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_conversa_1",
+              Name:"O que você está inventando?"
+            },{
+              Actions:[{
+                  Cmd:"/stopsound @initiator voice",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"/playsound magix:vila.sophie.04 voice @initiator ~ ~ ~ 1 1",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"conversa_2",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_conversa_2",
+              Name:"Você trabalha na taverna?"
+            },{
+              Actions:[{
+                  Cmd:"/stopsound @initiator voice",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"/playsound magix:vila.sophie.05 voice @initiator ~ ~ ~ 1 1",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"conversa_3",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_conversa_3",
+              Name:"Magia não é melhor que máquina?"
+            },{
+              Actions:[{
+                  Cmd:"/stopsound @initiator voice",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"/playsound magix:vila.sophie.06 voice @initiator ~ ~ ~ 1 1",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"pista_1",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_boato",
+              Name:"Ouviu algum boato por aí?"
+            },{
+              Actions:[{
+                  Cmd:"/stopsound @initiator voice",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"/playsound magix:vila.sophie.09 voice @initiator ~ ~ ~ 1 1",
+                  Type:"COMMAND"
+                },{
+                  Type:"CLOSE_DIALOG"
+                },{
+                  Msg:{
+                    T:4b,
+                    Texts:["<#E07B39>Sophie:</#E07B39> Vai lá. E se explodir alguma coisa, não fui eu."]
+                  },
+                  Type:"MESSAGE"
+                }],
+              Label:"b_tchau",
+              Name:"Tchau"
+            }],
+          Conditions:[{
+              Operation:"GREATER_THAN_OR_EQUALS",
+              Type:"TIME_OF_DAY",
+              Value:13000
+            }],
+          Label:"ola_noite",
+          Name:"Saudação (noite)",
+          Priority:30,
+          Texts:[{
+              Text:"Ah, é você. Senta aí, pode mexer em tudo, menos no que está fumaçando."
+            }]
+        },{
+          Buttons:[{
+              Actions:[{
+                  Cmd:"/stopsound @initiator voice",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"/playsound magix:vila.sophie.03 voice @initiator ~ ~ ~ 1 1",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"conversa_1",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_conversa_1",
+              Name:"O que você está inventando?"
+            },{
+              Actions:[{
+                  Cmd:"/stopsound @initiator voice",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"/playsound magix:vila.sophie.04 voice @initiator ~ ~ ~ 1 1",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"conversa_2",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_conversa_2",
+              Name:"Você trabalha na taverna?"
+            },{
+              Actions:[{
+                  Cmd:"/stopsound @initiator voice",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"/playsound magix:vila.sophie.05 voice @initiator ~ ~ ~ 1 1",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"conversa_3",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_conversa_3",
+              Name:"Magia não é melhor que máquina?"
+            },{
+              Actions:[{
+                  Cmd:"/stopsound @initiator voice",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"/playsound magix:vila.sophie.06 voice @initiator ~ ~ ~ 1 1",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"pista_1",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_boato",
+              Name:"Ouviu algum boato por aí?"
+            },{
+              Actions:[{
+                  Cmd:"/stopsound @initiator voice",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"/playsound magix:vila.sophie.09 voice @initiator ~ ~ ~ 1 1",
+                  Type:"COMMAND"
+                },{
+                  Type:"CLOSE_DIALOG"
+                },{
+                  Msg:{
+                    T:4b,
+                    Texts:["<#E07B39>Sophie:</#E07B39> Vai lá. E se explodir alguma coisa, não fui eu."]
+                  },
+                  Type:"MESSAGE"
+                }],
+              Label:"b_tchau",
+              Name:"Tchau"
+            }],
+          Conditions:[{
+              Type:"FALLBACK"
+            }],
+          Label:"default",
+          Name:"Saudação",
+          Priority:10,
+          Texts:[{
+              Text:"Se for pedir para eu consertar sua varinha, a fila é ali. E a fila sou eu me ignorando."
+            }]
+        },{
+          Buttons:[{
+              Actions:[{
+                  Cmd:"/stopsound @initiator voice",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"/playsound magix:vila.sophie.03 voice @initiator ~ ~ ~ 1 1",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"conversa_1",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_conversa_1",
+              Name:"O que você está inventando?"
+            },{
+              Actions:[{
+                  Cmd:"/stopsound @initiator voice",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"/playsound magix:vila.sophie.04 voice @initiator ~ ~ ~ 1 1",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"conversa_2",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_conversa_2",
+              Name:"Você trabalha na taverna?"
+            },{
+              Actions:[{
+                  Cmd:"/stopsound @initiator voice",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"/playsound magix:vila.sophie.05 voice @initiator ~ ~ ~ 1 1",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"conversa_3",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_conversa_3",
+              Name:"Magia não é melhor que máquina?"
+            },{
+              Actions:[{
+                  Cmd:"/stopsound @initiator voice",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"/playsound magix:vila.sophie.06 voice @initiator ~ ~ ~ 1 1",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"pista_1",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_boato",
+              Name:"Ouviu algum boato por aí?"
+            },{
+              Actions:[{
+                  Cmd:"/stopsound @initiator voice",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"/playsound magix:vila.sophie.09 voice @initiator ~ ~ ~ 1 1",
+                  Type:"COMMAND"
+                },{
+                  Type:"CLOSE_DIALOG"
+                },{
+                  Msg:{
+                    T:4b,
+                    Texts:["<#E07B39>Sophie:</#E07B39> Vai lá. E se explodir alguma coisa, não fui eu."]
+                  },
+                  Type:"MESSAGE"
+                }],
+              Label:"b_tchau",
+              Name:"Tchau"
+            }],
+          Label:"menu",
+          Name:"Menu",
+          Texts:[{
+              Text:"Mais alguma coisa?"
+            }]
+        },{
+          Buttons:[{
+              Actions:[{
+                  Cmd:"menu",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_voltar",
+              Name:"Voltar"
+            }],
+          Label:"conversa_1",
+          Name:"O que você está inventando?",
+          Texts:[{
+              Text:"Uma lanterna que corta a névoa. Cristal e fogo, igual os ferreiros de Zalthor faziam."
+            }]
+        },{
+          Buttons:[{
+              Actions:[{
+                  Cmd:"menu",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_voltar",
+              Name:"Voltar"
+            }],
+          Label:"conversa_2",
+          Name:"Você trabalha na taverna?",
+          Texts:[{
+              Text:"Quando meu pai precisa. Ou seja, sempre. O Lupi serve, eu limpo a bagunça dos bêbados."
+            }]
+        },{
+          Buttons:[{
+              Actions:[{
+                  Cmd:"menu",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_voltar",
+              Name:"Voltar"
+            }],
+          Label:"conversa_3",
+          Name:"Magia não é melhor que máquina",
+          Texts:[{
+              Text:"Magia precisa de quem nasceu com ela. Máquina precisa de quem pensa. Escolha a sua."
+            }]
+        },{
+          Buttons:[{
+              Actions:[{
+                  Cmd:"/stopsound @initiator voice",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"/playsound magix:vila.sophie.07 voice @initiator ~ ~ ~ 1 1",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"pista_2",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_mais",
+              Name:"E o que mais?"
+            },{
+              Actions:[{
+                  Cmd:"menu",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_voltar",
+              Name:"Voltar"
+            }],
+          Label:"pista_1",
+          Name:"Boato 1",
+          Texts:[{
+              Text:"Os mineiros juram que ouvem passos de ferro debaixo da terra. Um colosso andando. Eu queria ver as engrenagens dele."
+            }]
+        },{
+          Buttons:[{
+              Actions:[{
+                  Cmd:"/stopsound @initiator voice",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"/playsound magix:vila.sophie.08 voice @initiator ~ ~ ~ 1 1",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"pista_3",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_mais",
+              Name:"E o que mais?"
+            },{
+              Actions:[{
+                  Cmd:"menu",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_voltar",
+              Name:"Voltar"
+            }],
+          Label:"pista_2",
+          Name:"Boato 2",
+          Texts:[{
+              Text:"Meu medidor de cristal enlouquece perto das criptas. Tem alguma coisa lá embaixo puxando energia."
+            }]
+        },{
+          Buttons:[{
+              Actions:[{
+                  Cmd:"menu",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_voltar",
+              Name:"Voltar"
+            }],
+          Label:"pista_3",
+          Name:"Boato 3",
+          Texts:[{
+              Text:"Na taverna, de madrugada, o povo fala de um cavaleiro com cabeça de abóbora. Bebida ou verdade, sei lá."
+            }]
+        }],
+      Type:"CUSTOM"
+    },
+    EasyNPCVersion:3,
+    EntityAttribute:{
+      IsInvulnerable:1b,
+      CanOpenDoor:1b,
+      CanPassDoor:1b,
+      CanCloseDoor:1b
+    },
+    Invulnerable:1b,
+    ObjectiveData:{
+      ObjectiveDataSet:[{
+          Type:"LOOK_AT_PLAYER"
+        },{
+          Type:"LOOK_AT_RESET"
+        }]
+    },
+    PersistenceRequired:1b,
+    SkinData:{
+      Type:"CUSTOM",
+      UUID:[I;-2024748880,896546383,-1573740537,-2137791757]
+    },
+    Tags:["magix_vila","magix_vila_sophie"],
+    id:"easy_npc:humanoid"
+  }
+}

@@ -1,0 +1,469 @@
+{
+  PresetMetadata:{
+    author:"MAGIX",
+    access:"RESTRICTED",
+    category:"MAGIX Vila",
+    description:"Ryan Belzin",
+    entityTypeId:"easy_npc:humanoid",
+    name:"Ryan Belzin",
+    version:"1.0.0"
+  },
+  data:{
+    ActionData:{
+      ActionEventSet:{
+        ON_INTERACTION:[{
+            ConditionDataSet:{
+              ConditionDataSet:[{
+                  Operation:"GREATER_THAN_OR_EQUALS",
+                  Type:"TIME_OF_DAY",
+                  Value:13000
+                }]
+            },
+            Cmd:"/stopsound @initiator voice",
+            Type:"COMMAND"
+          },{
+            ConditionDataSet:{
+              ConditionDataSet:[{
+                  Operation:"GREATER_THAN_OR_EQUALS",
+                  Type:"TIME_OF_DAY",
+                  Value:13000
+                }]
+            },
+            Cmd:"/playsound magix:vila.ryan.02 voice @initiator ~ ~ ~ 1 1",
+            Type:"COMMAND"
+          },{
+            ConditionDataSet:{
+              ConditionDataSet:[{
+                  Operation:"LESS_THAN",
+                  Type:"TIME_OF_DAY",
+                  Value:13000
+                }]
+            },
+            Cmd:"/stopsound @initiator voice",
+            Type:"COMMAND"
+          },{
+            ConditionDataSet:{
+              ConditionDataSet:[{
+                  Operation:"LESS_THAN",
+                  Type:"TIME_OF_DAY",
+                  Value:13000
+                }]
+            },
+            Cmd:"/playsound magix:vila.ryan.01 voice @initiator ~ ~ ~ 1 1",
+            Type:"COMMAND"
+          },{
+            Type:"OPEN_DEFAULT_DIALOG"
+          }]
+      }
+    },
+    Attributes:[{
+        Base:0.5d,
+        Name:"minecraft:generic.movement_speed"
+      }],
+    CustomName:'{"color": "#7A2E3A", "text": "Ryan Belzin"}',
+    DialogData:{
+      DialogDataSet:[{
+          Buttons:[{
+              Actions:[{
+                  Cmd:"/stopsound @initiator voice",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"/playsound magix:vila.ryan.03 voice @initiator ~ ~ ~ 1 1",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"conversa_1",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_conversa_1",
+              Name:"Quantos anos você tem?"
+            },{
+              Actions:[{
+                  Cmd:"/stopsound @initiator voice",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"/playsound magix:vila.ryan.04 voice @initiator ~ ~ ~ 1 1",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"conversa_2",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_conversa_2",
+              Name:"O que ensinam em Velmora sobre o passado?"
+            },{
+              Actions:[{
+                  Cmd:"/stopsound @initiator voice",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"/playsound magix:vila.ryan.05 voice @initiator ~ ~ ~ 1 1",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"conversa_3",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_conversa_3",
+              Name:"Vampiros existem mesmo?"
+            },{
+              Actions:[{
+                  Cmd:"/stopsound @initiator voice",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"/playsound magix:vila.ryan.07 voice @initiator ~ ~ ~ 1 1",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"pista_1",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_boato",
+              Name:"Ouviu algum boato por aí?"
+            },{
+              Actions:[{
+                  Cmd:"/stopsound @initiator voice",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"/playsound magix:vila.ryan.10 voice @initiator ~ ~ ~ 1 1",
+                  Type:"COMMAND"
+                },{
+                  Type:"CLOSE_DIALOG"
+                },{
+                  Msg:{
+                    T:4b,
+                    Texts:["<#7A2E3A>Ryan:</#7A2E3A> Vai. E fecha a porta."]
+                  },
+                  Type:"MESSAGE"
+                }],
+              Label:"b_tchau",
+              Name:"Tchau"
+            }],
+          Conditions:[{
+              Operation:"GREATER_THAN_OR_EQUALS",
+              Type:"TIME_OF_DAY",
+              Value:13000
+            }],
+          Label:"ola_noite",
+          Name:"Saudação (noite)",
+          Priority:30,
+          Texts:[{
+              Text:"Fala logo. Eu tenho ronda."
+            }]
+        },{
+          Buttons:[{
+              Actions:[{
+                  Cmd:"/stopsound @initiator voice",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"/playsound magix:vila.ryan.03 voice @initiator ~ ~ ~ 1 1",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"conversa_1",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_conversa_1",
+              Name:"Quantos anos você tem?"
+            },{
+              Actions:[{
+                  Cmd:"/stopsound @initiator voice",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"/playsound magix:vila.ryan.04 voice @initiator ~ ~ ~ 1 1",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"conversa_2",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_conversa_2",
+              Name:"O que ensinam em Velmora sobre o passado?"
+            },{
+              Actions:[{
+                  Cmd:"/stopsound @initiator voice",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"/playsound magix:vila.ryan.05 voice @initiator ~ ~ ~ 1 1",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"conversa_3",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_conversa_3",
+              Name:"Vampiros existem mesmo?"
+            },{
+              Actions:[{
+                  Cmd:"/stopsound @initiator voice",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"/playsound magix:vila.ryan.07 voice @initiator ~ ~ ~ 1 1",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"pista_1",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_boato",
+              Name:"Ouviu algum boato por aí?"
+            },{
+              Actions:[{
+                  Cmd:"/stopsound @initiator voice",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"/playsound magix:vila.ryan.10 voice @initiator ~ ~ ~ 1 1",
+                  Type:"COMMAND"
+                },{
+                  Type:"CLOSE_DIALOG"
+                },{
+                  Msg:{
+                    T:4b,
+                    Texts:["<#7A2E3A>Ryan:</#7A2E3A> Vai. E fecha a porta."]
+                  },
+                  Type:"MESSAGE"
+                }],
+              Label:"b_tchau",
+              Name:"Tchau"
+            }],
+          Conditions:[{
+              Type:"FALLBACK"
+            }],
+          Label:"default",
+          Name:"Saudação",
+          Priority:10,
+          Texts:[{
+              Text:"Hm."
+            }]
+        },{
+          Buttons:[{
+              Actions:[{
+                  Cmd:"/stopsound @initiator voice",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"/playsound magix:vila.ryan.03 voice @initiator ~ ~ ~ 1 1",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"conversa_1",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_conversa_1",
+              Name:"Quantos anos você tem?"
+            },{
+              Actions:[{
+                  Cmd:"/stopsound @initiator voice",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"/playsound magix:vila.ryan.04 voice @initiator ~ ~ ~ 1 1",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"conversa_2",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_conversa_2",
+              Name:"O que ensinam em Velmora sobre o passado?"
+            },{
+              Actions:[{
+                  Cmd:"/stopsound @initiator voice",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"/playsound magix:vila.ryan.05 voice @initiator ~ ~ ~ 1 1",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"conversa_3",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_conversa_3",
+              Name:"Vampiros existem mesmo?"
+            },{
+              Actions:[{
+                  Cmd:"/stopsound @initiator voice",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"/playsound magix:vila.ryan.07 voice @initiator ~ ~ ~ 1 1",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"pista_1",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_boato",
+              Name:"Ouviu algum boato por aí?"
+            },{
+              Actions:[{
+                  Cmd:"/stopsound @initiator voice",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"/playsound magix:vila.ryan.10 voice @initiator ~ ~ ~ 1 1",
+                  Type:"COMMAND"
+                },{
+                  Type:"CLOSE_DIALOG"
+                },{
+                  Msg:{
+                    T:4b,
+                    Texts:["<#7A2E3A>Ryan:</#7A2E3A> Vai. E fecha a porta."]
+                  },
+                  Type:"MESSAGE"
+                }],
+              Label:"b_tchau",
+              Name:"Tchau"
+            }],
+          Label:"menu",
+          Name:"Menu",
+          Texts:[{
+              Text:"Mais alguma coisa?"
+            }]
+        },{
+          Buttons:[{
+              Actions:[{
+                  Cmd:"menu",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_voltar",
+              Name:"Voltar"
+            }],
+          Label:"conversa_1",
+          Name:"Quantos anos você tem?",
+          Texts:[{
+              Text:"Próxima pergunta."
+            }]
+        },{
+          Buttons:[{
+              Actions:[{
+                  Cmd:"menu",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_voltar",
+              Name:"Voltar"
+            }],
+          Label:"conversa_2",
+          Name:"O que ensinam em Velmora sobre",
+          Texts:[{
+              Text:"Que foi um mago quem salvou o mundo. E que foi uma fada quem mostrou o Livro às três bruxas."
+            }]
+        },{
+          Buttons:[{
+              Actions:[{
+                  Cmd:"menu",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_voltar",
+              Name:"Voltar"
+            }],
+          Label:"conversa_3_mais",
+          Name:"Isso pode ser qualquer coisa.",
+          Texts:[{
+              Text:"E a Lua Sangrenta voltou. Acha que é coincidência?"
+            }]
+        },{
+          Buttons:[{
+              Actions:[{
+                  Cmd:"/stopsound @initiator voice",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"/playsound magix:vila.ryan.06 voice @initiator ~ ~ ~ 1 1",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"conversa_3_mais",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_conversa_3_mais",
+              Name:"Isso pode ser qualquer coisa."
+            },{
+              Actions:[{
+                  Cmd:"menu",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_voltar",
+              Name:"Voltar"
+            }],
+          Label:"conversa_3",
+          Name:"Vampiros existem mesmo?",
+          Texts:[{
+              Text:"Camas vazias. Ainda quentes. Nenhuma ferida. Me diz você o que bebe a vida de alguém assim."
+            }]
+        },{
+          Buttons:[{
+              Actions:[{
+                  Cmd:"/stopsound @initiator voice",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"/playsound magix:vila.ryan.08 voice @initiator ~ ~ ~ 1 1",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"pista_2",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_mais",
+              Name:"E o que mais?"
+            },{
+              Actions:[{
+                  Cmd:"menu",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_voltar",
+              Name:"Voltar"
+            }],
+          Label:"pista_1",
+          Name:"Boato 1",
+          Texts:[{
+              Text:"Os sussurros nos corredores de Velmora estão mais fracos. Faz séculos que eles nunca paravam."
+            }]
+        },{
+          Buttons:[{
+              Actions:[{
+                  Cmd:"/stopsound @initiator voice",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"/playsound magix:vila.ryan.09 voice @initiator ~ ~ ~ 1 1",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"pista_3",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_mais",
+              Name:"E o que mais?"
+            },{
+              Actions:[{
+                  Cmd:"menu",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_voltar",
+              Name:"Voltar"
+            }],
+          Label:"pista_2",
+          Name:"Boato 2",
+          Texts:[{
+              Text:"Alho na janela. Prata no bolso. E nunca convide ninguém para entrar depois do sino."
+            }]
+        },{
+          Buttons:[{
+              Actions:[{
+                  Cmd:"menu",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_voltar",
+              Name:"Voltar"
+            }],
+          Label:"pista_3",
+          Name:"Boato 3",
+          Texts:[{
+              Text:"Tem um quarto em Velmora que ninguém usa desde 1124. Eu não deixo abrir."
+            }]
+        }],
+      Type:"CUSTOM"
+    },
+    EasyNPCVersion:3,
+    EntityAttribute:{
+      IsInvulnerable:1b,
+      CanOpenDoor:1b,
+      CanPassDoor:1b,
+      CanCloseDoor:1b
+    },
+    Invulnerable:1b,
+    ObjectiveData:{
+      ObjectiveDataSet:[{
+          Type:"LOOK_AT_PLAYER"
+        },{
+          Type:"LOOK_AT_RESET"
+        }]
+    },
+    PersistenceRequired:1b,
+    SkinData:{
+      Type:"CUSTOM",
+      UUID:[I;-1052768606,866071223,-1537492941,-571055460]
+    },
+    Tags:["magix_vila","magix_vila_ryan"],
+    id:"easy_npc:humanoid"
+  }
+}

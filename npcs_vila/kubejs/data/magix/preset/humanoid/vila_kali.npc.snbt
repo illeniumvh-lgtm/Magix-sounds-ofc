@@ -1,0 +1,442 @@
+{
+  PresetMetadata:{
+    author:"MAGIX",
+    access:"RESTRICTED",
+    category:"MAGIX Vila",
+    description:"Kali Boldin",
+    entityTypeId:"easy_npc:humanoid",
+    name:"Kali Boldin",
+    version:"1.0.0"
+  },
+  data:{
+    ActionData:{
+      ActionEventSet:{
+        ON_INTERACTION:[{
+            ConditionDataSet:{
+              ConditionDataSet:[{
+                  Operation:"GREATER_THAN_OR_EQUALS",
+                  Type:"TIME_OF_DAY",
+                  Value:13000
+                }]
+            },
+            Cmd:"/stopsound @initiator voice",
+            Type:"COMMAND"
+          },{
+            ConditionDataSet:{
+              ConditionDataSet:[{
+                  Operation:"GREATER_THAN_OR_EQUALS",
+                  Type:"TIME_OF_DAY",
+                  Value:13000
+                }]
+            },
+            Cmd:"/playsound magix:vila.kali.02 voice @initiator ~ ~ ~ 1 1",
+            Type:"COMMAND"
+          },{
+            ConditionDataSet:{
+              ConditionDataSet:[{
+                  Operation:"LESS_THAN",
+                  Type:"TIME_OF_DAY",
+                  Value:13000
+                }]
+            },
+            Cmd:"/stopsound @initiator voice",
+            Type:"COMMAND"
+          },{
+            ConditionDataSet:{
+              ConditionDataSet:[{
+                  Operation:"LESS_THAN",
+                  Type:"TIME_OF_DAY",
+                  Value:13000
+                }]
+            },
+            Cmd:"/playsound magix:vila.kali.01 voice @initiator ~ ~ ~ 1 1",
+            Type:"COMMAND"
+          },{
+            Type:"OPEN_DEFAULT_DIALOG"
+          }]
+      }
+    },
+    Attributes:[{
+        Base:0.5d,
+        Name:"minecraft:generic.movement_speed"
+      }],
+    CustomName:'{"color": "#C0392B", "text": "Kali Boldin"}',
+    DialogData:{
+      DialogDataSet:[{
+          Buttons:[{
+              Actions:[{
+                  Cmd:"/stopsound @initiator voice",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"/playsound magix:vila.kali.03 voice @initiator ~ ~ ~ 1 1",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"conversa_1",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_conversa_1",
+              Name:"Kali? Igual a bruxa?"
+            },{
+              Actions:[{
+                  Cmd:"/stopsound @initiator voice",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"/playsound magix:vila.kali.04 voice @initiator ~ ~ ~ 1 1",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"conversa_2",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_conversa_2",
+              Name:"O que são as Provas de Zalthor?"
+            },{
+              Actions:[{
+                  Cmd:"/stopsound @initiator voice",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"/playsound magix:vila.kali.05 voice @initiator ~ ~ ~ 1 1",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"conversa_3",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_conversa_3",
+              Name:"A Jessie mandou um oi."
+            },{
+              Actions:[{
+                  Cmd:"/stopsound @initiator voice",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"/playsound magix:vila.kali.06 voice @initiator ~ ~ ~ 1 1",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"pista_1",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_boato",
+              Name:"Ouviu algum boato por aí?"
+            },{
+              Actions:[{
+                  Cmd:"/stopsound @initiator voice",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"/playsound magix:vila.kali.09 voice @initiator ~ ~ ~ 1 1",
+                  Type:"COMMAND"
+                },{
+                  Type:"CLOSE_DIALOG"
+                },{
+                  Msg:{
+                    T:4b,
+                    Texts:["<#C0392B>Kali:</#C0392B> Dispensado. E se eu te pegar fora depois do sino, você limpa o estábulo por um mês."]
+                  },
+                  Type:"MESSAGE"
+                }],
+              Label:"b_tchau",
+              Name:"Tchau"
+            }],
+          Conditions:[{
+              Operation:"GREATER_THAN_OR_EQUALS",
+              Type:"TIME_OF_DAY",
+              Value:13000
+            }],
+          Label:"ola_noite",
+          Name:"Saudação (noite)",
+          Priority:30,
+          Texts:[{
+              Text:"Postura! Aluno de Zalthor não anda curvado. Nem os outros, enquanto eu estiver aqui."
+            }]
+        },{
+          Buttons:[{
+              Actions:[{
+                  Cmd:"/stopsound @initiator voice",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"/playsound magix:vila.kali.03 voice @initiator ~ ~ ~ 1 1",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"conversa_1",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_conversa_1",
+              Name:"Kali? Igual a bruxa?"
+            },{
+              Actions:[{
+                  Cmd:"/stopsound @initiator voice",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"/playsound magix:vila.kali.04 voice @initiator ~ ~ ~ 1 1",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"conversa_2",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_conversa_2",
+              Name:"O que são as Provas de Zalthor?"
+            },{
+              Actions:[{
+                  Cmd:"/stopsound @initiator voice",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"/playsound magix:vila.kali.05 voice @initiator ~ ~ ~ 1 1",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"conversa_3",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_conversa_3",
+              Name:"A Jessie mandou um oi."
+            },{
+              Actions:[{
+                  Cmd:"/stopsound @initiator voice",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"/playsound magix:vila.kali.06 voice @initiator ~ ~ ~ 1 1",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"pista_1",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_boato",
+              Name:"Ouviu algum boato por aí?"
+            },{
+              Actions:[{
+                  Cmd:"/stopsound @initiator voice",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"/playsound magix:vila.kali.09 voice @initiator ~ ~ ~ 1 1",
+                  Type:"COMMAND"
+                },{
+                  Type:"CLOSE_DIALOG"
+                },{
+                  Msg:{
+                    T:4b,
+                    Texts:["<#C0392B>Kali:</#C0392B> Dispensado. E se eu te pegar fora depois do sino, você limpa o estábulo por um mês."]
+                  },
+                  Type:"MESSAGE"
+                }],
+              Label:"b_tchau",
+              Name:"Tchau"
+            }],
+          Conditions:[{
+              Type:"FALLBACK"
+            }],
+          Label:"default",
+          Name:"Saudação",
+          Priority:10,
+          Texts:[{
+              Text:"Tá olhando o quê? Ou fala, ou some da minha frente."
+            }]
+        },{
+          Buttons:[{
+              Actions:[{
+                  Cmd:"/stopsound @initiator voice",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"/playsound magix:vila.kali.03 voice @initiator ~ ~ ~ 1 1",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"conversa_1",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_conversa_1",
+              Name:"Kali? Igual a bruxa?"
+            },{
+              Actions:[{
+                  Cmd:"/stopsound @initiator voice",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"/playsound magix:vila.kali.04 voice @initiator ~ ~ ~ 1 1",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"conversa_2",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_conversa_2",
+              Name:"O que são as Provas de Zalthor?"
+            },{
+              Actions:[{
+                  Cmd:"/stopsound @initiator voice",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"/playsound magix:vila.kali.05 voice @initiator ~ ~ ~ 1 1",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"conversa_3",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_conversa_3",
+              Name:"A Jessie mandou um oi."
+            },{
+              Actions:[{
+                  Cmd:"/stopsound @initiator voice",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"/playsound magix:vila.kali.06 voice @initiator ~ ~ ~ 1 1",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"pista_1",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_boato",
+              Name:"Ouviu algum boato por aí?"
+            },{
+              Actions:[{
+                  Cmd:"/stopsound @initiator voice",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"/playsound magix:vila.kali.09 voice @initiator ~ ~ ~ 1 1",
+                  Type:"COMMAND"
+                },{
+                  Type:"CLOSE_DIALOG"
+                },{
+                  Msg:{
+                    T:4b,
+                    Texts:["<#C0392B>Kali:</#C0392B> Dispensado. E se eu te pegar fora depois do sino, você limpa o estábulo por um mês."]
+                  },
+                  Type:"MESSAGE"
+                }],
+              Label:"b_tchau",
+              Name:"Tchau"
+            }],
+          Label:"menu",
+          Name:"Menu",
+          Texts:[{
+              Text:"Mais alguma coisa?"
+            }]
+        },{
+          Buttons:[{
+              Actions:[{
+                  Cmd:"menu",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_voltar",
+              Name:"Voltar"
+            }],
+          Label:"conversa_1",
+          Name:"Kali? Igual a bruxa?",
+          Texts:[{
+              Text:"Com I. Repete essa comparação e você vai dormir na enfermaria."
+            }]
+        },{
+          Buttons:[{
+              Actions:[{
+                  Cmd:"menu",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_voltar",
+              Name:"Voltar"
+            }],
+          Label:"conversa_2",
+          Name:"O que são as Provas de Zalthor",
+          Texts:[{
+              Text:"Lionel jurou que ninguém sobe de posto sem enfrentar, com a própria espada, o que matou os homens dele. Ninguém chegou a Juramentado desde então."
+            }]
+        },{
+          Buttons:[{
+              Actions:[{
+                  Cmd:"menu",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_voltar",
+              Name:"Voltar"
+            }],
+          Label:"conversa_3",
+          Name:"A Jessie mandou um oi.",
+          Texts:[{
+              Text:"Ela... mandou? Quer dizer, tanto faz. Ela falou mais alguma coisa?"
+            }]
+        },{
+          Buttons:[{
+              Actions:[{
+                  Cmd:"/stopsound @initiator voice",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"/playsound magix:vila.kali.07 voice @initiator ~ ~ ~ 1 1",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"pista_2",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_mais",
+              Name:"E o que mais?"
+            },{
+              Actions:[{
+                  Cmd:"menu",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_voltar",
+              Name:"Voltar"
+            }],
+          Label:"pista_1",
+          Name:"Boato 1",
+          Texts:[{
+              Text:"Zalthor nunca contou a sua versão da história. A gente só guarda. E guarda bem."
+            }]
+        },{
+          Buttons:[{
+              Actions:[{
+                  Cmd:"/stopsound @initiator voice",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"/playsound magix:vila.kali.08 voice @initiator ~ ~ ~ 1 1",
+                  Type:"COMMAND"
+                },{
+                  Cmd:"pista_3",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_mais",
+              Name:"E o que mais?"
+            },{
+              Actions:[{
+                  Cmd:"menu",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_voltar",
+              Name:"Voltar"
+            }],
+          Label:"pista_2",
+          Name:"Boato 2",
+          Texts:[{
+              Text:"Tawan perdeu um olho protegendo alunos. Se ele aguentou, você aguenta uma ronda noturna."
+            }]
+        },{
+          Buttons:[{
+              Actions:[{
+                  Cmd:"menu",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_voltar",
+              Name:"Voltar"
+            }],
+          Label:"pista_3",
+          Name:"Boato 3",
+          Texts:[{
+              Text:"Os guardas viram rastros perto do muro. Alguma coisa que morre e volta. Fica dentro do castelo à noite."
+            }]
+        }],
+      Type:"CUSTOM"
+    },
+    EasyNPCVersion:3,
+    EntityAttribute:{
+      IsInvulnerable:1b,
+      CanOpenDoor:1b,
+      CanPassDoor:1b,
+      CanCloseDoor:1b
+    },
+    Invulnerable:1b,
+    ObjectiveData:{
+      ObjectiveDataSet:[{
+          Type:"LOOK_AT_PLAYER"
+        },{
+          Type:"LOOK_AT_RESET"
+        }]
+    },
+    PersistenceRequired:1b,
+    SkinData:{
+      Type:"CUSTOM",
+      UUID:[I;-1893007000,747716006,-1686276965,1007601581]
+    },
+    Tags:["magix_vila","magix_vila_kali"],
+    id:"easy_npc:humanoid"
+  }
+}
