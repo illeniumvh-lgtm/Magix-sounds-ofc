@@ -3,7 +3,8 @@
 // Como funciona:
 // - Ao colocar em SOBREVIVÊNCIA qualquer bloco com inventário (baú, barril, shulker, baús/gaveteiros de mods,
 //   fornalha...), o dono é gravado no próprio bloco (ForgeData do block entity: mx100_dono / mx100_nome).
-//   Em CRIATIVO não tranca (assim a staff monta lojas e baús públicos sem querer).
+//   Jogador comum tranca em sobrevivência E criativo. Só a STAFF em criativo não tranca (lojas e baús públicos).
+//   (v100b 13/12: antes nenhum criativo trancava)
 // - Só o dono, os amigos que ele liberar e a staff (tag magix_admin ou OP nível 2) abrem ou quebram.
 // - Carry On também respeita (ele pergunta "pode quebrar?" antes de pegar o bloco).
 // - Bloqueia o truque do funil embaixo do baú alheio e o baú duplo grudado no baú alheio.
@@ -83,7 +84,7 @@ BlockEvents.placed(e => {
     if (d && !mx100PodeUsar(p, d)) vizAlheio = d
   })
   if (vizAlheio) { mx100Aviso(p, vizAlheio); e.cancel(); return }
-  if (p.isCreative() || p.isSpectator()) return
+  if (p.isSpectator() || (p.isCreative() && mx100Staff(p))) return // staff em criativo monta baús públicos
   let s = e.server, lvl = block.level, pos = block.pos
   s.scheduleInTicks(1, () => {
     let b = lvl.getBlock(pos)
