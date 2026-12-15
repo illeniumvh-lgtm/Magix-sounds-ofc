@@ -1,0 +1,486 @@
+{
+  PresetMetadata:{
+    author:"MAGIX",
+    access:"RESTRICTED",
+    category:"MAGIX Vila",
+    description:"Gandalf",
+    entityTypeId:"easy_npc:humanoid_slim",
+    name:"Gandalf",
+    version:"1.0.0"
+  },
+  data:{
+    ActionData:{
+      ActionEventSet:{
+        ON_INTERACTION:[{
+            ConditionDataSet:{
+              ConditionDataSet:[{
+                  Operation:"GREATER_THAN_OR_EQUALS",
+                  Type:"TIME_OF_DAY",
+                  Value:13000
+                }]
+            },
+            Cmd:"/mxvila gandalf 02",
+            ExecAsUser:1b,
+            PermLevel:0,
+            Type:"COMMAND"
+          },{
+            ConditionDataSet:{
+              ConditionDataSet:[{
+                  Operation:"LESS_THAN",
+                  Type:"TIME_OF_DAY",
+                  Value:13000
+                }]
+            },
+            Cmd:"/mxvila gandalf 01",
+            ExecAsUser:1b,
+            PermLevel:0,
+            Type:"COMMAND"
+          },{
+            Type:"OPEN_DEFAULT_DIALOG"
+          }]
+      }
+    },
+    Attributes:[{
+        Base:0.5d,
+        Name:"minecraft:generic.movement_speed"
+      }],
+    CustomName:'{"color": "#3E8E8E", "text": "Gandalf"}',
+    DialogData:{
+      DialogDataSet:[{
+          Buttons:[{
+              Actions:[{
+                  Cmd:"/mxvila gandalf 03",
+                  ExecAsUser:1b,
+                  PermLevel:0,
+                  Type:"COMMAND"
+                },{
+                  Cmd:"conversa_1",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_conversa_1",
+              Name:"Pra onde vai o portal?"
+            },{
+              Actions:[{
+                  Cmd:"/mxvila gandalf 04",
+                  ExecAsUser:1b,
+                  PermLevel:0,
+                  Type:"COMMAND"
+                },{
+                  Cmd:"conversa_2",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_conversa_2",
+              Name:"E se eu me perder lá?"
+            },{
+              Actions:[{
+                  Cmd:"/mxvila gandalf 05",
+                  ExecAsUser:1b,
+                  PermLevel:0,
+                  Type:"COMMAND"
+                },{
+                  Cmd:"conversa_3",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_conversa_3",
+              Name:"Por que o nome Gandalf?"
+            },{
+              Actions:[{
+                  Cmd:"/mxvila gandalf 06",
+                  ExecAsUser:1b,
+                  PermLevel:0,
+                  Type:"COMMAND"
+                },{
+                  Cmd:"conversa_4",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_conversa_4",
+              Name:"Você conhece a Aurora?"
+            },{
+              Actions:[{
+                  Cmd:"/mxvila gandalf 08",
+                  ExecAsUser:1b,
+                  PermLevel:0,
+                  Type:"COMMAND"
+                },{
+                  Cmd:"pista_1",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_boato",
+              Name:"Ouviu algum boato por aí?"
+            },{
+              Actions:[{
+                  Cmd:"/mxvila gandalf 11",
+                  ExecAsUser:1b,
+                  PermLevel:0,
+                  Type:"COMMAND"
+                },{
+                  Type:"CLOSE_DIALOG"
+                },{
+                  Msg:{
+                    T:4b,
+                    Texts:["§eGandalf:§f Vai lá. E se morrer, não volta reclamando."]
+                  },
+                  Type:"MESSAGE"
+                }],
+              Label:"b_tchau",
+              Name:"Tchau"
+            }],
+          Conditions:[{
+              Operation:"GREATER_THAN_OR_EQUALS",
+              Type:"TIME_OF_DAY",
+              Value:13000
+            }],
+          Label:"ola_noite",
+          Name:"Saudação (noite)",
+          Priority:30,
+          Texts:[{
+              Text:"De noite? Indo pro portal? Claro, por que não. Escolha sua."
+            }]
+        },{
+          Buttons:[{
+              Actions:[{
+                  Cmd:"/mxvila gandalf 03",
+                  ExecAsUser:1b,
+                  PermLevel:0,
+                  Type:"COMMAND"
+                },{
+                  Cmd:"conversa_1",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_conversa_1",
+              Name:"Pra onde vai o portal?"
+            },{
+              Actions:[{
+                  Cmd:"/mxvila gandalf 04",
+                  ExecAsUser:1b,
+                  PermLevel:0,
+                  Type:"COMMAND"
+                },{
+                  Cmd:"conversa_2",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_conversa_2",
+              Name:"E se eu me perder lá?"
+            },{
+              Actions:[{
+                  Cmd:"/mxvila gandalf 05",
+                  ExecAsUser:1b,
+                  PermLevel:0,
+                  Type:"COMMAND"
+                },{
+                  Cmd:"conversa_3",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_conversa_3",
+              Name:"Por que o nome Gandalf?"
+            },{
+              Actions:[{
+                  Cmd:"/mxvila gandalf 06",
+                  ExecAsUser:1b,
+                  PermLevel:0,
+                  Type:"COMMAND"
+                },{
+                  Cmd:"conversa_4",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_conversa_4",
+              Name:"Você conhece a Aurora?"
+            },{
+              Actions:[{
+                  Cmd:"/mxvila gandalf 08",
+                  ExecAsUser:1b,
+                  PermLevel:0,
+                  Type:"COMMAND"
+                },{
+                  Cmd:"pista_1",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_boato",
+              Name:"Ouviu algum boato por aí?"
+            },{
+              Actions:[{
+                  Cmd:"/mxvila gandalf 11",
+                  ExecAsUser:1b,
+                  PermLevel:0,
+                  Type:"COMMAND"
+                },{
+                  Type:"CLOSE_DIALOG"
+                },{
+                  Msg:{
+                    T:4b,
+                    Texts:["§eGandalf:§f Vai lá. E se morrer, não volta reclamando."]
+                  },
+                  Type:"MESSAGE"
+                }],
+              Label:"b_tchau",
+              Name:"Tchau"
+            }],
+          Conditions:[{
+              Type:"FALLBACK"
+            }],
+          Label:"default",
+          Name:"Saudação",
+          Priority:10,
+          Texts:[{
+              Text:"Ah, maravilha. Mais um herói. O portal é ali. Boa sorte, vai precisar."
+            }]
+        },{
+          Buttons:[{
+              Actions:[{
+                  Cmd:"/mxvila gandalf 03",
+                  ExecAsUser:1b,
+                  PermLevel:0,
+                  Type:"COMMAND"
+                },{
+                  Cmd:"conversa_1",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_conversa_1",
+              Name:"Pra onde vai o portal?"
+            },{
+              Actions:[{
+                  Cmd:"/mxvila gandalf 04",
+                  ExecAsUser:1b,
+                  PermLevel:0,
+                  Type:"COMMAND"
+                },{
+                  Cmd:"conversa_2",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_conversa_2",
+              Name:"E se eu me perder lá?"
+            },{
+              Actions:[{
+                  Cmd:"/mxvila gandalf 05",
+                  ExecAsUser:1b,
+                  PermLevel:0,
+                  Type:"COMMAND"
+                },{
+                  Cmd:"conversa_3",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_conversa_3",
+              Name:"Por que o nome Gandalf?"
+            },{
+              Actions:[{
+                  Cmd:"/mxvila gandalf 06",
+                  ExecAsUser:1b,
+                  PermLevel:0,
+                  Type:"COMMAND"
+                },{
+                  Cmd:"conversa_4",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_conversa_4",
+              Name:"Você conhece a Aurora?"
+            },{
+              Actions:[{
+                  Cmd:"/mxvila gandalf 08",
+                  ExecAsUser:1b,
+                  PermLevel:0,
+                  Type:"COMMAND"
+                },{
+                  Cmd:"pista_1",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_boato",
+              Name:"Ouviu algum boato por aí?"
+            },{
+              Actions:[{
+                  Cmd:"/mxvila gandalf 11",
+                  ExecAsUser:1b,
+                  PermLevel:0,
+                  Type:"COMMAND"
+                },{
+                  Type:"CLOSE_DIALOG"
+                },{
+                  Msg:{
+                    T:4b,
+                    Texts:["§eGandalf:§f Vai lá. E se morrer, não volta reclamando."]
+                  },
+                  Type:"MESSAGE"
+                }],
+              Label:"b_tchau",
+              Name:"Tchau"
+            }],
+          Label:"menu",
+          Name:"Menu",
+          Texts:[{
+              Text:"Mais alguma coisa?"
+            }]
+        },{
+          Buttons:[{
+              Actions:[{
+                  Cmd:"menu",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_voltar",
+              Name:"Voltar"
+            }],
+          Label:"conversa_1",
+          Name:"Pra onde vai o portal?",
+          Texts:[{
+              Text:"Pro Inferno, campeão. Fogo, lava, coisa que morde. Vai se estiver preparado. (Portal para o Inferno: 90 73 -194)"
+            }]
+        },{
+          Buttons:[{
+              Actions:[{
+                  Cmd:"menu",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_voltar",
+              Name:"Voltar"
+            }],
+          Label:"conversa_2",
+          Name:"E se eu me perder lá?",
+          Texts:[{
+              Text:"Aí o problema é seu. Eu cuido do portal, não de turista."
+            }]
+        },{
+          Buttons:[{
+              Actions:[{
+                  Cmd:"menu",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_voltar",
+              Name:"Voltar"
+            }],
+          Label:"conversa_3",
+          Name:"Por que o nome Gandalf?",
+          Texts:[{
+              Text:"Homenagem a um grande guerreiro de lendas antigas. Minha mãe tinha expectativas. Eu tenho um portal."
+            }]
+        },{
+          Buttons:[{
+              Actions:[{
+                  Cmd:"menu",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_voltar",
+              Name:"Voltar"
+            }],
+          Label:"conversa_4_mais",
+          Name:"Por que ficou vermelho?",
+          Texts:[{
+              Text:"Vermelho? É o calor do portal. Próxima pergunta."
+            }]
+        },{
+          Buttons:[{
+              Actions:[{
+                  Cmd:"/mxvila gandalf 07",
+                  ExecAsUser:1b,
+                  PermLevel:0,
+                  Type:"COMMAND"
+                },{
+                  Cmd:"conversa_4_mais",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_conversa_4_mais",
+              Name:"Por que ficou vermelho?"
+            },{
+              Actions:[{
+                  Cmd:"menu",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_voltar",
+              Name:"Voltar"
+            }],
+          Label:"conversa_4",
+          Name:"Você conhece a Aurora?",
+          Texts:[{
+              Text:"A... Aurora? Da secretaria? Ela tá bem? Ela falou de mim?"
+            }]
+        },{
+          Buttons:[{
+              Actions:[{
+                  Cmd:"/mxvila gandalf 09",
+                  ExecAsUser:1b,
+                  PermLevel:0,
+                  Type:"COMMAND"
+                },{
+                  Cmd:"pista_2",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_mais",
+              Name:"E o que mais?"
+            },{
+              Actions:[{
+                  Cmd:"menu",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_voltar",
+              Name:"Voltar"
+            }],
+          Label:"pista_1",
+          Name:"Boato 1",
+          Texts:[{
+              Text:"Quem volta do Inferno às vezes volta com alguma coisa junto. Olha pra trás antes de dormir."
+            }]
+        },{
+          Buttons:[{
+              Actions:[{
+                  Cmd:"/mxvila gandalf 10",
+                  ExecAsUser:1b,
+                  PermLevel:0,
+                  Type:"COMMAND"
+                },{
+                  Cmd:"pista_3",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_mais",
+              Name:"E o que mais?"
+            },{
+              Actions:[{
+                  Cmd:"menu",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_voltar",
+              Name:"Voltar"
+            }],
+          Label:"pista_2",
+          Name:"Boato 2",
+          Texts:[{
+              Text:"O Celso mora na minha taverna. Não paga, não ajuda e ronca. Mas pelo menos não vai pro portal."
+            }]
+        },{
+          Buttons:[{
+              Actions:[{
+                  Cmd:"menu",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_voltar",
+              Name:"Voltar"
+            }],
+          Label:"pista_3",
+          Name:"Boato 3",
+          Texts:[{
+              Text:"Leva comida, armadura e juízo. Dos três, o último é o que mais falta."
+            }]
+        }],
+      Type:"CUSTOM"
+    },
+    EasyNPCVersion:3,
+    EntityAttribute:{
+      IsInvulnerable:1b,
+      CanOpenDoor:0b,
+      CanPassDoor:0b,
+      CanCloseDoor:0b
+    },
+    Invulnerable:1b,
+    ObjectiveData:{
+      ObjectiveDataSet:[{
+          Type:"LOOK_AT_PLAYER"
+        },{
+          Type:"LOOK_AT_RESET"
+        }]
+    },
+    PersistenceRequired:1b,
+    SkinData:{
+      Type:"CUSTOM",
+      UUID:[I;-1273234820,-1485096174,-1817176364,646583299]
+    },
+    Tags:["mx_npc","mx_vila","mx_vila_gandalf","mx_ronda_20"],
+    CustomNameVisible:1b,
+    id:"easy_npc:humanoid_slim"
+  }
+}

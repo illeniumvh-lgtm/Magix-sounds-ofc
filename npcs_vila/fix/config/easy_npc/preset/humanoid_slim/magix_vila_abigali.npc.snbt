@@ -1,0 +1,436 @@
+{
+  PresetMetadata:{
+    author:"MAGIX",
+    access:"RESTRICTED",
+    category:"MAGIX Vila",
+    description:"Abigali Libur",
+    entityTypeId:"easy_npc:humanoid_slim",
+    name:"Abigali Libur",
+    version:"1.0.0"
+  },
+  data:{
+    ActionData:{
+      ActionEventSet:{
+        ON_INTERACTION:[{
+            ConditionDataSet:{
+              ConditionDataSet:[{
+                  Operation:"GREATER_THAN_OR_EQUALS",
+                  Type:"TIME_OF_DAY",
+                  Value:13000
+                }]
+            },
+            Cmd:"/mxvila abigali 02",
+            ExecAsUser:1b,
+            PermLevel:0,
+            Type:"COMMAND"
+          },{
+            ConditionDataSet:{
+              ConditionDataSet:[{
+                  Operation:"LESS_THAN",
+                  Type:"TIME_OF_DAY",
+                  Value:13000
+                }]
+            },
+            Cmd:"/mxvila abigali 01",
+            ExecAsUser:1b,
+            PermLevel:0,
+            Type:"COMMAND"
+          },{
+            Type:"OPEN_DEFAULT_DIALOG"
+          }]
+      }
+    },
+    Attributes:[{
+        Base:0.5d,
+        Name:"minecraft:generic.movement_speed"
+      }],
+    CustomName:'{"color": "#8FB8D8", "text": "Abigali Libur"}',
+    DialogData:{
+      DialogDataSet:[{
+          Buttons:[{
+              Actions:[{
+                  Cmd:"/mxvila abigali 03",
+                  ExecAsUser:1b,
+                  PermLevel:0,
+                  Type:"COMMAND"
+                },{
+                  Cmd:"conversa_1",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_conversa_1",
+              Name:"Quem está aqui?"
+            },{
+              Actions:[{
+                  Cmd:"/mxvila abigali 04",
+                  ExecAsUser:1b,
+                  PermLevel:0,
+                  Type:"COMMAND"
+                },{
+                  Cmd:"conversa_2",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_conversa_2",
+              Name:"O que aconteceu com ela?"
+            },{
+              Actions:[{
+                  Cmd:"/mxvila abigali 06",
+                  ExecAsUser:1b,
+                  PermLevel:0,
+                  Type:"COMMAND"
+                },{
+                  Cmd:"conversa_3",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_conversa_3",
+              Name:"Eu sinto muito."
+            },{
+              Actions:[{
+                  Cmd:"/mxvila abigali 07",
+                  ExecAsUser:1b,
+                  PermLevel:0,
+                  Type:"COMMAND"
+                },{
+                  Cmd:"pista_1",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_boato",
+              Name:"Ouviu algum boato por aí?"
+            },{
+              Actions:[{
+                  Cmd:"/mxvila abigali 10",
+                  ExecAsUser:1b,
+                  PermLevel:0,
+                  Type:"COMMAND"
+                },{
+                  Type:"CLOSE_DIALOG"
+                },{
+                  Msg:{
+                    T:4b,
+                    Texts:["§eAbigali:§f Vai. Se cuida lá dentro. E não confia em quem manda naquele castelo."]
+                  },
+                  Type:"MESSAGE"
+                }],
+              Label:"b_tchau",
+              Name:"Tchau"
+            }],
+          Conditions:[{
+              Operation:"GREATER_THAN_OR_EQUALS",
+              Type:"TIME_OF_DAY",
+              Value:13000
+            }],
+          Label:"ola_noite",
+          Name:"Saudação (noite)",
+          Priority:30,
+          Texts:[{
+              Text:"Eu não vou embora. Ela tinha medo do escuro. Não vou deixar ela sozinha."
+            }]
+        },{
+          Buttons:[{
+              Actions:[{
+                  Cmd:"/mxvila abigali 03",
+                  ExecAsUser:1b,
+                  PermLevel:0,
+                  Type:"COMMAND"
+                },{
+                  Cmd:"conversa_1",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_conversa_1",
+              Name:"Quem está aqui?"
+            },{
+              Actions:[{
+                  Cmd:"/mxvila abigali 04",
+                  ExecAsUser:1b,
+                  PermLevel:0,
+                  Type:"COMMAND"
+                },{
+                  Cmd:"conversa_2",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_conversa_2",
+              Name:"O que aconteceu com ela?"
+            },{
+              Actions:[{
+                  Cmd:"/mxvila abigali 06",
+                  ExecAsUser:1b,
+                  PermLevel:0,
+                  Type:"COMMAND"
+                },{
+                  Cmd:"conversa_3",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_conversa_3",
+              Name:"Eu sinto muito."
+            },{
+              Actions:[{
+                  Cmd:"/mxvila abigali 07",
+                  ExecAsUser:1b,
+                  PermLevel:0,
+                  Type:"COMMAND"
+                },{
+                  Cmd:"pista_1",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_boato",
+              Name:"Ouviu algum boato por aí?"
+            },{
+              Actions:[{
+                  Cmd:"/mxvila abigali 10",
+                  ExecAsUser:1b,
+                  PermLevel:0,
+                  Type:"COMMAND"
+                },{
+                  Type:"CLOSE_DIALOG"
+                },{
+                  Msg:{
+                    T:4b,
+                    Texts:["§eAbigali:§f Vai. Se cuida lá dentro. E não confia em quem manda naquele castelo."]
+                  },
+                  Type:"MESSAGE"
+                }],
+              Label:"b_tchau",
+              Name:"Tchau"
+            }],
+          Conditions:[{
+              Type:"FALLBACK"
+            }],
+          Label:"default",
+          Name:"Saudação",
+          Priority:10,
+          Texts:[{
+              Text:"Você é de lá, não é? Do castelo. Pode ficar. Ela gostava de companhia."
+            }]
+        },{
+          Buttons:[{
+              Actions:[{
+                  Cmd:"/mxvila abigali 03",
+                  ExecAsUser:1b,
+                  PermLevel:0,
+                  Type:"COMMAND"
+                },{
+                  Cmd:"conversa_1",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_conversa_1",
+              Name:"Quem está aqui?"
+            },{
+              Actions:[{
+                  Cmd:"/mxvila abigali 04",
+                  ExecAsUser:1b,
+                  PermLevel:0,
+                  Type:"COMMAND"
+                },{
+                  Cmd:"conversa_2",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_conversa_2",
+              Name:"O que aconteceu com ela?"
+            },{
+              Actions:[{
+                  Cmd:"/mxvila abigali 06",
+                  ExecAsUser:1b,
+                  PermLevel:0,
+                  Type:"COMMAND"
+                },{
+                  Cmd:"conversa_3",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_conversa_3",
+              Name:"Eu sinto muito."
+            },{
+              Actions:[{
+                  Cmd:"/mxvila abigali 07",
+                  ExecAsUser:1b,
+                  PermLevel:0,
+                  Type:"COMMAND"
+                },{
+                  Cmd:"pista_1",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_boato",
+              Name:"Ouviu algum boato por aí?"
+            },{
+              Actions:[{
+                  Cmd:"/mxvila abigali 10",
+                  ExecAsUser:1b,
+                  PermLevel:0,
+                  Type:"COMMAND"
+                },{
+                  Type:"CLOSE_DIALOG"
+                },{
+                  Msg:{
+                    T:4b,
+                    Texts:["§eAbigali:§f Vai. Se cuida lá dentro. E não confia em quem manda naquele castelo."]
+                  },
+                  Type:"MESSAGE"
+                }],
+              Label:"b_tchau",
+              Name:"Tchau"
+            }],
+          Label:"menu",
+          Name:"Menu",
+          Texts:[{
+              Text:"Mais alguma coisa?"
+            }]
+        },{
+          Buttons:[{
+              Actions:[{
+                  Cmd:"menu",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_voltar",
+              Name:"Voltar"
+            }],
+          Label:"conversa_1",
+          Name:"Quem está aqui?",
+          Texts:[{
+              Text:"Minha filha. Faelória. Dezesseis anos. A melhor voadora da turma."
+            }]
+        },{
+          Buttons:[{
+              Actions:[{
+                  Cmd:"menu",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_voltar",
+              Name:"Voltar"
+            }],
+          Label:"conversa_2_mais",
+          Name:"A senhora não acredita?",
+          Texts:[{
+              Text:"Coração de dezesseis anos não para sozinho! A escola sabe. A escola sempre sabe e se cala."
+            }]
+        },{
+          Buttons:[{
+              Actions:[{
+                  Cmd:"/mxvila abigali 05",
+                  ExecAsUser:1b,
+                  PermLevel:0,
+                  Type:"COMMAND"
+                },{
+                  Cmd:"conversa_2_mais",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_conversa_2_mais",
+              Name:"A senhora não acredita?"
+            },{
+              Actions:[{
+                  Cmd:"menu",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_voltar",
+              Name:"Voltar"
+            }],
+          Label:"conversa_2",
+          Name:"O que aconteceu com ela?",
+          Texts:[{
+              Text:"Acharam ela no pátio. Sem uma ferida. Fria. A escola disse que foi o coração."
+            }]
+        },{
+          Buttons:[{
+              Actions:[{
+                  Cmd:"menu",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_voltar",
+              Name:"Voltar"
+            }],
+          Label:"conversa_3",
+          Name:"Eu sinto muito.",
+          Texts:[{
+              Text:"Todo mundo sente. E ninguém faz nada. Obrigada mesmo assim."
+            }]
+        },{
+          Buttons:[{
+              Actions:[{
+                  Cmd:"/mxvila abigali 08",
+                  ExecAsUser:1b,
+                  PermLevel:0,
+                  Type:"COMMAND"
+                },{
+                  Cmd:"pista_2",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_mais",
+              Name:"E o que mais?"
+            },{
+              Actions:[{
+                  Cmd:"menu",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_voltar",
+              Name:"Voltar"
+            }],
+          Label:"pista_1",
+          Name:"Boato 1",
+          Texts:[{
+              Text:"Ela me escreveu na última semana. Disse que alguém cantava embaixo da janela do dormitório."
+            }]
+        },{
+          Buttons:[{
+              Actions:[{
+                  Cmd:"/mxvila abigali 09",
+                  ExecAsUser:1b,
+                  PermLevel:0,
+                  Type:"COMMAND"
+                },{
+                  Cmd:"pista_3",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_mais",
+              Name:"E o que mais?"
+            },{
+              Actions:[{
+                  Cmd:"menu",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_voltar",
+              Name:"Voltar"
+            }],
+          Label:"pista_2",
+          Name:"Boato 2",
+          Texts:[{
+              Text:"Na carta tinha um desenho. Uma cobra mordendo o próprio rabo. Ela não sabia o que era."
+            }]
+        },{
+          Buttons:[{
+              Actions:[{
+                  Cmd:"menu",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_voltar",
+              Name:"Voltar"
+            }],
+          Label:"pista_3",
+          Name:"Boato 3",
+          Texts:[{
+              Text:"Às vezes, de madrugada, aparecem flores novas aqui. Ninguém da vila traz. Eu não sei quem é."
+            }]
+        }],
+      Type:"CUSTOM"
+    },
+    EasyNPCVersion:3,
+    EntityAttribute:{
+      IsInvulnerable:1b,
+      CanOpenDoor:1b,
+      CanPassDoor:1b,
+      CanCloseDoor:1b
+    },
+    Invulnerable:1b,
+    ObjectiveData:{
+      ObjectiveDataSet:[{
+          Type:"LOOK_AT_PLAYER"
+        },{
+          Type:"LOOK_AT_RESET"
+        }]
+    },
+    PersistenceRequired:1b,
+    SkinData:{
+      Type:"CUSTOM",
+      UUID:[I;453666942,1259091033,-1345385271,-1210019274]
+    },
+    Tags:["mx_npc","mx_vila","mx_vila_abigali"],
+    CustomNameVisible:1b,
+    id:"easy_npc:humanoid_slim"
+  }
+}

@@ -1,0 +1,410 @@
+{
+  PresetMetadata:{
+    author:"MAGIX",
+    access:"RESTRICTED",
+    category:"MAGIX Vila",
+    description:"Sr. Peach Nyce",
+    entityTypeId:"easy_npc:humanoid",
+    name:"Sr. Peach Nyce",
+    version:"1.0.0"
+  },
+  data:{
+    ActionData:{
+      ActionEventSet:{
+        ON_INTERACTION:[{
+            ConditionDataSet:{
+              ConditionDataSet:[{
+                  Operation:"GREATER_THAN_OR_EQUALS",
+                  Type:"TIME_OF_DAY",
+                  Value:13000
+                }]
+            },
+            Cmd:"/mxvila peach 02",
+            ExecAsUser:1b,
+            PermLevel:0,
+            Type:"COMMAND"
+          },{
+            ConditionDataSet:{
+              ConditionDataSet:[{
+                  Operation:"LESS_THAN",
+                  Type:"TIME_OF_DAY",
+                  Value:13000
+                }]
+            },
+            Cmd:"/mxvila peach 01",
+            ExecAsUser:1b,
+            PermLevel:0,
+            Type:"COMMAND"
+          },{
+            Type:"OPEN_DEFAULT_DIALOG"
+          }]
+      }
+    },
+    Attributes:[{
+        Base:0.5d,
+        Name:"minecraft:generic.movement_speed"
+      }],
+    CustomName:'{"color": "#F5B88A", "text": "Sr. Peach Nyce"}',
+    DialogData:{
+      DialogDataSet:[{
+          Buttons:[{
+              Actions:[{
+                  Cmd:"/mxvila peach 03",
+                  ExecAsUser:1b,
+                  PermLevel:0,
+                  Type:"COMMAND"
+                },{
+                  Cmd:"conversa_1",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_conversa_1",
+              Name:"Você conhece o castelo todo?"
+            },{
+              Actions:[{
+                  Cmd:"/mxvila peach 04",
+                  ExecAsUser:1b,
+                  PermLevel:0,
+                  Type:"COMMAND"
+                },{
+                  Cmd:"conversa_2",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_conversa_2",
+              Name:"Os fantasmas dão trabalho?"
+            },{
+              Actions:[{
+                  Cmd:"/mxvila peach 05",
+                  ExecAsUser:1b,
+                  PermLevel:0,
+                  Type:"COMMAND"
+                },{
+                  Cmd:"conversa_3",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_conversa_3",
+              Name:"Você é muito bonito, Sr. Peach."
+            },{
+              Actions:[{
+                  Cmd:"/mxvila peach 06",
+                  ExecAsUser:1b,
+                  PermLevel:0,
+                  Type:"COMMAND"
+                },{
+                  Cmd:"pista_1",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_boato",
+              Name:"Ouviu algum boato por aí?"
+            },{
+              Actions:[{
+                  Cmd:"/mxvila peach 09",
+                  ExecAsUser:1b,
+                  PermLevel:0,
+                  Type:"COMMAND"
+                },{
+                  Type:"CLOSE_DIALOG"
+                },{
+                  Msg:{
+                    T:4b,
+                    Texts:["§ePeach:§f Até logo. E, por favor, limpe os pés antes de entrar."]
+                  },
+                  Type:"MESSAGE"
+                }],
+              Label:"b_tchau",
+              Name:"Tchau"
+            }],
+          Conditions:[{
+              Operation:"GREATER_THAN_OR_EQUALS",
+              Type:"TIME_OF_DAY",
+              Value:13000
+            }],
+          Label:"ola_noite",
+          Name:"Saudação (noite)",
+          Priority:30,
+          Texts:[{
+              Text:"Quem deixou isso no chão? Eu não sou o fantasma da limpeza, sabia?"
+            }]
+        },{
+          Buttons:[{
+              Actions:[{
+                  Cmd:"/mxvila peach 03",
+                  ExecAsUser:1b,
+                  PermLevel:0,
+                  Type:"COMMAND"
+                },{
+                  Cmd:"conversa_1",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_conversa_1",
+              Name:"Você conhece o castelo todo?"
+            },{
+              Actions:[{
+                  Cmd:"/mxvila peach 04",
+                  ExecAsUser:1b,
+                  PermLevel:0,
+                  Type:"COMMAND"
+                },{
+                  Cmd:"conversa_2",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_conversa_2",
+              Name:"Os fantasmas dão trabalho?"
+            },{
+              Actions:[{
+                  Cmd:"/mxvila peach 05",
+                  ExecAsUser:1b,
+                  PermLevel:0,
+                  Type:"COMMAND"
+                },{
+                  Cmd:"conversa_3",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_conversa_3",
+              Name:"Você é muito bonito, Sr. Peach."
+            },{
+              Actions:[{
+                  Cmd:"/mxvila peach 06",
+                  ExecAsUser:1b,
+                  PermLevel:0,
+                  Type:"COMMAND"
+                },{
+                  Cmd:"pista_1",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_boato",
+              Name:"Ouviu algum boato por aí?"
+            },{
+              Actions:[{
+                  Cmd:"/mxvila peach 09",
+                  ExecAsUser:1b,
+                  PermLevel:0,
+                  Type:"COMMAND"
+                },{
+                  Type:"CLOSE_DIALOG"
+                },{
+                  Msg:{
+                    T:4b,
+                    Texts:["§ePeach:§f Até logo. E, por favor, limpe os pés antes de entrar."]
+                  },
+                  Type:"MESSAGE"
+                }],
+              Label:"b_tchau",
+              Name:"Tchau"
+            }],
+          Conditions:[{
+              Type:"FALLBACK"
+            }],
+          Label:"default",
+          Name:"Saudação",
+          Priority:10,
+          Texts:[{
+              Text:"Olá! Que bom te ver. Cuidado onde pisa, acabei de passar pano."
+            }]
+        },{
+          Buttons:[{
+              Actions:[{
+                  Cmd:"/mxvila peach 03",
+                  ExecAsUser:1b,
+                  PermLevel:0,
+                  Type:"COMMAND"
+                },{
+                  Cmd:"conversa_1",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_conversa_1",
+              Name:"Você conhece o castelo todo?"
+            },{
+              Actions:[{
+                  Cmd:"/mxvila peach 04",
+                  ExecAsUser:1b,
+                  PermLevel:0,
+                  Type:"COMMAND"
+                },{
+                  Cmd:"conversa_2",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_conversa_2",
+              Name:"Os fantasmas dão trabalho?"
+            },{
+              Actions:[{
+                  Cmd:"/mxvila peach 05",
+                  ExecAsUser:1b,
+                  PermLevel:0,
+                  Type:"COMMAND"
+                },{
+                  Cmd:"conversa_3",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_conversa_3",
+              Name:"Você é muito bonito, Sr. Peach."
+            },{
+              Actions:[{
+                  Cmd:"/mxvila peach 06",
+                  ExecAsUser:1b,
+                  PermLevel:0,
+                  Type:"COMMAND"
+                },{
+                  Cmd:"pista_1",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_boato",
+              Name:"Ouviu algum boato por aí?"
+            },{
+              Actions:[{
+                  Cmd:"/mxvila peach 09",
+                  ExecAsUser:1b,
+                  PermLevel:0,
+                  Type:"COMMAND"
+                },{
+                  Type:"CLOSE_DIALOG"
+                },{
+                  Msg:{
+                    T:4b,
+                    Texts:["§ePeach:§f Até logo. E, por favor, limpe os pés antes de entrar."]
+                  },
+                  Type:"MESSAGE"
+                }],
+              Label:"b_tchau",
+              Name:"Tchau"
+            }],
+          Label:"menu",
+          Name:"Menu",
+          Texts:[{
+              Text:"Mais alguma coisa?"
+            }]
+        },{
+          Buttons:[{
+              Actions:[{
+                  Cmd:"menu",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_voltar",
+              Name:"Voltar"
+            }],
+          Label:"conversa_1",
+          Name:"Você conhece o castelo todo?",
+          Texts:[{
+              Text:"Cada corredor, cada porta. Menos uma. A das criptas fica trancada, e a chave não está comigo."
+            }]
+        },{
+          Buttons:[{
+              Actions:[{
+                  Cmd:"menu",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_voltar",
+              Name:"Voltar"
+            }],
+          Label:"conversa_2",
+          Name:"Os fantasmas dão trabalho?",
+          Texts:[{
+              Text:"Eles assistem às aulas e não sujam nada. Melhores alunos da escola, sinceramente."
+            }]
+        },{
+          Buttons:[{
+              Actions:[{
+                  Cmd:"menu",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_voltar",
+              Name:"Voltar"
+            }],
+          Label:"conversa_3",
+          Name:"Você é muito bonito, Sr. Peach",
+          Texts:[{
+              Text:"Que gentileza. Agora vai, antes que o sino toque."
+            }]
+        },{
+          Buttons:[{
+              Actions:[{
+                  Cmd:"/mxvila peach 07",
+                  ExecAsUser:1b,
+                  PermLevel:0,
+                  Type:"COMMAND"
+                },{
+                  Cmd:"pista_2",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_mais",
+              Name:"E o que mais?"
+            },{
+              Actions:[{
+                  Cmd:"menu",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_voltar",
+              Name:"Voltar"
+            }],
+          Label:"pista_1",
+          Name:"Boato 1",
+          Texts:[{
+              Text:"Toda manhã eu acho cinzas e ossinhos perto da porta das criptas. Alguém anda descendo lá à noite."
+            }]
+        },{
+          Buttons:[{
+              Actions:[{
+                  Cmd:"/mxvila peach 08",
+                  ExecAsUser:1b,
+                  PermLevel:0,
+                  Type:"COMMAND"
+                },{
+                  Cmd:"pista_3",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_mais",
+              Name:"E o que mais?"
+            },{
+              Actions:[{
+                  Cmd:"menu",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_voltar",
+              Name:"Voltar"
+            }],
+          Label:"pista_2",
+          Name:"Boato 2",
+          Texts:[{
+              Text:"Os quadros dos diretores. Eu limpo, viro de costas, e quando volto eles estão olhando para mim."
+            }]
+        },{
+          Buttons:[{
+              Actions:[{
+                  Cmd:"menu",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_voltar",
+              Name:"Voltar"
+            }],
+          Label:"pista_3",
+          Name:"Boato 3",
+          Texts:[{
+              Text:"Na noite da Chama, eu varri o Salão. O braseiro estava frio como gelo. Fogo de verdade não esfria assim."
+            }]
+        }],
+      Type:"CUSTOM"
+    },
+    EasyNPCVersion:3,
+    EntityAttribute:{
+      IsInvulnerable:1b,
+      CanOpenDoor:0b,
+      CanPassDoor:0b,
+      CanCloseDoor:0b
+    },
+    Invulnerable:1b,
+    ObjectiveData:{
+      ObjectiveDataSet:[{
+          Type:"LOOK_AT_PLAYER"
+        },{
+          Type:"LOOK_AT_RESET"
+        }]
+    },
+    PersistenceRequired:1b,
+    SkinData:{
+      Type:"CUSTOM",
+      UUID:[I;1767601426,951400429,-1152473222,-1392221639]
+    },
+    Tags:["mx_npc","mx_vila","mx_vila_peach","mx_ronda_20"],
+    CustomNameVisible:1b,
+    id:"easy_npc:humanoid"
+  }
+}

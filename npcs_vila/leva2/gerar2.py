@@ -66,7 +66,7 @@ for key, n in D.items():
     if 'loja' in n:
         b, code, txt = n['loja']
         menu.append(btn('loja', b, voz(key, code) + [{'Type':'CLOSE_DIALOG'},
-            {'Msg':{'T':Raw('4b'),'Texts':['<%s>%s:</%s> %s' % (cor, curto, cor, limpa(txt))]},'Type':'MESSAGE'},
+            {'Msg':{'T':Raw('4b'),'Texts':['§e%s:§f %s' % (curto, limpa(txt))]},'Type':'MESSAGE'},
             {'ExecAsUser':Raw('1b'),'PermLevel':0,'Type':'OPEN_TRADING_SCREEN'}]))
         total.append((code, txt))
     def resposta(label, item_, depth=0):
@@ -103,7 +103,7 @@ for key, n in D.items():
         dialogs.append(dlg('pista_%d' % i, 'Boato %d' % i, txt + (' (' + EX[code] + ')' if code in EX else ''), bts))
     code, txt = n['tchau']; total.append((code, txt))
     menu.append(btn('b_tchau', 'Tchau', voz(key, code) + [{'Type':'CLOSE_DIALOG'},
-        {'Msg':{'T':Raw('4b'),'Texts':['<%s>%s:</%s> %s' % (cor, curto, cor, limpa(txt))]},'Type':'MESSAGE'}]))
+        {'Msg':{'T':Raw('4b'),'Texts':['§e%s:§f %s' % (curto, limpa(txt))]},'Type':'MESSAGE'}]))
     (c1, t1), (c2, t2) = n['ola'], n['ola_noite']
     total += [(c1, t1), (c2, t2)]
     noite = [{'Operation':'GREATER_THAN_OR_EQUALS','Type':'TIME_OF_DAY','Value':13000}]

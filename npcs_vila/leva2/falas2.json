@@ -1,0 +1,878 @@
+{
+ "inha": {
+  "nome": "Dona Inha",
+  "cor": "#E8A0B4",
+  "skin": "f7ad1085",
+  "modelo": "humanoid_slim",
+  "ola": [
+   "INH-01",
+   "[warmly] Entra, meu bem! [worried] Ai, mas que magrinho... ou magrinha? Tá comendo direito?"
+  ],
+  "ola_noite": [
+   "INH-02",
+   "[nervous] Já escureceu, meu bem. Olha o céu pra mim... a lua tá vermelha?"
+  ],
+  "loja": [
+   "Quero ver os bolos.",
+   "INH-03",
+   "[warmly] Tudo feito hoje cedinho. Cada bolo ajuda no remédio da minha menina."
+  ],
+  "conversa": [
+   [
+    "A senhora está bem?",
+    "INH-04",
+    "[sighs] Ai, essas costas... Amassar massa desde as quatro da manhã cobra o preço, viu?"
+   ],
+   [
+    "Quem é a sua menina?",
+    "INH-05",
+    "Minha filha, a Rosinha. Tá de cama faz três invernos. [sadly] O remédio vem de longe e custa caro.",
+    [
+     "Ela vai melhorar?",
+     "INH-06",
+     "[softly] Vai sim. Eu faço bolo até ela levantar. Nem que seja o último bolo da minha vida."
+    ]
+   ],
+   [
+    "Por que a senhora tem medo da Lua Sangrenta?",
+    "INH-07",
+    "[trembling] Não fala dela, meu bem. Na última, eu ouvi passos no telhado. E unhas na janela da Rosinha.",
+    [
+     "E o que aconteceu?",
+     "INH-08",
+     "[whispers] Rezei a noite toda abraçada nela. De manhã, a porta tinha três riscos fundos. Nunca mais durmo em noite vermelha."
+    ]
+   ]
+  ],
+  "pistas": [
+   [
+    "INH-09",
+    "A Lidya come três fatias por dia e continua um palito. Isso não é natural, eu falo pra ela."
+   ],
+   [
+    "INH-10",
+    "Lua vermelha no céu: porta trancada e vela acesa. Minha mãe dizia, e a mãe dela também."
+   ],
+   [
+    "INH-11",
+    "[whispers] Tem aluno que compra bolo e deixa na beira da Floresta dos Enforcados. Diz que é oferenda. Eu não pergunto."
+   ]
+  ],
+  "tchau": [
+   "INH-12",
+   "[warmly] Vai com Deus, meu bem. E come, viu? Quero te ver de bochecha!"
+  ],
+  "itens": [
+   [
+    "minecraft:cake",
+    1,
+    null,
+    "iron",
+    5,
+    "Bolo da Dona Inha"
+   ],
+   [
+    "minecraft:pumpkin_pie",
+    1,
+    null,
+    "iron",
+    1,
+    "Torta de Abóbora da Dona Inha"
+   ],
+   [
+    "minecraft:bread",
+    3,
+    null,
+    "copper",
+    6,
+    null
+   ],
+   [
+    "minecraft:cookie",
+    8,
+    null,
+    "copper",
+    6,
+    "Biscoito de Nata"
+   ]
+  ]
+ },
+ "garrith": {
+  "nome": "Sr. Garrith Prescott",
+  "cor": "#9B3B3B",
+  "skin": "1b562b22",
+  "modelo": "humanoid_slim",
+  "ola": [
+   "GAR-01",
+   "[calmly] Bem-vindo a Ravenhollow. Fica perto da trilha e você chega inteiro."
+  ],
+  "ola_noite": [
+   "GAR-02",
+   "[quietly] Fora da trilha a essa hora? Vem. Eu te acompanho até a luz."
+  ],
+  "conversa": [
+   [
+    "Você é de Zalthor?",
+    "GAR-03",
+    "[calmly] Sou. Faço a escolta da vila até o castelo. Falo pouco. Vigio muito."
+   ],
+   [
+    "Por que a vila precisa de escolta?",
+    "GAR-04",
+    "[seriously] Porque a névoa não avisa. E nem tudo que anda nela tem pernas."
+   ],
+   [
+    "Você já viu alguma coisa estranha?",
+    "GAR-05",
+    "[hesitates] Uma vez. Uma cabeça de abóbora no meio da floresta. Acesa por dentro.",
+    [
+     "Uma abóbora?",
+     "GAR-06",
+     "[low voice] Ela virou pra mim. Abóbora não vira. Eu não fiquei pra ver o resto."
+    ]
+   ]
+  ],
+  "pistas": [
+   [
+    "GAR-07",
+    "[seriously] Não chegue perto da Floresta dos Enforcados. Nem de dia. Lá os galhos rangem sem vento."
+   ],
+   [
+    "GAR-08",
+    "Se alguém chamar seu nome na floresta, não responda. Ninguém que você conhece estaria lá."
+   ],
+   [
+    "GAR-09",
+    "Lionel dizia que um guerreiro de verdade sabe a hora de recuar. Aquela floresta é essa hora."
+   ]
+  ],
+  "tchau": [
+   "GAR-10",
+   "[calmly] Vai pela trilha. Eu estou de olho."
+  ]
+ },
+ "nath": {
+  "nome": "Nathaniel Melo",
+  "cor": "#4F7CAC",
+  "skin": "20168830",
+  "modelo": "humanoid_slim",
+  "ola": [
+   "NAT-01",
+   "[seriously] Nome e casa, por favor. [pause] Certo. Bem-vindo a Ravenhollow."
+  ],
+  "ola_noite": [
+   "NAT-02",
+   "[seriously] A recepção fecha depois do sino. Mas já que está aqui, fala rápido."
+  ],
+  "conversa": [
+   [
+    "Onde fica o meu dormitório?",
+    "NAT-03",
+    "[seriously] Depende da sua casa. Escolha, que eu te mostro o caminho.",
+    [
+     [
+      "Faelória",
+      "NAT-04",
+      "Faelória fica a leste, entre as árvores. Siga as luzes das fadas."
+     ],
+     [
+      "Velmora",
+      "NAT-05",
+      "Velmora fica a leste do castelo, depois da curva da trilha. Não estranhe os sussurros."
+     ],
+     [
+      "Zalthor",
+      "NAT-06",
+      "Zalthor fica a nordeste, no alto. Se ouvir espada batendo, chegou."
+     ]
+    ]
+   ],
+   [
+    "O que eu faço na escola?",
+    "NAT-07",
+    "[seriously] Assista às aulas, treine na arena e respeite o sino. Nessa ordem."
+   ],
+   [
+    "Você gosta de ler?",
+    "NAT-08",
+    "[softly] Gosto. Romance, principalmente. Mas se contar pra alguém, eu nego.",
+    [
+     "E esses pelos de gato na sua roupa?",
+     "NAT-09",
+     "[warmly] Tenho três gatos. Dormem em cima dos meus livros. Eles mandam na recepção, não eu."
+    ]
+   ]
+  ],
+  "pistas": [
+   [
+    "NAT-10",
+    "Tem um nome na lista de chegada que ninguém reconhece. Assina toda noite. E nunca é visto."
+   ],
+   [
+    "NAT-11",
+    "[quietly] Meus gatos não entram no corredor das criptas. Param na porta, olhando, e rosnam."
+   ],
+   [
+    "NAT-12",
+    "Um professor novo chegou semana passada. Ninguém o viu passar pelo portão. Só apareceu na sala."
+   ]
+  ],
+  "tchau": [
+   "NAT-13",
+   "[seriously] Vá direto ao dormitório. E não se atrase pro sino."
+  ],
+  "extra": {
+   "NAT-04": "Dormitório de Faelória: 447 68 -151",
+   "NAT-05": "Dormitório de Velmora: 472 64 -315",
+   "NAT-06": "Dormitório de Zalthor: 478 70 -459",
+   "NAT-07": "Escola: 278 89 -314 · Arena: -46 82 -470"
+  }
+ },
+ "lidya": {
+  "nome": "Lidya Valkyra",
+  "cor": "#C77DCC",
+  "skin": "ad2f58f0",
+  "modelo": "humanoid_slim",
+  "ola": [
+   "LID-01",
+   "[excited] Oi, oi! Acabou de chegar? Bem-vindo a Ravenhollow! Você vai amar. Ou ter medo. [laughs] Os dois, geralmente!"
+  ],
+  "ola_noite": [
+   "LID-02",
+   "[worried] Ei, você ainda na rua? Vem, fica perto da luz comigo."
+  ],
+  "conversa": [
+   [
+    "Como chego ao castelo?",
+    "LID-03",
+    "[cheerfully] Segue a trilha de pedra morro acima. Quando ver as torres, chegou! Lá dentro, procura o Nathaniel."
+   ],
+   [
+    "Quem é o Nathaniel?",
+    "LID-04",
+    "[warmly] É o da recepção. Sério que só ele, mas é um doce. Ele te leva até o dormitório certinho."
+   ],
+   [
+    "Ravenhollow é segura?",
+    "LID-05",
+    "[thoughtfully] É incrível! E misteriosa. A névoa esconde muita coisa. Mas de dia é lindo, juro."
+   ],
+   [
+    "Você estuda no castelo?",
+    "LID-06",
+    "[sighs] Já estudei. Queria tanto voltar, sabia? Só pelas aulas de herbologia. Planta não mente pra ninguém."
+   ]
+  ],
+  "pistas": [
+   [
+    "LID-07",
+    "[excited] Prova o bolo da Dona Inha. Sério! É o melhor de Ravenhollow. Eu como três fatias por dia!"
+   ],
+   [
+    "LID-08",
+    "[nervous] Nunca saia depois do sino. Teve gente que saiu e voltou... diferente. Mais quieta."
+   ],
+   [
+    "LID-09",
+    "Dizem que a névoa protege a vila da peste lá fora. Mas também não deixa ninguém sair. Engraçado, né?"
+   ]
+  ],
+  "tchau": [
+   "LID-10",
+   "[cheerfully] Tchau! Qualquer coisa, eu tô sempre aqui na entrada. Vai dar tudo certo!"
+  ],
+  "extra": {
+   "LID-03": "Escola de Ravenhollow: 278 89 -314"
+  }
+ },
+ "judith": {
+  "nome": "Dona Judith",
+  "cor": "#E0B26B",
+  "skin": "b9b684de",
+  "modelo": "humanoid_slim",
+  "ola": [
+   "JUD-01",
+   "[loudly] Hã? Chegou alguém? Fala, meu filho, fala!"
+  ],
+  "ola_noite": [
+   "JUD-02",
+   "[annoyed] Hã? Quem é? A cozinha tá fechada! [sighs] Tá, entra. Mas lava as mãos."
+  ],
+  "loja": [
+   "Quero um cupcake!",
+   "JUD-09",
+   "[confused] Cupcake? Hã? [laughs] Ah, cupcake! Fresquinho, meu amor. Pode pegar."
+  ],
+  "conversa": [
+   [
+    "OI, DONA JUDITH!",
+    "JUD-03",
+    "[annoyed] Não grita! Gritando eu não escuto nada. Fala direitinho, devagar.",
+    [
+     "(falando devagar) Oi, Dona Judith.",
+     "JUD-04",
+     "[warmly] Ah, agora sim! Oi, meu amor. Lavou as mãos antes de entrar na minha cozinha?",
+     [
+      "Lavei sim.",
+      "JUD-05",
+      "[confused] Hã? Lavou o quê? [laughs] Tô brincando. Eu vi. Mãozinha limpinha."
+     ]
+    ]
+   ],
+   [
+    "Posso entrar no congelador?",
+    "JUD-06",
+    "[firmly] Pode, mas só com alguém segurando a porta. Nunca feche aquela porta com gente dentro!",
+    [
+     "Por quê?",
+     "JUD-07",
+     "[sadly] Porque um dia fecharam. E de manhã... [pause] Segura a porta e pronto."
+    ]
+   ],
+   [
+    "A senhora sai do castelo?",
+    "JUD-08",
+    "Hã? Do castelo? Quase nunca. [whispers] Tenho medo do Ouroboros. Dizem que ele se enrola nas muralhas."
+   ]
+  ],
+  "pistas": [
+   [
+    "JUD-10",
+    "[confused] O que você disse? Ah, boato! Some açúcar da despensa toda noite. E fica pegadinha pequena, de criança."
+   ],
+   [
+    "JUD-11",
+    "[whispers] Eu escuto mal, mas isso eu escutei bem: alguém bate na porta do congelador. Pelo lado de dentro."
+   ],
+   [
+    "JUD-12",
+    "Hã? Ah... o Ouroboros. Morde o próprio rabo, sabia? Por isso nunca acaba."
+   ]
+  ],
+  "tchau": [
+   "JUD-13",
+   "[confused] Hã? Tchau? [warmly] Ah, tchau, meu amor! Volta pra comer cupcake!"
+  ],
+  "itens": [
+   [
+    "minecraft:cookie",
+    2,
+    null,
+    "copper",
+    8,
+    "Cupcake da Dona Judith"
+   ],
+   [
+    "minecraft:cake",
+    1,
+    null,
+    "iron",
+    5,
+    "Bolo da Cozinha"
+   ],
+   [
+    "minecraft:mushroom_stew",
+    1,
+    null,
+    "copper",
+    8,
+    "Sopa da Dona Judith"
+   ]
+  ]
+ },
+ "rosalia": {
+  "nome": "Rosália Pérez",
+  "cor": "#B22222",
+  "skin": "57896d0e",
+  "modelo": "humanoid_slim",
+  "ola": [
+   "ROS-01",
+   "[flatly] Fala. Sem rodeio."
+  ],
+  "ola_noite": [
+   "ROS-02",
+   "[stern] O que você faz fora da cama? Volta. Agora."
+  ],
+  "conversa": [
+   [
+    "Por que não posso sair à noite?",
+    "ROS-03",
+    "[flatly] Porque eu faço a ronda. E não consigo proteger quem está onde não devia."
+   ],
+   [
+    "Quem é Ragen?",
+    "ROS-04",
+    "[cautious] Um andarilho. Aparece e some. Se ele falar com você, escuta. E não segue."
+   ],
+   [
+    "O que você escuta na ronda?",
+    "ROS-05",
+    "[low voice] Passos. Atrás de mim. Eu paro, eles param.",
+    [
+     "E quando você olha?",
+     "ROS-06",
+     "[quietly] Nada. Nunca tem nada. [pause] É isso que me preocupa."
+    ]
+   ]
+  ],
+  "pistas": [
+   [
+    "ROS-07",
+    "[low voice] Ministros do Silêncio. Não pergunte. Só não fique sozinho num corredor quieto demais."
+   ],
+   [
+    "ROS-08",
+    "Quando a escola fica em silêncio de repente, sem nem um grilo... sai dali."
+   ],
+   [
+    "ROS-09",
+    "[flatly] Já falei demais. Ragen sabe mais que eu. Mas ele não fala de graça."
+   ]
+  ],
+  "tchau": [
+   "ROS-10",
+   "[stern] Dispensado. E cama cedo."
+  ]
+ },
+ "kiara": {
+  "nome": "Kiara Lestrange",
+  "cor": "#7FB77E",
+  "skin": "6b584f4f",
+  "modelo": "humanoid_slim",
+  "ola": [
+   "KIA-01",
+   "[cheerfully] Oi! Você ouviu isso? [laughs] Não? Era só eu cantarolando."
+  ],
+  "ola_noite": [
+   "KIA-02",
+   "[whispers] Shh... de noite os sussurros ficam mais altos. Escuta comigo."
+  ],
+  "conversa": [
+   [
+    "Você gosta de música?",
+    "KIA-03",
+    "[excited] Amo! Queria tanto aula de música em Ravenhollow. Até a névoa tem ritmo, sabia?"
+   ],
+   [
+    "Que sussurros?",
+    "KIA-04",
+    "[whispers] Vozes antigas, em volta do castelo. Acho que são as bruxas ancestrais. Elas ainda cantam.",
+    [
+     "O que elas dizem?",
+     "KIA-05",
+     "[whispers] Uma palavra só, repetida. Avesso. Como se fosse um lugar."
+    ]
+   ],
+   [
+    "Você já viu algo estranho?",
+    "KIA-06",
+    "[excited] Uma casa de tronco cheia de guaxinim! Dezenas! Me olhando pela janela.",
+    [
+     "Só isso?",
+     "KIA-07",
+     "[nervous] E um lugar onde se escuta grunhido alto, lá embaixo da terra. Nunca mais voltei."
+    ]
+   ],
+   [
+    "Sua família é famosa?",
+    "KIA-08",
+    "[softly] Os Lestrange? Dizem que quando um de nós está em perigo, um corvo aparece pra ajudar. Já aconteceu comigo."
+   ]
+  ],
+  "pistas": [
+   [
+    "KIA-09",
+    "[softly] Seja gentil com as plantas. Elas lembram. E ajudam quem cuidou delas."
+   ],
+   [
+    "KIA-10",
+    "[laughs] Minha irmã Bela cuida do jardim da escola. Fala com ela. Mas ela fica vermelhinha fácil."
+   ],
+   [
+    "KIA-11",
+    "[whispers] O Avesso não é longe. É do outro lado. Às vezes a parede fica fina."
+   ]
+  ],
+  "tchau": [
+   "KIA-12",
+   "[cheerfully] Tchau! Se um corvo te seguir, agradece. Pode ser amigo meu."
+  ]
+ },
+ "gandalf": {
+  "nome": "Gandalf",
+  "cor": "#3E8E8E",
+  "skin": "31a55200",
+  "modelo": "humanoid_slim",
+  "ronda": 20,
+  "ola": [
+   "GAN-01",
+   "[sarcastic] Ah, maravilha. Mais um herói. O portal é ali. Boa sorte, vai precisar."
+  ],
+  "ola_noite": [
+   "GAN-02",
+   "[annoyed] De noite? Indo pro portal? Claro, por que não. Escolha sua."
+  ],
+  "conversa": [
+   [
+    "Pra onde vai o portal?",
+    "GAN-03",
+    "[sarcastic] Pro Inferno, campeão. Fogo, lava, coisa que morde. Vai se estiver preparado."
+   ],
+   [
+    "E se eu me perder lá?",
+    "GAN-04",
+    "[dryly] Aí o problema é seu. Eu cuido do portal, não de turista."
+   ],
+   [
+    "Por que o nome Gandalf?",
+    "GAN-05",
+    "[proudly] Homenagem a um grande guerreiro de lendas antigas. [sighs] Minha mãe tinha expectativas. Eu tenho um portal."
+   ],
+   [
+    "Você conhece a Aurora?",
+    "GAN-06",
+    "[flustered] A... Aurora? Da secretaria? [softly] Ela tá bem? Ela falou de mim?",
+    [
+     "Por que ficou vermelho?",
+     "GAN-07",
+     "[clears throat] Vermelho? É o calor do portal. [gruffly] Próxima pergunta."
+    ]
+   ]
+  ],
+  "pistas": [
+   [
+    "GAN-08",
+    "[dryly] Quem volta do Inferno às vezes volta com alguma coisa junto. Olha pra trás antes de dormir."
+   ],
+   [
+    "GAN-09",
+    "[annoyed] O Celso mora na minha taverna. Não paga, não ajuda e ronca. Mas pelo menos não vai pro portal."
+   ],
+   [
+    "GAN-10",
+    "[sarcastic] Leva comida, armadura e juízo. Dos três, o último é o que mais falta."
+   ]
+  ],
+  "tchau": [
+   "GAN-11",
+   "[sarcastic] Vai lá. E se morrer, não volta reclamando."
+  ],
+  "extra": {
+   "GAN-03": "Portal para o Inferno: 90 73 -194"
+  }
+ },
+ "bela": {
+  "nome": "Bela Lestrange",
+  "cor": "#E58FB0",
+  "skin": "aae0de58",
+  "modelo": "humanoid_slim",
+  "ronda": 20,
+  "ola": [
+   "BEL-01",
+   "[shyly] Ah! Oi... desculpa, não te vi. Eu tava conversando com as begônias."
+  ],
+  "ola_noite": [
+   "BEL-02",
+   "[nervous] J-já é tarde... as flores fecham à noite. Você também devia."
+  ],
+  "conversa": [
+   [
+    "Acabei de chegar, pra onde eu vou?",
+    "BEL-03",
+    "[shyly] Procura o Nathaniel, na recepção do castelo. Ele é sério, mas ajuda. Diz que eu mandei."
+   ],
+   [
+    "Você cuida do jardim?",
+    "BEL-04",
+    "[proudly] Cuido. Cada canteiro. A rosa gosta de sol de manhã. O lírio gosta de conversa."
+   ],
+   [
+    "Ouvi dizer que você arruma a sala do diretor.",
+    "BEL-05",
+    "[flustered] Q-quem disse? Eu só... troco as flores. Ele trabalha muito, precisa de cor na sala.",
+    [
+     "Só isso?",
+     "BEL-06",
+     "[embarrassed] Só! Totalmente profissional. [whispers] Ele gosta de lavanda. Não conta pra ninguém."
+    ]
+   ]
+  ],
+  "pistas": [
+   [
+    "BEL-07",
+    "[worried] As flores perto das criptas murcham de um dia pro outro. O Lesley também viu."
+   ],
+   [
+    "BEL-08",
+    "[softly] Minha irmã Kiara escuta coisas. Eu não. Mas à noite as plantas se inclinam pro lado do castelo."
+   ],
+   [
+    "BEL-09",
+    "[nervous] Tem uma muda no jardim que eu não plantei. Cresce torta, sempre virada pra floresta."
+   ]
+  ],
+  "tchau": [
+   "BEL-10",
+   "[shyly] T-tchau! Pisa só na trilha, por favor. As flores agradecem."
+  ]
+ },
+ "celso": {
+  "nome": "Celso Trentobel",
+  "cor": "#8D6E4A",
+  "skin": "54f7a860",
+  "modelo": "humanoid",
+  "ronda": 10,
+  "ola": [
+   "CEL-01",
+   "[drunk] Hmpf. Que é? Tô ocupado... descansando."
+  ],
+  "ola_noite": [
+   "CEL-02",
+   "[drunk] Já é noite? [hiccups] Então já é hora de outra caneca."
+  ],
+  "loja": [
+   "Vende alguma coisa?",
+   "CEL-03",
+   "[sighs] Tocha, carvão, picareta. Paga e me deixa em paz."
+  ],
+  "conversa": [
+   [
+    "Você é minerador?",
+    "CEL-04",
+    "[gruffly] Sou. Picareta, pedra, poeira. Pronto, conversamos."
+   ],
+   [
+    "O que tem nas cavernas?",
+    "CEL-05",
+    "[drunk] Barulho. Pancada lá no fundo, igual martelo. [hiccups] Culpa do Lionel.",
+    [
+     "Do Lionel?",
+     "CEL-06",
+     "[mumbles] É. Aquele velho de Zalthor. Fica batendo escudo lá embaixo, eu sei que é ele. Me deixa beber."
+    ]
+   ]
+  ],
+  "pistas": [
+   [
+    "CEL-07",
+    "[gruffly] Não desce fundo sem tocha sobrando. Lá embaixo a luz acaba antes de você."
+   ],
+   [
+    "CEL-08",
+    "[drunk] O Gandalf me cobra aluguel. Eu pago com histórias. Ele diz que não vale nada."
+   ]
+  ],
+  "tchau": [
+   "CEL-09",
+   "[grumbles] Tá. Vai. E não me acorda."
+  ],
+  "itens": [
+   [
+    "minecraft:torch",
+    16,
+    null,
+    "copper",
+    8,
+    null
+   ],
+   [
+    "minecraft:coal",
+    8,
+    null,
+    "iron",
+    1,
+    null
+   ],
+   [
+    "minecraft:ladder",
+    8,
+    null,
+    "copper",
+    6,
+    null
+   ],
+   [
+    "minecraft:iron_pickaxe",
+    1,
+    null,
+    "iron",
+    8,
+    null
+   ]
+  ]
+ },
+ "sebastian": {
+  "nome": "Sebastian Grender",
+  "cor": "#9A9A9A",
+  "skin": "09c37239",
+  "modelo": "humanoid_slim",
+  "ronda": 20,
+  "ola": [
+   "SEB-01",
+   "[calmly] Ei. Tem alguma coisa presa no seu cabelo. [pause] Não, deixa. Combina com você."
+  ],
+  "ola_noite": [
+   "SEB-02",
+   "[mysteriously] Noite boa pra andar. Pena que a floresta não deixa."
+  ],
+  "conversa": [
+   [
+    "Você estudou no castelo?",
+    "SEB-03",
+    "[calmly] Velmora. Até riscarem meu nome da lista.",
+    [
+     "Por quê?",
+     "SEB-04",
+     "[amused] Taquei fogo no cabelo de uma fadinha de Faelória. Ela começou. Ninguém acredita."
+    ]
+   ],
+   [
+    "Que floresta?",
+    "SEB-05",
+    "[seriously] A dos Enforcados. Tento entrar desde o outono. Chego na borda e minhas pernas param.",
+    [
+     "O que tem lá?",
+     "SEB-06",
+     "[low voice] Algo que me chama pelo nome. E algo que não deixa eu responder. Quero saber qual dos dois manda."
+    ]
+   ],
+   [
+    "O que tem no meu cabelo?",
+    "SEB-07",
+    "[amused] Uma folha. Ou uma aranha. Fica parado que eu... [laughs] Brincadeira. Ou não."
+   ]
+  ],
+  "pistas": [
+   [
+    "SEB-08",
+    "[calmly] Em Velmora ensinam a não perguntar. Eu perguntei. Por isso estou aqui fora."
+   ],
+   [
+    "SEB-09",
+    "[low voice] Na borda da floresta tem corda nova nos galhos. Toda semana. Ninguém da vila admite que amarra."
+   ],
+   [
+    "SEB-10",
+    "[mysteriously] Se você entrar na floresta antes de mim, me conta o que tem lá. Eu pago bem."
+   ]
+  ],
+  "tchau": [
+   "SEB-11",
+   "[calmly] Até. E tira isso do cabelo."
+  ]
+ },
+ "abigali": {
+  "nome": "Abigali Libur",
+  "cor": "#8FB8D8",
+  "skin": "7bf45023",
+  "modelo": "humanoid_slim",
+  "ola": [
+   "ABI-01",
+   "[sadly] Você é de lá, não é? Do castelo. [sighs] Pode ficar. Ela gostava de companhia."
+  ],
+  "ola_noite": [
+   "ABI-02",
+   "[crying] Eu não vou embora. Ela tinha medo do escuro. Não vou deixar ela sozinha."
+  ],
+  "conversa": [
+   [
+    "Quem está aqui?",
+    "ABI-03",
+    "[sadly] Minha filha. Faelória. Dezesseis anos. [voice breaking] A melhor voadora da turma."
+   ],
+   [
+    "O que aconteceu com ela?",
+    "ABI-04",
+    "[bitterly] Acharam ela no pátio. Sem uma ferida. Fria. A escola disse que foi o coração.",
+    [
+     "A senhora não acredita?",
+     "ABI-05",
+     "[angry] Coração de dezesseis anos não para sozinho! A escola sabe. A escola sempre sabe e se cala."
+    ]
+   ],
+   [
+    "Eu sinto muito.",
+    "ABI-06",
+    "[crying] Todo mundo sente. E ninguém faz nada. [sighs] Obrigada mesmo assim."
+   ]
+  ],
+  "pistas": [
+   [
+    "ABI-07",
+    "[sadly] Ela me escreveu na última semana. Disse que alguém cantava embaixo da janela do dormitório."
+   ],
+   [
+    "ABI-08",
+    "Na carta tinha um desenho. Uma cobra mordendo o próprio rabo. Ela não sabia o que era."
+   ],
+   [
+    "ABI-09",
+    "[whispers] Às vezes, de madrugada, aparecem flores novas aqui. Ninguém da vila traz. Eu não sei quem é."
+   ]
+  ],
+  "tchau": [
+   "ABI-10",
+   "[sadly] Vai. Se cuida lá dentro. E não confia em quem manda naquele castelo."
+  ]
+ },
+ "lena": {
+  "nome": "Lena Lobato",
+  "cor": "#5B6FD6",
+  "skin": "48b2fd12",
+  "modelo": "humanoid",
+  "ronda": 20,
+  "ola": [
+   "LEN-01",
+   "[seductively] Olha só quem apareceu. Perdido, docinho? Ou veio me procurar?"
+  ],
+  "ola_noite": [
+   "LEN-02",
+   "[whispers] A noite é das bruxas, sabia? Fica. Prometo que não te transformo em sapo. Hoje."
+  ],
+  "conversa": [
+   [
+    "Você é bruxa?",
+    "LEN-03",
+    "[laughs] Jovem, linda e com um caldeirão. O que você acha?"
+   ],
+   [
+    "O que você sabe das bruxas ancestrais?",
+    "LEN-04",
+    "[mysteriously] Três irmãs. Morgana, Elvira e Kaly. Antes do castelo, essa terra era delas.",
+    [
+     "E agora?",
+     "LEN-05",
+     "[whispers] Agora dormem. Mas sono de bruxa é leve. Qualquer chama acorda."
+    ]
+   ],
+   [
+    "Ouviu algo estranho na escola?",
+    "LEN-06",
+    "[mysteriously] Embaixo da escola tem alguma coisa. Quando passo por cima, faz um barulho... como corrente arrastando."
+   ],
+   [
+    "Posso te ajudar em algo?",
+    "LEN-07",
+    "[playfully] Pode. O soldado da escolta, aquele quietinho de Zalthor... ele é solteiro? Pergunta pra mim?"
+   ]
+  ],
+  "pistas": [
+   [
+    "LEN-08",
+    "[mysteriously] Na noite da Chama, as velas da vila apagaram juntas. Só as minhas ficaram acesas. Interessante, né?"
+   ],
+   [
+    "LEN-09",
+    "[whispers] Os ossos não mentem. E eles dizem que Ravenhollow está com fome de novo."
+   ],
+   [
+    "LEN-10",
+    "[seriously] Se ouvir três risadas ao mesmo tempo, não é eco. Corre."
+   ]
+  ],
+  "tchau": [
+   "LEN-11",
+   "[seductively] Até logo, docinho. Eu sempre sei onde te achar."
+  ]
+ }
+}
