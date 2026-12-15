@@ -1,0 +1,126 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "primeira_semana"
+	group: ""
+	icon: "minecraft:soul_lantern"
+	id: "F4492DE399EFF534"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+	{
+		description: [
+			"Perto da vila vaga um aluno que nunca voltou antes do sino."
+			"Clique nele. Ele conhece cada corredor de Ravenhollow e te leva aonde precisar."
+			""
+			"Dica: /fantasma abre o caminho de qualquer lugar."
+		]
+		icon: "minecraft:soul_lantern"
+		id: "20A2C3BAE59B4005"
+		rewards: [{ id: "4D7976641855C63D" type: "xp" xp: 30 } { command: "/mxmissao {p} 5" elevate_perms: true id: "58D7AEAABCC0A9E4" silent: true type: "command" }]
+		tasks: [{ advancement: "magix:core/guia_conversou" criterion: "" id: "99A739D2659A3942" type: "advancement" }]
+		title: "O Fantasma Guia"
+		x: 0.0d
+		y: 0.0d
+	}
+	{
+		dependencies: ["20A2C3BAE59B4005"]
+		description: [
+			"As aulas misturam todas as casas. Só os anos separam os alunos."
+			"Peça ao Fantasma o caminho até a escola, ou ache-a sozinho."
+		]
+		icon: "minecraft:lectern"
+		id: "F37FF0EDD5DC5B16"
+		rewards: [{ id: "BB3F30B934EB26E6" type: "xp" xp: 30 } { command: "/mxmissao {p} 5" elevate_perms: true id: "0EE8EC53F9DCB073" silent: true type: "command" }]
+		tasks: [{ advancement: "magix:core/guia_escola" criterion: "" id: "F8E734B465CF64CF" type: "advancement" }]
+		title: "A Escola de Ravenhollow"
+		x: 2.0d
+		y: -1.5d
+	}
+	{
+		dependencies: ["20A2C3BAE59B4005"]
+		description: [
+			"Faelória, Velmora e Zalthor dormem em dormitórios separados."
+			"Encontre o da sua casa: é ali que você passa as noites."
+		]
+		icon: "minecraft:red_bed"
+		id: "669385B361AC78FF"
+		rewards: [{ count: 16 id: "CCC4BB130B740149" item: "minecraft:torch" type: "item" } { command: "/mxmissao {p} 5" elevate_perms: true id: "B95BDD8DACC9AE8B" silent: true type: "command" }]
+		tasks: [{ advancement: "magix:core/guia_dormitorio" criterion: "" id: "D40B78C5626C912D" type: "advancement" }]
+		title: "Sob o Teto da sua Casa"
+		x: 2.0d
+		y: 0.0d
+	}
+	{
+		dependencies: ["20A2C3BAE59B4005"]
+		description: [
+			"É na arena que as casas se medem. Conheça o lugar antes de precisar dele."
+		]
+		icon: "minecraft:iron_sword"
+		id: "6876902D55155ABC"
+		rewards: [{ id: "86384D6D32A44C08" type: "xp" xp: 30 } { command: "/mxmissao {p} 5" elevate_perms: true id: "A0B36C26024B3AAB" silent: true type: "command" }]
+		tasks: [{ advancement: "magix:core/guia_arena" criterion: "" id: "F1A699A9B11036D3" type: "advancement" }]
+		title: "A Arena"
+		x: 2.0d
+		y: 1.5d
+	}
+	{
+		dependencies: ["20A2C3BAE59B4005"]
+		description: [
+			"O portal leva ao Nether. Saiba onde ele fica."
+			"Não atravesse sozinho, e não antes de estar pronto."
+		]
+		icon: "minecraft:obsidian"
+		id: "870223BB889B2A1B"
+		rewards: [{ id: "B16714831F0D0F40" type: "xp" xp: 30 } { command: "/mxmissao {p} 5" elevate_perms: true id: "5C94300F756406BC" silent: true type: "command" }]
+		tasks: [{ advancement: "magix:core/guia_portal" criterion: "" id: "C28CA6C00670FF99" type: "advancement" }]
+		title: "O Portal"
+		x: 2.0d
+		y: 3.0d
+	}
+	{
+		dependencies: ["669385B361AC78FF"]
+		description: [
+			"Quando o sino toca, os portões se fecham e a névoa sobe."
+			"Passe uma noite em Magix sem morrer e veja o sol nascer."
+		]
+		icon: "minecraft:lantern"
+		id: "2505AF5A92DD3E53"
+		rewards: [{ count: 2 id: "A94679F3B3DA36E9" item: "minecraft:lantern" type: "item" } { command: "/mxmissao {p} 10" elevate_perms: true id: "5F8BAC125758EF60" silent: true type: "command" }]
+		tasks: [{ advancement: "magix:core/guia_noite" criterion: "" id: "650F8B7DFAAA3ABC" type: "advancement" }]
+		title: "A Primeira Noite"
+		x: 4.0d
+		y: 0.0d
+	}
+	{
+		dependencies: ["20A2C3BAE59B4005"]
+		optional: true
+		description: [
+			"Veteranos da sua casa podem te apadrinhar com /padrinho."
+			"Opcional, mas quem anda acompanhado dura mais na névoa. Quando você se formar, seu padrinho ganha pontos para a casa."
+		]
+		icon: "minecraft:golden_apple"
+		id: "E2498FE600ACF512"
+		rewards: [{ id: "FAFB031E61426933" type: "xp" xp: 30 }]
+		tasks: [{ advancement: "magix:core/guia_padrinho" criterion: "" id: "EC3D4AEEB6827B5A" type: "advancement" }]
+		title: "Um Padrinho"
+		x: 0.0d
+		y: 2.0d
+	}
+	{
+		dependencies: ["F37FF0EDD5DC5B16" "2505AF5A92DD3E53" "6876902D55155ABC" "870223BB889B2A1B"]
+		description: [
+			"Você conhece a escola, a arena, o portal e o seu dormitório, e sobreviveu à primeira noite."
+			"Marque esta missão para se despedir do Fantasma Guia."
+		]
+		icon: "kubejs:brasao_magix"
+		id: "70E18E703D130125"
+		rewards: [{ id: "B002A00ADF903375" type: "xp" xp: 100 } { command: "/mxmissao {p} 15" elevate_perms: true id: "BEAF87330D376201" silent: true type: "command" } { command: "/mxfantasma formar {p}" elevate_perms: true id: "AC400A9A161E28F1" silent: true type: "command" }]
+		tasks: [{ id: "09AE842ABDEDADDD" type: "checkmark" }]
+		title: "Calouro de Ravenhollow"
+		x: 6.0d
+		y: 0.8d
+	}
+	]
+	title: "§bPrimeira Semana em Ravenhollow"
+}

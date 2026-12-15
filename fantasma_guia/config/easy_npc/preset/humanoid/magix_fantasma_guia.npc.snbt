@@ -1,0 +1,25 @@
+{
+  PresetMetadata:{author:"MAGIX",access:"RESTRICTED",category:"MAGIX Vila",description:"Fantasma Guia: recebe os novos alunos",entityTypeId:"easy_npc:humanoid",name:"Fantasma Guia",version:"1.0.0"},
+  data:{
+    ActionData:{ActionEventSet:{ON_INTERACTION:[{Cmd:"/fantasma conversar",ExecAsUser:1b,PermLevel:0,Type:"COMMAND"},{Type:"OPEN_DEFAULT_DIALOG"}]}},
+    Attributes:[{Base:0.0d,Name:"minecraft:generic.movement_speed"}],
+    CustomName:'{"color":"#BFD9E0","italic":true,"text":"Fantasma Guia"}',
+    DialogData:{DialogDataSet:[{Buttons:[{Actions:[{Cmd:"caminhos",Type:"OPEN_NAMED_DIALOG"}],Label:"b_caminho",Name:"Me mostre o caminho"},{Actions:[{Cmd:"/fantasma ouvir 12",ExecAsUser:1b,PermLevel:0,Type:"COMMAND"},{Cmd:"quem",Type:"OPEN_NAMED_DIALOG"}],Label:"b_quem",Name:"Quem é você?"},{Actions:[{Cmd:"/fantasma ouvir 08",ExecAsUser:1b,PermLevel:0,Type:"COMMAND"},{Cmd:"sino",Type:"OPEN_NAMED_DIALOG"}],Label:"b_sino",Name:"O que é o sino?"},{Actions:[{Cmd:"/fantasma ouvir 09",ExecAsUser:1b,PermLevel:0,Type:"COMMAND"},{Cmd:"sobreviver",Type:"OPEN_NAMED_DIALOG"}],Label:"b_sobreviver",Name:"Como sobrevivo aqui?"},{Actions:[{Cmd:"/fantasma ouvir 11",ExecAsUser:1b,PermLevel:0,Type:"COMMAND"},{Type:"CLOSE_DIALOG"},{Msg:{T:4b,Texts:["<#BFD9E0>Fantasma:</#BFD9E0> Vá. E volte antes do sino."]},Type:"MESSAGE"}],Label:"b_tchau",Name:"Tchau"}],Conditions:[{Type:"FALLBACK"}],Priority:10,Label:"default",Name:"Saudação",Texts:[{Text:"Ah... mais um. Bem-vindo a Ravenhollow. Eu sou o que sobrou de um aluno que não voltou antes do sino. Posso te mostrar o caminho."}]},
+      {Buttons:[{Actions:[{Cmd:"caminhos",Type:"OPEN_NAMED_DIALOG"}],Label:"b_caminho",Name:"Me mostre o caminho"},{Actions:[{Cmd:"/fantasma ouvir 12",ExecAsUser:1b,PermLevel:0,Type:"COMMAND"},{Cmd:"quem",Type:"OPEN_NAMED_DIALOG"}],Label:"b_quem",Name:"Quem é você?"},{Actions:[{Cmd:"/fantasma ouvir 08",ExecAsUser:1b,PermLevel:0,Type:"COMMAND"},{Cmd:"sino",Type:"OPEN_NAMED_DIALOG"}],Label:"b_sino",Name:"O que é o sino?"},{Actions:[{Cmd:"/fantasma ouvir 09",ExecAsUser:1b,PermLevel:0,Type:"COMMAND"},{Cmd:"sobreviver",Type:"OPEN_NAMED_DIALOG"}],Label:"b_sobreviver",Name:"Como sobrevivo aqui?"},{Actions:[{Cmd:"/fantasma ouvir 11",ExecAsUser:1b,PermLevel:0,Type:"COMMAND"},{Type:"CLOSE_DIALOG"},{Msg:{T:4b,Texts:["<#BFD9E0>Fantasma:</#BFD9E0> Vá. E volte antes do sino."]},Type:"MESSAGE"}],Label:"b_tchau",Name:"Tchau"}],Label:"menu",Name:"Menu",Texts:[{Text:"Mais alguma coisa? Eu tenho todo o tempo do mundo."}]},
+      {Buttons:[{Actions:[{Type:"CLOSE_DIALOG"},{Cmd:"/fantasma guiar escola",ExecAsUser:1b,PermLevel:0,Type:"COMMAND"}],Label:"b_escola",Name:"A Escola de Ravenhollow"},{Actions:[{Type:"CLOSE_DIALOG"},{Cmd:"/fantasma guiar dormitorio",ExecAsUser:1b,PermLevel:0,Type:"COMMAND"}],Label:"b_dorm",Name:"O dormitório da minha casa"},{Actions:[{Type:"CLOSE_DIALOG"},{Cmd:"/fantasma guiar arena",ExecAsUser:1b,PermLevel:0,Type:"COMMAND"}],Label:"b_arena",Name:"A Arena"},{Actions:[{Cmd:"/fantasma ouvir 07",ExecAsUser:1b,PermLevel:0,Type:"COMMAND"},{Cmd:"portal",Type:"OPEN_NAMED_DIALOG"}],Label:"b_portal",Name:"O portal para o Nether"},{Actions:[{Cmd:"menu",Type:"OPEN_NAMED_DIALOG"}],Label:"b_voltar",Name:"Voltar"}],Label:"caminhos",Name:"Caminhos",Texts:[{Text:"Para onde? Siga as almas que eu acender. Só você vai enxergá-las."}]},
+      {Buttons:[{Actions:[{Type:"CLOSE_DIALOG"},{Cmd:"/fantasma guiar portal",ExecAsUser:1b,PermLevel:0,Type:"COMMAND"}],Label:"b_portal_ir",Name:"Me leve mesmo assim"},{Actions:[{Cmd:"menu",Type:"OPEN_NAMED_DIALOG"}],Label:"b_voltar",Name:"Voltar"}],Label:"portal",Name:"Portal",Texts:[{Text:"O portal leva ao Nether. Não vá sozinho, e não vá antes de estar pronto. Eu já fui... e olha como eu voltei."}]},
+      {Buttons:[{Actions:[{Cmd:"menu",Type:"OPEN_NAMED_DIALOG"}],Label:"b_voltar",Name:"Voltar"}],Label:"quem",Name:"Quem é você?",Texts:[{Text:"Meu nome? Já esqueci. Faz tanto tempo... Os vivos me chamam só de Fantasma. Eu ainda assisto às aulas, sabia? Ninguém me dá falta."}]},
+      {Buttons:[{Actions:[{Cmd:"menu",Type:"OPEN_NAMED_DIALOG"}],Label:"b_voltar",Name:"Voltar"}],Label:"sino",Name:"O sino",Texts:[{Text:"Quando o sino do pôr do sol toca, os portões se fecham. Quem fica do lado de fora passa a noite com a névoa. Eu fiquei."}]},
+      {Buttons:[{Actions:[{Cmd:"menu",Type:"OPEN_NAMED_DIALOG"}],Label:"b_voltar",Name:"Voltar"}],Label:"sobreviver",Name:"Sobreviver",Texts:[{Text:"Ande acompanhado. Os veteranos da sua casa podem te apadrinhar. E o livro de missões tem a sua primeira semana em Ravenhollow: cumpra tudo e eu te deixo em paz."}]}],Type:"CUSTOM"},
+    EasyNPCVersion:3,
+    EntityAttribute:{IsInvulnerable:1b,CanOpenDoor:0b,CanPassDoor:0b,CanCloseDoor:0b,Silent:1b},
+    Invulnerable:1b,
+    NoGravity:1b,
+    ObjectiveData:{ObjectiveDataSet:[{Type:"LOOK_AT_PLAYER"},{Type:"LOOK_AT_RESET"}]},
+    PersistenceRequired:1b,
+    SkinData:{Type:"CUSTOM",UUID:[I;-2123093240,1352677905,-1576590931,1328820176]},
+    Tags:["mx_npc","mx_fantasma"],
+    CustomNameVisible:1b,
+    id:"easy_npc:humanoid"
+  }
+}
