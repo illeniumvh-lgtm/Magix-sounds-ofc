@@ -1,0 +1,560 @@
+{
+  PresetMetadata:{
+    author:"MAGIX",
+    access:"RESTRICTED",
+    category:"MAGIX Vila",
+    description:"Lupi Sirius",
+    entityTypeId:"easy_npc:humanoid",
+    name:"Lupi Sirius",
+    version:"1.0.0"
+  },
+  data:{
+    ActionData:{
+      ActionEventSet:{
+        ON_INTERACTION:[{
+            ConditionDataSet:{
+              ConditionDataSet:[{
+                  Operation:"GREATER_THAN_OR_EQUALS",
+                  Type:"TIME_OF_DAY",
+                  Value:13000
+                }]
+            },
+            Cmd:"/mxvila lupi 02",
+            ExecAsUser:1b,
+            PermLevel:0,
+            Type:"COMMAND"
+          },{
+            ConditionDataSet:{
+              ConditionDataSet:[{
+                  Operation:"LESS_THAN",
+                  Type:"TIME_OF_DAY",
+                  Value:13000
+                }]
+            },
+            Cmd:"/mxvila lupi 01",
+            ExecAsUser:1b,
+            PermLevel:0,
+            Type:"COMMAND"
+          },{
+            Type:"OPEN_DEFAULT_DIALOG"
+          }]
+      }
+    },
+    Attributes:[{
+        Base:0.5d,
+        Name:"minecraft:generic.movement_speed"
+      }],
+    CustomName:'{"color": "#D4A017", "text": "Lupi Sirius"}',
+    DialogData:{
+      DialogDataSet:[{
+          Buttons:[{
+              Actions:[{
+                  Cmd:"/mxvila lupi 03",
+                  ExecAsUser:1b,
+                  PermLevel:0,
+                  Type:"COMMAND"
+                },{
+                  Type:"CLOSE_DIALOG"
+                },{
+                  Msg:{
+                    T:4b,
+                    Texts:["<#D4A017>Lupi:</#D4A017> Tá aí. Sem fiado."]
+                  },
+                  Type:"MESSAGE"
+                },{
+                  ExecAsUser:1b,
+                  PermLevel:0,
+                  Type:"OPEN_TRADING_SCREEN"
+                }],
+              Label:"loja",
+              Name:"Quero ver as bebidas."
+            },{
+              Actions:[{
+                  Cmd:"/mxvila lupi 04",
+                  ExecAsUser:1b,
+                  PermLevel:0,
+                  Type:"COMMAND"
+                },{
+                  Cmd:"conversa_1",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_conversa_1",
+              Name:"Você acha que tem algo errado em Ravenhollow?"
+            },{
+              Actions:[{
+                  Cmd:"/mxvila lupi 05",
+                  ExecAsUser:1b,
+                  PermLevel:0,
+                  Type:"COMMAND"
+                },{
+                  Cmd:"conversa_2",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_conversa_2",
+              Name:"O que o povo comenta aqui?"
+            },{
+              Actions:[{
+                  Cmd:"/mxvila lupi 06",
+                  ExecAsUser:1b,
+                  PermLevel:0,
+                  Type:"COMMAND"
+                },{
+                  Cmd:"pista_1",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_boato",
+              Name:"Ouviu algum boato por aí?"
+            },{
+              Actions:[{
+                  Cmd:"/mxvila lupi 09",
+                  ExecAsUser:1b,
+                  PermLevel:0,
+                  Type:"COMMAND"
+                },{
+                  Type:"CLOSE_DIALOG"
+                },{
+                  Msg:{
+                    T:4b,
+                    Texts:["<#D4A017>Lupi:</#D4A017> Volta antes de escurecer. Não sirvo defunto."]
+                  },
+                  Type:"MESSAGE"
+                }],
+              Label:"b_tchau",
+              Name:"Tchau"
+            }],
+          Conditions:[{
+              Operation:"GREATER_THAN_OR_EQUALS",
+              Type:"TIME_OF_DAY",
+              Value:13000
+            }],
+          Label:"ola_noite",
+          Name:"Saudação (noite)",
+          Priority:30,
+          Texts:[{
+              Text:"Senta. Fala o que quer. Rápido, que a névoa já está subindo."
+            }]
+        },{
+          Buttons:[{
+              Actions:[{
+                  Cmd:"/mxvila lupi 03",
+                  ExecAsUser:1b,
+                  PermLevel:0,
+                  Type:"COMMAND"
+                },{
+                  Type:"CLOSE_DIALOG"
+                },{
+                  Msg:{
+                    T:4b,
+                    Texts:["<#D4A017>Lupi:</#D4A017> Tá aí. Sem fiado."]
+                  },
+                  Type:"MESSAGE"
+                },{
+                  ExecAsUser:1b,
+                  PermLevel:0,
+                  Type:"OPEN_TRADING_SCREEN"
+                }],
+              Label:"loja",
+              Name:"Quero ver as bebidas."
+            },{
+              Actions:[{
+                  Cmd:"/mxvila lupi 04",
+                  ExecAsUser:1b,
+                  PermLevel:0,
+                  Type:"COMMAND"
+                },{
+                  Cmd:"conversa_1",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_conversa_1",
+              Name:"Você acha que tem algo errado em Ravenhollow?"
+            },{
+              Actions:[{
+                  Cmd:"/mxvila lupi 05",
+                  ExecAsUser:1b,
+                  PermLevel:0,
+                  Type:"COMMAND"
+                },{
+                  Cmd:"conversa_2",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_conversa_2",
+              Name:"O que o povo comenta aqui?"
+            },{
+              Actions:[{
+                  Cmd:"/mxvila lupi 06",
+                  ExecAsUser:1b,
+                  PermLevel:0,
+                  Type:"COMMAND"
+                },{
+                  Cmd:"pista_1",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_boato",
+              Name:"Ouviu algum boato por aí?"
+            },{
+              Actions:[{
+                  Cmd:"/mxvila lupi 09",
+                  ExecAsUser:1b,
+                  PermLevel:0,
+                  Type:"COMMAND"
+                },{
+                  Type:"CLOSE_DIALOG"
+                },{
+                  Msg:{
+                    T:4b,
+                    Texts:["<#D4A017>Lupi:</#D4A017> Volta antes de escurecer. Não sirvo defunto."]
+                  },
+                  Type:"MESSAGE"
+                }],
+              Label:"b_tchau",
+              Name:"Tchau"
+            }],
+          Conditions:[{
+              Type:"FALLBACK"
+            }],
+          Label:"default",
+          Name:"Saudação",
+          Priority:10,
+          Texts:[{
+              Text:"Vai beber ou vai ficar olhando? Os dois custam, mas só um esquenta."
+            }]
+        },{
+          Buttons:[{
+              Actions:[{
+                  Cmd:"/mxvila lupi 03",
+                  ExecAsUser:1b,
+                  PermLevel:0,
+                  Type:"COMMAND"
+                },{
+                  Type:"CLOSE_DIALOG"
+                },{
+                  Msg:{
+                    T:4b,
+                    Texts:["<#D4A017>Lupi:</#D4A017> Tá aí. Sem fiado."]
+                  },
+                  Type:"MESSAGE"
+                },{
+                  ExecAsUser:1b,
+                  PermLevel:0,
+                  Type:"OPEN_TRADING_SCREEN"
+                }],
+              Label:"loja",
+              Name:"Quero ver as bebidas."
+            },{
+              Actions:[{
+                  Cmd:"/mxvila lupi 04",
+                  ExecAsUser:1b,
+                  PermLevel:0,
+                  Type:"COMMAND"
+                },{
+                  Cmd:"conversa_1",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_conversa_1",
+              Name:"Você acha que tem algo errado em Ravenhollow?"
+            },{
+              Actions:[{
+                  Cmd:"/mxvila lupi 05",
+                  ExecAsUser:1b,
+                  PermLevel:0,
+                  Type:"COMMAND"
+                },{
+                  Cmd:"conversa_2",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_conversa_2",
+              Name:"O que o povo comenta aqui?"
+            },{
+              Actions:[{
+                  Cmd:"/mxvila lupi 06",
+                  ExecAsUser:1b,
+                  PermLevel:0,
+                  Type:"COMMAND"
+                },{
+                  Cmd:"pista_1",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_boato",
+              Name:"Ouviu algum boato por aí?"
+            },{
+              Actions:[{
+                  Cmd:"/mxvila lupi 09",
+                  ExecAsUser:1b,
+                  PermLevel:0,
+                  Type:"COMMAND"
+                },{
+                  Type:"CLOSE_DIALOG"
+                },{
+                  Msg:{
+                    T:4b,
+                    Texts:["<#D4A017>Lupi:</#D4A017> Volta antes de escurecer. Não sirvo defunto."]
+                  },
+                  Type:"MESSAGE"
+                }],
+              Label:"b_tchau",
+              Name:"Tchau"
+            }],
+          Label:"menu",
+          Name:"Menu",
+          Texts:[{
+              Text:"Mais alguma coisa?"
+            }]
+        },{
+          Buttons:[{
+              Actions:[{
+                  Cmd:"menu",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_voltar",
+              Name:"Voltar"
+            }],
+          Label:"conversa_1",
+          Name:"Você acha que tem algo errado ",
+          Texts:[{
+              Text:"Acho. Tem coisa que anda por aquele castelo e não é aluno. Mas o castelo é do diretor. Não é meu."
+            }]
+        },{
+          Buttons:[{
+              Actions:[{
+                  Cmd:"menu",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_voltar",
+              Name:"Voltar"
+            }],
+          Label:"conversa_2",
+          Name:"O que o povo comenta aqui?",
+          Texts:[{
+              Text:"Que os cemitérios não seguram mais os mortos. Quem bebe aqui de madrugada viu um levantar."
+            }]
+        },{
+          Buttons:[{
+              Actions:[{
+                  Cmd:"/mxvila lupi 07",
+                  ExecAsUser:1b,
+                  PermLevel:0,
+                  Type:"COMMAND"
+                },{
+                  Cmd:"pista_2",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_mais",
+              Name:"E o que mais?"
+            },{
+              Actions:[{
+                  Cmd:"menu",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_voltar",
+              Name:"Voltar"
+            }],
+          Label:"pista_1",
+          Name:"Boato 1",
+          Texts:[{
+              Text:"Quando o sino do pôr do sol toca, eu fecho a porta. Quem ficou na rua fica com a névoa."
+            }]
+        },{
+          Buttons:[{
+              Actions:[{
+                  Cmd:"/mxvila lupi 08",
+                  ExecAsUser:1b,
+                  PermLevel:0,
+                  Type:"COMMAND"
+                },{
+                  Cmd:"pista_3",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_mais",
+              Name:"E o que mais?"
+            },{
+              Actions:[{
+                  Cmd:"menu",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_voltar",
+              Name:"Voltar"
+            }],
+          Label:"pista_2",
+          Name:"Boato 2",
+          Texts:[{
+              Text:"Um guarda de Zalthor pagou rodada pra todo mundo. Disse que matou a serpente. No dia seguinte ela voltou."
+            }]
+        },{
+          Buttons:[{
+              Actions:[{
+                  Cmd:"menu",
+                  Type:"OPEN_NAMED_DIALOG"
+                }],
+              Label:"b_voltar",
+              Name:"Voltar"
+            }],
+          Label:"pista_3",
+          Name:"Boato 3",
+          Texts:[{
+              Text:"Lá fora a peste mata cidade inteira. Aqui dentro a névoa protege. Ou prende. Depende do dia."
+            }]
+        }],
+      Type:"CUSTOM"
+    },
+    EasyNPCVersion:3,
+    EntityAttribute:{
+      IsInvulnerable:1b,
+      CanOpenDoor:1b,
+      CanPassDoor:1b,
+      CanCloseDoor:1b
+    },
+    Invulnerable:1b,
+    ObjectiveData:{
+      ObjectiveDataSet:[{
+          Type:"LOOK_AT_PLAYER"
+        },{
+          Type:"LOOK_AT_RESET"
+        }]
+    },
+    PersistenceRequired:1b,
+    SkinData:{
+      Type:"CUSTOM",
+      UUID:[I;752928393,-2079245419,-1427068377,-612295501]
+    },
+    Tags:["mx_npc","mx_vila","mx_vila_lupi"],
+    CustomNameVisible:1b,
+    Offers:{
+      Inventory:{
+
+      },
+      Recipes:{
+        Recipes:[{
+            buy:{
+              Count:8b,
+              id:"lightmanscurrency:coin_copper"
+            },
+            buyB:{
+              Count:-1b,
+              id:"minecraft:air"
+            },
+            demand:0,
+            maxUses:99999,
+            priceMultiplier:0.0f,
+            rewardExp:0b,
+            sell:{
+              Count:1b,
+              id:"brewery:beer_wheat"
+            },
+            specialPrice:0,
+            uses:0,
+            xp:0
+          },{
+            buy:{
+              Count:1b,
+              id:"lightmanscurrency:coin_iron"
+            },
+            buyB:{
+              Count:-1b,
+              id:"minecraft:air"
+            },
+            demand:0,
+            maxUses:99999,
+            priceMultiplier:0.0f,
+            rewardExp:0b,
+            sell:{
+              Count:1b,
+              id:"brewery:beer_barley"
+            },
+            specialPrice:0,
+            uses:0,
+            xp:0
+          },{
+            buy:{
+              Count:2b,
+              id:"lightmanscurrency:coin_iron"
+            },
+            buyB:{
+              Count:-1b,
+              id:"minecraft:air"
+            },
+            demand:0,
+            maxUses:99999,
+            priceMultiplier:0.0f,
+            rewardExp:0b,
+            sell:{
+              Count:1b,
+              id:"brewery:beer_haley"
+            },
+            specialPrice:0,
+            uses:0,
+            xp:0
+          },{
+            buy:{
+              Count:6b,
+              id:"lightmanscurrency:coin_iron"
+            },
+            buyB:{
+              Count:-1b,
+              id:"minecraft:air"
+            },
+            demand:0,
+            maxUses:99999,
+            priceMultiplier:0.0f,
+            rewardExp:0b,
+            sell:{
+              Count:1b,
+              id:"brewery:whiskey_jojannik"
+            },
+            specialPrice:0,
+            uses:0,
+            xp:0
+          },{
+            buy:{
+              Count:3b,
+              id:"lightmanscurrency:coin_iron"
+            },
+            buyB:{
+              Count:-1b,
+              id:"minecraft:air"
+            },
+            demand:0,
+            maxUses:99999,
+            priceMultiplier:0.0f,
+            rewardExp:0b,
+            sell:{
+              Count:1b,
+              id:"minecraft:milk_bucket"
+            },
+            specialPrice:0,
+            uses:0,
+            xp:0
+          },{
+            buy:{
+              Count:3b,
+              id:"lightmanscurrency:coin_copper"
+            },
+            buyB:{
+              Count:-1b,
+              id:"minecraft:air"
+            },
+            demand:0,
+            maxUses:99999,
+            priceMultiplier:0.0f,
+            rewardExp:0b,
+            sell:{
+              Count:3b,
+              id:"minecraft:potion",
+              tag:{
+                Potion:"minecraft:water"
+              }
+            },
+            specialPrice:0,
+            uses:0,
+            xp:0
+          }]
+      }
+    },
+    TradingData:{
+      TradingDataSet:{
+        LastReset:0L,
+        Type:"BASIC"
+      }
+    },
+    id:"easy_npc:humanoid"
+  }
+}
